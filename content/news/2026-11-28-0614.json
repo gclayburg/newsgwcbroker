@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-28",
+  "title": "Morning Briefing — November 28, 2026",
+  "subtitle": "Ten leading U.S. and Colorado stories for Saturday morning.",
+  "intro": "Six national stories and four Colorado stories, as of about 6:14 a.m. Mountain Time on Saturday, Nov. 28. The postponed parade, the East Coast storm, the Iowa detonation, the Broncos, the myColorado outage and the Sanders buyout are carried forward under the same ids. The Bethany Beach photo is from Thursday, the Sanders photo is a file photo from August 2024, and the bank failure and the Denver shelter notice have no photo.",
+  "publishedAt": "2026-11-28T06:14:00-07:00",
+  "stories": [
+    {
+      "id": "2026-11-26-macys-parade-postponed",
+      "headline": "Macy's 100th parade is set for this morning after the storm delay",
+      "summary": "The 100th Macy's Thanksgiving Day Parade is scheduled for 8:30 a.m. Eastern Time Saturday, the first postponement in the parade's 100 years. Organizers moved it off Thanksgiving because of the East Coast storm, and it is set to run until noon on the usual 2.5-mile route from the Upper West Side to Herald Square. CBS New York said Saturday looks dry and mostly cloudy, with gusts up to 25 mph and highs in the low 50s, after Thursday's forecast called for gusts that could reach 60 mph. New balloons include Hello Kitty, the Minions, Harry Potter and Disney characters, along with 28 floats and nine marching bands. NBC and Peacock are carrying the broadcast from 8:30 a.m. to noon Eastern in every time zone.",
+      "sourceName": "CBS New York",
+      "sourceUrl": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-2026-nyc/",
+      "category": "National",
+      "publishedAt": "2026-11-28T04:16:00-07:00",
+      "image": {
+        "file": "2026-11-26-macys-parade-postponed.webp",
+        "alt": "Handlers in red jumpsuits steady a giant Snoopy balloon lying on its side on a city street lined with autumn trees",
+        "caption": "handlers with the Snoopy balloon during preparations for the Macy's Thanksgiving Day Parade in New York.",
+        "credit": "NBC News."
+      }
+    },
+    {
+      "id": "2026-11-28-united-fidelity-bank-closed",
+      "headline": "Regulators close United Fidelity, including its Denver and Aurora branches",
+      "summary": "The Office of the Comptroller of the Currency closed United Fidelity Bank on Friday and named the FDIC as receiver, after finding the Evansville, Indiana, lender unsafe or unsound and unlikely to meet depositors' demands. As of Sept. 30 the bank had about $5.9 billion in assets and $5.4 billion in deposits. First Citizens Bank agreed to assume substantially all of the deposits and assets. The FDIC estimates the failure will cost the Deposit Insurance Fund $1.83 billion. Customers can keep using their checks, cards and current branches. The 22 offices include two in Colorado: Denver at 2480 W. Alameda Ave., closed on Saturdays, and Aurora at 978 S. Havana St., open Saturday from 9 a.m. to noon. The rest are due to open Monday.",
+      "sourceName": "FDIC",
+      "sourceUrl": "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes",
+      "category": "Economy"
+    },
+    {
+      "id": "2026-11-23-thanksgiving-east-coast-storm",
+      "headline": "Nearly 200,000 customers still lack power after the Thanksgiving storm",
+      "summary": "Nearly 200,000 homes and businesses were still without electricity early Saturday, down from more than 900,000 at the peak of Thursday's storm, Newsweek reported. PowerOutage.us counted at least 191,000 customers out. As of 6 a.m. Eastern, Pennsylvania had the most, 48,591. Missouri had 38,556, Maryland 22,974, Virginia 20,294, New Jersey 15,268 and New York 14,423. Utilities said restoration was still underway. PPL Electric Utilities in Pennsylvania said Friday evening it had restored almost 126,000 customers. The storm brought torrential rain, high winds and flooding to the East Coast. People were rescued from cars in New York City, trees and lines came down, and train service was disrupted.",
+      "sourceName": "Newsweek",
+      "sourceUrl": "https://www.newsweek.com/map-shows-where-thousands-still-without-power-after-thanksgiving-storms-12775509",
+      "category": "Weather",
+      "publishedAt": "2026-11-28T05:47:00-07:00",
+      "image": {
+        "file": "2026-11-23-thanksgiving-east-coast-storm-2.webp",
+        "alt": "People in rain gear stand on a boardwalk as foamy waves surge over a cut dune beside beachfront buildings",
+        "caption": "waves washing over dunes and onto a boardwalk in Bethany Beach, Del., on Thursday.",
+        "credit": "Kevin Dietsch/Getty Images."
+      }
+    },
+    {
+      "id": "2026-11-24-army-iowa-lead-detonation",
+      "headline": "EPA says the Iowa blast did not raise lead in drinking-water sources",
+      "summary": "Initial tests show the Army's Wednesday detonation of degraded lead azide at the Iowa Army Ammunition Plant in Middletown did not raise lead in the water bodies that supply drinking water, the EPA said Saturday. The agency found no lead in 38 samples taken after the blast at public water systems, including finished drinking water and untreated water at the intake. Air monitors recorded no airborne lead for 30 hours after the explosion. Soil, household dust and tap-water results are still being validated and will be posted as the labs finish them. In samples taken before the blast, four untreated sources in Missouri and Illinois showed lead between 1.13 and 2.12 parts per billion, under the 15 ppb action level. The EPA said that lead was already there and was not caused by the detonation.",
+      "sourceName": "U.S. Environmental Protection Agency",
+      "sourceUrl": "https://www.epa.gov/newsreleases/epa-releases-initial-water-source-lab-results-indicating-wednesdays-controlled",
+      "category": "National",
+      "publishedAt": "2026-11-27T22:21:40-07:00",
+      "image": {
+        "file": "2026-11-24-army-iowa-lead-detonation-2.webp",
+        "alt": "A person in a green jacket and blue gloves crouches by a tractor tire, holding a clear bag and a hand tool over the grass",
+        "caption": "an Environmental Protection Agency supervisor collects a soil sample in Augusta, Iowa, on Wednesday.",
+        "credit": "Austin Johnson/AP."
+      }
+    },
+    {
+      "id": "2026-11-28-us-disables-gulf-ship",
+      "headline": "U.S. disables a ship that tried to run the Iran blockade",
+      "summary": "A U.S. military aircraft fired precision munitions into the stern of the Palau-flagged bulk carrier Pacific Archer on Thursday in the Gulf of Oman, disabling its propulsion after the crew tried to run a naval blockade of Iranian ports, U.S. Central Command said. The civilian crew was not hurt. CENTCOM said the ship had left Bandar Abbas and had been warned more than once. During the blockade, U.S. forces have redirected 158 commercial ships that complied and disabled six that did not. The Associated Press reported that Iranian navy commander Shahram Irani said Friday on state television that Iran would carry out operations to break the blockade and drive U.S. forces from the region's waters.",
+      "sourceName": "Stars and Stripes",
+      "sourceUrl": "https://www.stripes.com/theaters/middle_east/2026-11-27/us-disables-commercial-vessel-blockade-23594254.html",
+      "category": "National",
+      "image": {
+        "file": "2026-11-28-us-disables-gulf-ship.webp",
+        "alt": "An overhead gray view of a commercial ship's stern on the water, with a green UNCLASSIFIED label at the top",
+        "caption": "the stern of a commercial ship in a video frame U.S. Central Command released after saying it disabled the Pacific Archer.",
+        "credit": "U.S. Central Command."
+      }
+    },
+    {
+      "id": "2026-11-28-reagan-jets-clip-wings",
+      "headline": "Two American jets clip wings while taxiing at Reagan National",
+      "summary": "Two American Airlines Boeing 737-800s clipped wingtips while taxiing at Reagan National around 5:10 p.m. Eastern on Friday, the Federal Aviation Administration said. Flight 638 hit the wing of Flight 2152. Nobody was hurt. Both jets returned to the gate, passengers got off, and the airline removed the planes from service for inspection. A passenger on the Chicago-bound flight told the BBC the cabin jolted and he saw a piece of wing on the pavement. The other plane was headed to Dallas-Fort Worth. The FAA said it will investigate. The same airport is where an American jet and an Army helicopter collided in January 2025, killing 67 people.",
+      "sourceName": "BBC News",
+      "sourceUrl": "https://www.bbc.com/news/articles/cqkgr4g5nrnlo",
+      "category": "National",
+      "image": {
+        "file": "2026-11-28-reagan-jets-clip-wings.webp",
+        "alt": "Through an airplane window, an American Airlines jet sits on the tarmac with a broken wingtip lying on the concrete",
+        "caption": "a wingtip on the tarmac beside an American Airlines jet at Reagan National on Friday, seen from a cabin window.",
+        "credit": "BBC News."
+      }
+    },
+    {
+      "id": "2026-11-27-broncos-steelers-rudolph",
+      "headline": "Steelers end the Broncos' winning streak with a 27-5 win",
+      "summary": "Pittsburgh beat Denver 27-5 on Friday at Acrisure Stadium, ending the Broncos' six-game winning streak and dropping them to 8-3. Bo Nix lost a fumble that T.J. Watt recovered in the end zone, then threw an interception that Jalen Ramsey returned 36 yards for a touchdown, the first pick-six of Nix's career. Mason Rudolph, starting after the Steelers benched and released Aaron Rodgers, threw a 22-yard touchdown to DK Metcalf. Denver's only points were a safety and a 44-yard field goal by Wil Lutz, and the offense did not score a touchdown. Nix said he let the team down. Coach Sean Payton said the early loss of momentum was on him, and he turned the team's attention to a home game against Miami.",
+      "sourceName": "Denver Broncos",
+      "sourceUrl": "https://www.denverbroncos.com/news/a-good-team-s-not-going-to-let-you-back-in-it-broncos-let-steelers-grab-momentum-early-can-t-claw-back-in-27-5-loss",
+      "category": "Sports",
+      "image": {
+        "file": "2026-11-27-broncos-steelers-rudolph-2.webp",
+        "alt": "Bo Nix in a white Broncos jersey numbered 10 stands behind his offensive line in a packed stadium",
+        "caption": "quarterback Bo Nix and the Broncos lining up against the Steelers in Pittsburgh on Friday.",
+        "credit": "Denver Broncos."
+      }
+    },
+    {
+      "id": "2026-11-24-mycolorado-app-shutdown",
+      "headline": "myColorado breach notices slip to Monday, and the app stays down",
+      "summary": "Colorado delayed individualized myColorado breach notices until Monday, and the app remains offline with no return date. Erin Jeffreys, director of strategic communications for the Governor's Office of Information Technology, told 9NEWS the state had expected the notices to start Friday and now plans to send them on Nov. 30. She said the office has identified about 100,000 people and the documents that were reached, that those uploaded files were encrypted, and that a vendor will provide credit monitoring and a help desk. The Nov. 18 incident involved photos and PDFs users stored in the app, including passports, vehicle registrations and insurance cards. Payment information was not involved. The app has about 2.1 million users. Until it returns, drivers need a physical license.",
+      "sourceName": "9NEWS",
+      "sourceUrl": "https://www.9news.com/article/money/consumer/state-delays-mycolorado-breach-notices-to-monday-says-accessed-files-were-encrypted/73-c2df399a-1991-40cf-a201-358ce65aa669",
+      "category": "Colorado",
+      "publishedAt": "2026-11-27T17:49:00-07:00",
+      "image": {
+        "file": "2026-11-24-mycolorado-app-shutdown.webp",
+        "alt": "A notice on a screen saying the myColorado app is currently unavailable and that the state is investigating",
+        "caption": "a notice that the myColorado app is unavailable while the state investigates.",
+        "credit": "CBS Colorado."
+      }
+    },
+    {
+      "id": "2026-11-27-sanders-colorado-buyout",
+      "headline": "Buffs close the season at noon, with Sanders' buyout still above $25 million",
+      "summary": "Colorado plays its regular-season finale at noon Saturday against Central Florida at Folsom Field. The Buffaloes are 4-7. UCF is 6-5 and bowl eligible. Firing coach Deion Sanders without cause would still cost the university at least $25.5 million at the end of the year, and about $26.1 million if it fired him now, The Colorado Sun calculated from his contract. Sanders signed a five-year, $54 million extension in March 2025, and Colorado is 7-16 since then. Kickoff is 12:02 p.m. Mountain Time on TNT. Sanders told reporters this week that the speculation does not cost him sleep. If he left for another job before the year ends, the university would be owed $10 million.",
+      "sourceName": "The Colorado Sun",
+      "sourceUrl": "https://coloradosun.com/2026/11/27/deion-sanders-colorado-football-contract/",
+      "category": "Sports",
+      "image": {
+        "file": "2026-11-27-sanders-colorado-buyout.webp",
+        "alt": "Deion Sanders in a black CU hoodie and cap jogs onto a football field beside a buffalo mascot",
+        "caption": "file photo of Colorado coach Deion Sanders taking the field against North Dakota State in Boulder on Aug. 29, 2024.",
+        "credit": "Jack Dempsey/AP."
+      }
+    },
+    {
+      "id": "2026-11-28-denver-cold-weather-shelter",
+      "headline": "Denver opens extra cold-weather shelter from 3 p.m. Saturday",
+      "summary": "Denver will provide extra cold-weather shelter from 3 p.m. Saturday until 10 a.m. Sunday. The city activates the plan when regular shelters are full and the forecast includes an overnight low of 25 degrees or below, a cold-weather advisory, or at least two inches of snow. People should start at a front-door site: the Denver Rescue Mission at 2222 Lawrence St. for men, Samaritan House at 2301 Lawrence St. for women, Urban Peak at 1630 S. Acoma St. for ages 12 to 24, and the Inn at the Highland at 2601 Zuni St. for families. A city site at 2601 W. 7th Ave. also opens at 3 p.m. The sites allow pets and provide food, showers and blankets. Family voucher intake begins at 9 a.m. The Connection Center is 303-295-3366, and residents can text INDOORS to 67289 for alerts.",
+      "sourceName": "City and County of Denver",
+      "sourceUrl": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Department-of-Housing-Stability/News/CWS-11.28.26",
+      "category": "Colorado"
+    }
+  ]
+}
