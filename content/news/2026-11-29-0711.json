@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-29",
+  "title": "Morning Briefing — November 29, 2026",
+  "subtitle": "Ten leading U.S. and Colorado stories for Sunday morning.",
+  "intro": "Five national stories and five Colorado stories, as of about 7:11 a.m. Mountain Time on Sunday, Nov. 29. The parade, Black Friday spending, the bank failure, the Buffs and the myColorado outage are carried forward under the same ids. The Beach Boys photo is from Oct. 30, 1966, the Black Friday photo is a file photo from Nov. 10, and the Sanders photo is a file photo from August 2024. The bank failure and the Supreme Court case have no photo.",
+  "publishedAt": "2026-11-29T07:11:00-07:00",
+  "stories": [
+    {
+      "id": "2026-11-29-mike-love-dies",
+      "headline": "Beach Boys co-founder Mike Love dies at 85",
+      "summary": "Mike Love, the Beach Boys singer and co-founder who sang lead on \"California Girls\" and \"Surfin' U.S.A.,\" died Saturday night at 85, his publicist told NPR. Katie Altman said he died surrounded by family and gave no cause. Love co-wrote hits including \"Fun, Fun, Fun,\" \"I Get Around,\" \"Good Vibrations\" and \"Kokomo,\" and kept touring after his cousin Brian Wilson left the road in the mid-1960s. He and Wilson, with Carl and Dennis Wilson and Al Jardine, formed the band in Hawthorne, California, in 1961. Love had called off a number of Beach Boys shows this year.",
+      "sourceName": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
+      "category": "National",
+      "publishedAt": "2026-11-28T23:29:00-07:00",
+      "image": {
+        "file": "2026-11-29-mike-love-dies.webp",
+        "alt": "Four members of the Beach Boys perform on a dark stage in checkered shirts, one singing at a microphone in a flat cap",
+        "caption": "file photo of the Beach Boys performing in Essen, West Germany, on Oct. 30, 1966. Mike Love is at the microphone.",
+        "credit": "Klaus Schlagmann/AP."
+      }
+    },
+    {
+      "id": "2026-11-29-denver-officer-shooting",
+      "headline": "Denver officer and armed man shot near Union Station",
+      "summary": "A Denver police officer and a man in his 40s were wounded Saturday in a storage room under the Alara Union Station Apartments, near 19th Street and Chestnut Place. Chief Ron Thomas said the man called 911 just before 12:30 p.m., said he was armed and a danger to himself and others, and had locked himself in. He opened the door holding a handgun and fired at least one round. Thomas said the officer was not seriously injured and may have been struck in the duty belt. Three officers fired back. The man was taken to Denver Health in critical condition. Those officers are on modified duty while the State Patrol, the Colorado Bureau of Investigation and Denver police investigate, with the Office of the Independent Monitor observing. The results go to the Denver district attorney.",
+      "sourceName": "CBS Colorado",
+      "sourceUrl": "https://www.cbsnews.com/colorado/news/officer-citizen-injured-gunfire-colorado-apartment-building/",
+      "category": "Colorado",
+      "publishedAt": "2026-11-28T17:45:00-07:00",
+      "image": {
+        "file": "2026-11-29-denver-officer-shooting.webp",
+        "alt": "Police tape crosses an intersection at 19th Street and Chestnut Place, with Denver police vehicles and officers nearby",
+        "caption": "police at 19th Street and Chestnut Place in downtown Denver on Saturday.",
+        "credit": "9NEWS."
+      }
+    },
+    {
+      "id": "2026-11-29-lakewood-missing-child",
+      "headline": "Lakewood police ask for help finding a missing 10-year-old",
+      "summary": "Lakewood police asked the public Saturday night for help finding 10-year-old Gael Moctezuma-Velasquez, last seen around 5:45 p.m. at the Orchard Garden Apartments at 1790 Kendall Street. 9NEWS reported he was last seen in a blue top, blue jeans, and white and red Jordan sneakers. As of early Sunday, that appeal was still the station's latest report. Anyone who has seen him, or knows where he is, should call 911.",
+      "sourceName": "9NEWS",
+      "sourceUrl": "https://www.9news.com/article/news/local/lakewood-police-ask-for-help-finding-missing-10-year-old/73-eb661a2e-7f74-400b-a374-bed5659a0aaf",
+      "category": "Colorado",
+      "publishedAt": "2026-11-28T21:23:00-07:00",
+      "image": {
+        "file": "2026-11-29-lakewood-missing-child.webp",
+        "alt": "A boy in a blue sweater smiles outdoors beside a red panel that reads Missing Child",
+        "caption": "a photo released with a missing-child alert for 10-year-old Gael Moctezuma-Velasquez.",
+        "credit": "9NEWS."
+      }
+    },
+    {
+      "id": "2026-11-26-macys-parade-postponed",
+      "headline": "Macy's 100th parade runs Saturday after the storm delay",
+      "summary": "The 100th Macy's Thanksgiving Day Parade stepped off at 8:30 a.m. Saturday and ended at noon, the first postponement in the parade's 100 years. Santa Claus closed it on the usual 2.5-mile route from the Upper West Side to Herald Square. Balloons flew in cloudy, dry weather with a high in the low 50s, after Thursday's forecast called for gusts that could reach 60 mph, above the 34 mph limit for the big balloons. New characters from Hello Kitty, the Minions, Harry Potter and Disney joined 28 floats, 31 clown crews and nine marching bands. Some bands raised money to cover the extra days in New York. NYPD Commissioner Jessica Tisch said the department called in more than 1,000 officers on overtime.",
+      "sourceName": "CBS New York",
+      "sourceUrl": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-2026-nyc/",
+      "category": "National",
+      "publishedAt": "2026-11-28T18:38:00-07:00",
+      "image": {
+        "file": "2026-11-26-macys-parade-postponed-2.webp",
+        "alt": "A giant turkey float in a top hat moves down a city street as performers in red and large clown figures fill the foreground",
+        "caption": "the Tom Turkey float during the Macy's 100th Thanksgiving Day Parade in New York on Nov. 28, 2026.",
+        "credit": "Michael Nagle/Bloomberg via Getty Images."
+      }
+    },
+    {
+      "id": "2026-11-27-black-friday-holiday-spending",
+      "headline": "Black Friday online spending hits a record $13.1 billion",
+      "summary": "Shoppers spent a record $13.1 billion online on Black Friday, Adobe Analytics said, about 11% more than a year earlier and above the firm's forecast of roughly $12.9 billion. Mastercard SpendingPulse, which counts cash as well as cards, said retail sales excluding gasoline and automobiles were up 5.8% from last Black Friday, in stores and online. Adobe still expects Cyber Monday, Nov. 30, to be the larger day, and has forecast about $15.1 billion in U.S. online spending.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/black-friday-shopping-spending-data-202af21d2cc7899131eaf7ecbf171b1b",
+      "category": "Economy",
+      "image": {
+        "file": "2026-11-27-black-friday-holiday-spending.webp",
+        "alt": "A person in a dark jacket and brown pants walks a narrow clothing-store aisle lined with folded garments",
+        "caption": "file photo of a shopper in a clothing store on Broadway in New York on Nov. 10, 2026.",
+        "credit": "Spencer Platt/Getty Images."
+      }
+    },
+    {
+      "id": "2026-11-28-united-fidelity-bank-closed",
+      "headline": "United Fidelity's Denver and Aurora branches go to First Citizens",
+      "summary": "The Office of the Comptroller of the Currency closed United Fidelity Bank on Friday and named the FDIC as receiver, after finding the Evansville, Indiana, lender unsafe or unsound and unlikely to meet depositors' demands. As of Sept. 30 the bank had about $5.9 billion in assets and $5.4 billion in deposits. First Citizens Bank agreed to assume substantially all of the deposits and assets. The FDIC estimates the failure will cost the Deposit Insurance Fund $1.83 billion. Customers can keep using their checks, cards and the same branches. The 22 offices include two in Colorado, at 2480 W. Alameda Ave. in Denver and 978 S. Havana St. in Aurora. Those branches are due to open Monday under First Citizens.",
+      "sourceName": "FDIC",
+      "sourceUrl": "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes",
+      "category": "Economy"
+    },
+    {
+      "id": "2026-11-29-front-range-cold-wind",
+      "headline": "Denver starts Sunday at 15 degrees after Saturday's wind",
+      "summary": "Denver's official temperature was down to 15 degrees by 6 a.m. Sunday, with no precipitation yet and a forecast high near 50 under mostly sunny skies, the National Weather Service said. Saturday at the airport reached 61, then fell to 26, with only a trace of snow and a peak gust of 59 mph. A trace is not measurable snow, so the city is still waiting on its first measurable snowfall of the season. Denver7 reported Xcel Energy outages hit thousands of customers Saturday afternoon in Denver, Arapahoe and Jefferson counties. About 2,700 near East Hampden Avenue and I-25 had power back by 4:15 p.m. An outage near West Colfax and Sheridan affected about 1,575 customers, and another in Jefferson County about 1,500, with restoration estimates into Saturday evening.",
+      "sourceName": "National Weather Service",
+      "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=39.7392&lon=-104.9903&unit=0&lg=english&FcstType=text",
+      "category": "Weather",
+      "publishedAt": "2026-11-29T06:32:00-07:00",
+      "image": {
+        "file": "2026-11-29-front-range-cold-wind.webp",
+        "alt": "A large evergreen tree lies across a wet residential street beside a yellow bump sign and a blue trash bin",
+        "caption": "a tree down across a street during Saturday's wind.",
+        "credit": "9NEWS."
+      }
+    },
+    {
+      "id": "2026-11-29-supreme-court-ar15-argument",
+      "headline": "Supreme Court hears AR-15 ban challenges on Wednesday",
+      "summary": "The Supreme Court will hear argument Wednesday on whether the Second and 14th Amendments guarantee a right to possess AR-15-style rifles and similar semiautomatics. The hour of argument, set for 10 a.m. Eastern, covers Khaya v. Cook County, a challenge to a Cook County, Illinois, ban, consolidated with Grant v. Higgins, a challenge to Connecticut's law. On Nov. 23 the court dismissed lead plaintiff Cutberto Viramontes from the Illinois case. The next day it put off Cook County's request to dismiss that case as moot until after the argument. The solicitor general has been granted time to argue. A ruling on the bans is not expected Wednesday.",
+      "sourceName": "SCOTUSblog",
+      "sourceUrl": "https://www.scotusblog.com/2026/11/supreme-court-defers-decision-on-whether-to-dismiss-major-gun-case/",
+      "category": "National"
+    },
+    {
+      "id": "2026-11-27-sanders-colorado-buyout",
+      "headline": "Buffs rush for 306 yards in a 47-28 win over UCF",
+      "summary": "Colorado beat UCF 47-28 Saturday at Folsom Field and finished 5-7, rushing for 306 yards and five touchdowns. Richard Young ran for 102 yards and two scores, and Damian Henderson II ran for 101 yards and two more. The Buffaloes led 29-7 at halftime and 45-7 early in the fourth quarter before UCF scored three late touchdowns. It is Deion Sanders' third losing season in four years at Colorado. He is 21-28 there and under contract through 2029. Asked whether he wants to come back and fix it, Sanders said yes. The Associated Press put the cost of firing him without cause at about $25.5 million.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/ucf-colorado-deion-score-43f083d0490fa944bcb73a44d156c924",
+      "category": "Sports",
+      "publishedAt": "2026-11-28T15:01:00-07:00",
+      "image": {
+        "file": "2026-11-27-sanders-colorado-buyout.webp",
+        "alt": "Deion Sanders in a black CU hoodie and cap jogs onto a football field beside a buffalo mascot",
+        "caption": "file photo of Colorado coach Deion Sanders taking the field against North Dakota State in Boulder on Aug. 29, 2024.",
+        "credit": "Jack Dempsey/AP."
+      }
+    },
+    {
+      "id": "2026-11-24-mycolorado-app-shutdown",
+      "headline": "myColorado breach notices start Monday, and the app stays down",
+      "summary": "Colorado expects to begin direct notices on Monday to about 100,000 myColorado users whose uploaded documents were reached in the Nov. 18 breach, the Governor's Office of Information Technology said Saturday. Each notice is supposed to list the files involved for that person. The office said the files were in the app's documents area and included photos and PDFs of passports, vehicle registrations and insurance cards. Payment information was not involved. The app, which has about 2.1 million users, is still offline, and the state has not given a date for its return. Until it is back, drivers need a physical license. People who are worried can change reused passwords, watch their bank and card accounts, and consider a credit freeze.",
+      "sourceName": "Denver7",
+      "sourceUrl": "https://www.denver7.com/news/local-news/direct-notifications-to-mycolorado-users-affected-by-cybersecurity-incident-to-go-out-monday",
+      "category": "Colorado",
+      "image": {
+        "file": "2026-11-24-mycolorado-app-shutdown.webp",
+        "alt": "A notice on a screen saying the myColorado app is currently unavailable and that the state is investigating",
+        "caption": "a notice that the myColorado app is unavailable while the state investigates.",
+        "credit": "CBS Colorado."
+      }
+    }
+  ]
+}
