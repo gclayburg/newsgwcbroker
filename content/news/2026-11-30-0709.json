@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "title": "Morning Briefing — November 30, 2026",
+  "subtitle": "Ten leading U.S. and Colorado stories for Monday morning.",
+  "intro": "Five national stories and five Colorado stories, as of about 7:09 a.m. Mountain Time on Monday, Nov. 30. The downtown shooting, the Lakewood boy, Cyber Monday spending, the bank failure, the Supreme Court case and the myColorado outage are carried forward under the same ids. The Huang photo is from Dec. 3, 2025, and the shopping photo is a file photo from Nov. 10. The bank failure, the Supreme Court case and the snow story have no photo.",
+  "publishedAt": "2026-11-30T07:09:00-07:00",
+  "stories": [
+    {
+      "id": "2026-11-30-huang-congress-hearings",
+      "headline": "Nvidia's Jensen Huang faces Congress this week on China chips",
+      "summary": "Nvidia chief executive Jensen Huang faces Congress this week for the first time since he was reinstated after allegations about a relationship with a woman U.S. officials have tied to Chinese intelligence. He is set for a closed-door interview Tuesday with the House Intelligence, China and Foreign Affairs committees, and a public Senate Banking hearing Thursday. CNBC reported that The New York Times found he was romantically involved with Alice Huang, a former Megaspeed executive, whom U.S. intelligence officials believe is a spy for China's Ministry of State Security. Rep. Jim Himes, the top Democrat on House Intelligence, said Sunday the question is what passed between them. President Trump, who pushed for Huang's return, compared removing him to taking Babe Ruth off the Yankees.",
+      "sourceName": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
+      "category": "Technology",
+      "publishedAt": "2026-11-30T05:30:00-05:00",
+      "image": {
+        "file": "2026-11-30-huang-congress-hearings.webp",
+        "alt": "Jensen Huang, in a navy suit and green tie, speaks into a cluster of microphones as reporters and aides crowd around him",
+        "caption": "file photo of Nvidia chief executive Jensen Huang speaking to reporters ahead of a Senate Banking Committee meeting in Washington on Dec. 3, 2025.",
+        "credit": "Reuters, via CNBC."
+      }
+    },
+    {
+      "id": "2026-11-29-denver-officer-shooting",
+      "headline": "Man who fired at Denver police near Union Station has died",
+      "summary": "The man who fired at Denver police Saturday in a basement storage unit near 19th Street and Chestnut Place has died, police said Sunday. Chief Ron Thomas said the man called 911 about 12:30 p.m., said he was armed and a danger to himself and others, and had locked himself in. Officers knocked and identified themselves. When the door opened he was holding a handgun, and Thomas said he raised it and fired, striking an officer. Police fired back. The officer's injury was not serious and may have come from a round hitting his duty belt. The man was taken in critical condition and later died. Police have not released his name. The State Patrol, the Colorado Bureau of Investigation and Denver police are investigating, with the Office of the Independent Monitor observing.",
+      "sourceName": "KDVR",
+      "sourceUrl": "https://kdvr.com/news/local/suspect-hospitalized-following-officer-involved-shooting-in-denver/",
+      "category": "Colorado",
+      "publishedAt": "2026-11-29T18:22:00-07:00",
+      "image": {
+        "file": "2026-11-29-denver-officer-shooting.webp",
+        "alt": "Police tape crosses an intersection at 19th Street and Chestnut Place, with Denver police vehicles and officers nearby",
+        "caption": "police at 19th Street and Chestnut Place in downtown Denver on Saturday.",
+        "credit": "9NEWS."
+      }
+    },
+    {
+      "id": "2026-11-30-congress-returns-funding",
+      "headline": "Congress returns with a Dec. 11 deadline to keep the government funded",
+      "summary": "Lawmakers return to Washington today with government funding set to run out Dec. 11 unless Congress passes another stopgap. The Hill reported that the chambers have not finished the 12 spending bills. The White House wants a continuing resolution through March 31, and Democrats want a shorter bill. Sen. Chris Van Hollen has pressed to cut off money for the Iran war in that measure. Sen. Chuck Schumer has not endorsed that demand, and some Democrats worry a hard line could bring a shutdown. Senate Democrats vote by secret ballot Tuesday on who will lead their incoming majority. Schumer is trying to hold off Van Hollen, who said Sunday he has more than 15 supporters. The winner needs 28 votes. The Senate still has to pass a defense bill. The White House has asked for a record $1.15 trillion.",
+      "sourceName": "The Hill",
+      "sourceUrl": "https://thehill.com/newsletters/morning-report/6247976-congress-lame-duck-finale-senate-leadership-fight-trump-administration/",
+      "category": "National",
+      "publishedAt": "2026-11-30T07:16:00-05:00",
+      "image": {
+        "file": "2026-11-30-congress-returns-funding.webp",
+        "alt": "The white dome and columned facade of the U.S. Capitol against a clear blue sky",
+        "caption": "the U.S. Capitol in Washington.",
+        "credit": "Eric Lee/Getty Images."
+      }
+    },
+    {
+      "id": "2026-11-30-spain-election",
+      "headline": "Spain's conservatives and the far right win, and Sánchez concedes",
+      "summary": "Spain's conservative People's Party and the far-right Vox party won a combined majority in Sunday's election, and Prime Minister Pedro Sánchez conceded. With about 99.7 percent of votes counted, the Interior Ministry projected 134 seats for the People's Party and 52 for Vox, above the 176 needed in the 350-seat Congress, Al Jazeera reported. Sánchez's Socialists were second with 116. A coalition would put the far right in national government for the first time since Francisco Franco's dictatorship ended in 1975. Sánchez said he called People's Party leader Alberto Núñez Feijóo to congratulate him. Feijóo told supporters in Madrid, \"I won't promise you miracles; I promise you hard work, I promise you seriousness, and I promise you good management.\" Turnout was 79.1 percent.",
+      "sourceName": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority",
+      "category": "World",
+      "image": {
+        "file": "2026-11-30-spain-election.webp",
+        "alt": "A man on an outdoor stage raises both arms before a nighttime crowd waving Spanish flags and blue party flags",
+        "caption": "People's Party leader Alberto Núñez Feijóo celebrates the party's election win in Madrid on Nov. 29, 2026.",
+        "credit": "Bernat Armangue/AP."
+      }
+    },
+    {
+      "id": "2026-11-29-lakewood-missing-child",
+      "headline": "Lakewood police say the missing 10-year-old has been found safe",
+      "summary": "Lakewood police said Sunday afternoon that 10-year-old Gael Moctezuma-Velasquez has been found safe. He had been missing since about 5:45 p.m. Saturday, when he was last seen at the Orchard Garden Apartments at 1790 Kendall Street. 9NEWS reported he was last seen in a blue top, blue jeans, and white and red Jordan sneakers. The station's update did not say where he was found or what led police to him.",
+      "sourceName": "9NEWS",
+      "sourceUrl": "https://www.9news.com/article/news/local/lakewood-police-ask-for-help-finding-missing-10-year-old/73-eb661a2e-7f74-400b-a374-bed5659a0aaf",
+      "category": "Colorado",
+      "publishedAt": "2026-11-29T15:25:00-07:00",
+      "image": {
+        "file": "2026-11-29-lakewood-missing-child.webp",
+        "alt": "A boy in a blue sweater smiles outdoors beside a red panel that reads Missing Child",
+        "caption": "a photo released with a missing-child alert for 10-year-old Gael Moctezuma-Velasquez.",
+        "credit": "9NEWS."
+      }
+    },
+    {
+      "id": "2026-11-24-mycolorado-app-shutdown",
+      "headline": "myColorado breach notices are set to begin today, and the app stays down",
+      "summary": "Colorado expects to begin direct notices today to about 100,000 myColorado users whose uploaded documents were reached in the Nov. 18 breach, the state's app site said in its latest update. Each notice is supposed to list the files involved for that person. The office said the files were in the documents area and included photos and PDFs of passports, vehicle registrations and insurance cards. Payment information was not involved. The app, which has about 2.1 million users, is still offline, and the state has not given a date for its return. Until it is back, drivers need a physical license. People who are worried can change reused passwords, watch their bank and card accounts, and consider a credit freeze.",
+      "sourceName": "myColorado",
+      "sourceUrl": "https://mycolorado.state.co.us/",
+      "category": "Colorado",
+      "image": {
+        "file": "2026-11-24-mycolorado-app-shutdown.webp",
+        "alt": "A notice on a screen saying the myColorado app is currently unavailable and that the state is investigating",
+        "caption": "a notice that the myColorado app is unavailable while the state investigates.",
+        "credit": "CBS Colorado."
+      }
+    },
+    {
+      "id": "2026-11-27-black-friday-holiday-spending",
+      "headline": "Cyber Monday online spending is forecast to top $15 billion",
+      "summary": "Adobe Analytics now expects U.S. shoppers to spend $15.2 billion to $15.7 billion online today, 7% to 10% more than last Cyber Monday and the first time a single day's online sales would top $15 billion, the Associated Press reported. The firm had earlier forecast about $15.1 billion. Shoppers already spent more than $7 billion online on Thanksgiving and a record $13.1 billion on Black Friday. Adobe has described Cyber Monday as the bigger day of the weekend, even with high inflation and an uncertain economy.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/cybermonday-online-shopping-deals-holiday-gifts-6178b8387c827d72244cf754093a5424",
+      "category": "Economy",
+      "publishedAt": "2026-11-30T08:30:00-05:00",
+      "image": {
+        "file": "2026-11-27-black-friday-holiday-spending.webp",
+        "alt": "A person in a dark jacket and brown pants walks a narrow clothing-store aisle lined with folded garments",
+        "caption": "file photo of a shopper in a clothing store on Broadway in New York on Nov. 10, 2026.",
+        "credit": "Spencer Platt/Getty Images."
+      }
+    },
+    {
+      "id": "2026-11-29-supreme-court-ar15-argument",
+      "headline": "Supreme Court hears AR-15 ban challenges on Wednesday",
+      "summary": "The Supreme Court will hear argument Wednesday on whether the Second and 14th Amendments guarantee a right to possess AR-15-style rifles and similar semiautomatics. The hour of argument, set for 10 a.m. Eastern, covers Khaya v. Cook County, a challenge to a Cook County, Illinois, ban, consolidated with Grant v. Higgins, a challenge to Connecticut's law. On Nov. 23 the court dismissed lead plaintiff Cutberto Viramontes from the Illinois case. The next day it put off Cook County's request to dismiss that case as moot until after the argument. The solicitor general has been granted time to argue. A ruling on the bans is not expected Wednesday.",
+      "sourceName": "SCOTUSblog",
+      "sourceUrl": "https://www.scotusblog.com/2026/11/supreme-court-defers-decision-on-whether-to-dismiss-major-gun-case/",
+      "category": "National"
+    },
+    {
+      "id": "2026-11-28-united-fidelity-bank-closed",
+      "headline": "United Fidelity's Colorado branches open today as First Citizens",
+      "summary": "United Fidelity's branches reopen as First Citizens during normal business hours today, after offices that usually open on Saturday did so then, the FDIC said. The Office of the Comptroller of the Currency closed the Evansville, Indiana, lender Friday and named the FDIC as receiver. First Citizens agreed to assume substantially all of the deposits and assets. As of Sept. 30 the bank had about $5.9 billion in assets and $5.4 billion in deposits, and the failure is estimated to cost the Deposit Insurance Fund $1.83 billion. Customers can keep using their checks and cards. The 22 offices include two in Colorado, at 2480 W. Alameda Ave. in Denver and 978 S. Havana St. in Aurora. Customers should keep using those branches until First Citizens says its other offices can handle the accounts.",
+      "sourceName": "FDIC",
+      "sourceUrl": "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes",
+      "category": "Economy"
+    },
+    {
+      "id": "2026-11-30-denver-november-without-snow",
+      "headline": "Denver is set to finish November with only a trace of snow",
+      "summary": "Denver's official November snowfall is still only a trace, the National Weather Service said. Sunday at the airport reached 50 degrees, with a low of 15, no snow and no significant weather. Through 6 a.m. the month had 0.07 inches of precipitation, 0.57 inches below normal. As of 6 a.m. Monday the airport had recorded no precipitation yet, and the forecast calls for a partly sunny day with a high near 61 and a light south-southwest wind. Rain, possibly mixed with snow, is likely Wednesday night into Thursday morning. The chance of precipitation is 60 percent Wednesday night and 70 percent Thursday, when the high is forecast near 44.",
+      "sourceName": "National Weather Service",
+      "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=39.7392&lon=-104.9903&unit=0&lg=english&FcstType=text",
+      "category": "Weather",
+      "publishedAt": "2026-11-30T06:30:00-07:00"
+    }
+  ]
+}
