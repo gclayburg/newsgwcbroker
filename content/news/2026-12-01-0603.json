@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "title": "Morning Briefing — December 1, 2026",
+  "subtitle": "Nine leading U.S. and Colorado stories for Tuesday morning.",
+  "intro": "Six national stories, one world story and two Colorado stories, as of about 6:03 a.m. Mountain Time on Tuesday, Dec. 1. The Huang and Supreme Court stories are carried forward under the same ids. The Huang photo is from Dec. 3, 2025, and the Denver schools photo is from August. The Fort Hood case, the FAA hearing and the Supreme Court story have no photo.",
+  "publishedAt": "2026-12-01T06:03:00-07:00",
+  "stories": [
+    {
+      "id": "2026-11-30-huang-congress-hearings",
+      "headline": "Jensen Huang sits for a closed-door House interview today",
+      "summary": "Nvidia chief executive Jensen Huang is scheduled Tuesday for a closed-door interview with the House Foreign Affairs Committee and the China Select Committee, his first appearance since he was reinstated. The House Intelligence Committee was dropped from the session on Monday. Its top Democrat, Rep. Jim Himes, said that panel is best placed to ask how export controls were evaded and why Nvidia's most advanced chips ended up in China. A Republican spokesperson said Intelligence will pursue questions that can only be asked in a classified setting. Foreign Affairs Chair Brian Mast expects a transcript about a day after Huang's team reviews it. General counsel Tim Teter is set for Wednesday, and Huang faces a public Senate Banking hearing Thursday.",
+      "sourceName": "NBC News",
+      "sourceUrl": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061",
+      "category": "Technology",
+      "publishedAt": "2026-12-01T05:00:00-05:00",
+      "image": {
+        "file": "2026-11-30-huang-congress-hearings.webp",
+        "alt": "Jensen Huang, in a navy suit and green tie, speaks into a cluster of microphones as reporters and aides crowd around him",
+        "caption": "file photo of Nvidia chief executive Jensen Huang speaking to reporters ahead of a Senate Banking Committee meeting in Washington on Dec. 3, 2025.",
+        "credit": "Reuters, via CNBC."
+      }
+    },
+    {
+      "id": "2026-12-01-senate-democrats-leader",
+      "headline": "Senate Democrats vote today on Schumer or Van Hollen",
+      "summary": "Senate Democrats meet privately today to choose their leader for the incoming majority. Chuck Schumer of New York is favored, and Chris Van Hollen of Maryland is mounting the most serious challenge he has faced. The winner needs 28 votes, a majority of the incoming caucus. NPR reported that Schumer has more than a dozen public supporters and Van Hollen about seven, with many senators still quiet. Schumer said before the Thanksgiving recess, \"We got the votes.\" Van Hollen has said he is feeling positive and has picked up endorsements that include Sen. Elissa Slotkin and Sen.-elect Troy Jackson. Under Schumer, Democrats gained nine seats in the midterms. He has said he will prioritize affordability and accountability.",
+      "sourceName": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+      "category": "National",
+      "publishedAt": "2026-12-01T07:12:00-05:00",
+      "image": {
+        "file": "2026-12-01-senate-democrats-leader.webp",
+        "alt": "Chuck Schumer, in a navy suit and black glasses, speaks with American flags behind him",
+        "caption": "Senate Democratic leader Chuck Schumer.",
+        "credit": "Getty Images, via NBC News."
+      }
+    },
+    {
+      "id": "2026-12-01-california-flood-storm",
+      "headline": "Los Angeles tells people to stay home as a dangerous storm arrives",
+      "summary": "The National Weather Service has posted a rare high-risk outlook for excessive rain Tuesday around Los Angeles, an area home to about 13.2 million people, and warned of life-threatening flash flooding, with rates that could reach 2 inches an hour. Mayor Karen Bass signed a local emergency Monday, urged people to work from home and stay off the roads, and ordered evacuations for 215 properties in burn scars, including Pacific Palisades, Mandeville Canyon, Runyon Canyon and a mobile home park in Sylmar. Fire Chief Jaime Moore said these waterways can go from dry to life-threatening in minutes. Forecasters also warned of high winds and a chance of brief tornadoes. The heaviest rain was expected to ease Wednesday.",
+      "sourceName": "Los Angeles Times",
+      "sourceUrl": "https://www.latimes.com/california/story/2026-11-30/la-bass-storm-prep",
+      "category": "National",
+      "publishedAt": "2026-11-30T18:32:00-08:00",
+      "image": {
+        "file": "2026-12-01-california-flood-storm.webp",
+        "alt": "Mayor Karen Bass speaks at a city podium, gesturing, with fire and police officials standing behind her",
+        "caption": "Los Angeles Mayor Karen Bass at a storm briefing on Nov. 30, 2026.",
+        "credit": "Jason Armond/Los Angeles Times."
+      }
+    },
+    {
+      "id": "2026-12-01-hasan-execution-stay",
+      "headline": "A judge halts the Fort Hood shooter's firing-squad execution",
+      "summary": "A federal judge in Kansas on Monday stayed the execution of Nidal Hasan, the former Army major convicted of killing 13 people and wounding more than 30 in the 2009 shooting at Fort Hood, Texas. The Army had set a firing squad for 1 p.m. Thursday at Fort Hood, which would have been the first U.S. military execution since 1961. U.S. District Judge Anthony Mattivi gave Hasan until June 1 to file a first federal habeas petition and said that without a stay the Army would execute him before any court could consider his claims. The Justice Department appealed the stay to the 10th U.S. Circuit Court of Appeals within an hour and has indicated it may go to the Supreme Court to put Thursday's date back on the calendar.",
+      "sourceName": "The Guardian",
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter",
+      "category": "National",
+      "publishedAt": "2026-11-30T17:19:00-05:00"
+    },
+    {
+      "id": "2026-12-01-kim-china-visit",
+      "headline": "Kim Jong Un meets Xi on his first state visit to China",
+      "summary": "North Korean leader Kim Jong Un arrived in Beijing on Tuesday by armored train and met President Xi Jinping, the first visit by a North Korean leader labeled a state visit since Kim Il Sung's trip in 1982. Kim's wife, Ri Sol Ju, and his sister, Kim Yo Jong, joined the delegation for a red-carpet welcome at the Great Hall of the People. Xi said the two sides should expand trade, cross-border infrastructure and the movement of people and goods, and that China's support for North Korea will not change. Seoul's spy agency expects Kim to leave Thursday. Analysts said the trip is meant to show Beijing's backing as Kim weighs new talks with President Trump.",
+      "sourceName": "CNA",
+      "sourceUrl": "https://www.channelnewsasia.com/east-asia/kim-jong-un-north-korea-china-state-visit-6594361",
+      "category": "World",
+      "publishedAt": "2026-12-01T08:13:00+08:00",
+      "image": {
+        "file": "2026-12-01-kim-china-visit.webp",
+        "alt": "People in a restaurant watch a television showing Xi Jinping, Peng Liyuan, Kim Jong Un and Ri Sol Ju standing before Chinese and North Korean flags",
+        "caption": "a restaurant television shows Xi Jinping and Peng Liyuan with Kim Jong Un and Ri Sol Ju at the Great Hall of the People in Beijing on Dec. 1, 2026.",
+        "credit": "Go Nakamura/Reuters, via CNA."
+      }
+    },
+    {
+      "id": "2026-12-01-faa-bedford-hearing",
+      "headline": "The FAA chief faces Congress over last month's nationwide ground stop",
+      "summary": "FAA Administrator Bryan Bedford testifies before Congress today for the first time since a nationwide ground stop last month led to more than 18,000 flight cancellations in one weekend. The FAA has blamed a contractor's router upgrade that replaced copper lines with fiber-optic cable. Transportation Secretary Sean Duffy is scheduled to testify Wednesday, after a busy Thanksgiving weekend that did not repeat those telecommunications failures. NPR reported that Bedford is expected to ask for more money to modernize aging air-traffic systems. Lawmakers are also likely to ask about the Army's request to resume helicopter flights near Ronald Reagan Washington National Airport, which were halted after a 2025 training collision with an American Airlines jet killed 67 people.",
+      "sourceName": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+      "category": "National",
+      "publishedAt": "2026-12-01T07:12:00-05:00"
+    },
+    {
+      "id": "2026-12-01-colorado-prison-staffing",
+      "headline": "Colorado prisons are hiring, and the shortages are still severe",
+      "summary": "About one in eight jobs in Colorado's state prisons is vacant, and the gaps are wider at some sites: 23 percent at Buena Vista and 22 percent at Sterling, The Colorado Sun reported. Of 1,168 people hired in 2025, 339 left within a year, the state employees union said. Staff said teachers and case managers are still pulled onto security posts, and that some employees sleep in cars or campers after 16-hour shifts. A $10.9 million pilot for six Cañon City prisons has sped hiring. From July through November those prisons hired 320 officers, compared with 142 in the same months of 2025, and since Oct. 1 case workers and teachers there have returned to their own jobs.",
+      "sourceName": "The Colorado Sun",
+      "sourceUrl": "https://coloradosun.com/2026/12/01/staffing-shortages-colorado-department-of-corrections/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-01T04:03:00-07:00",
+      "image": {
+        "file": "2026-12-01-colorado-prison-staffing.webp",
+        "alt": "An aerial view of a sprawling concrete prison complex on dry grassland, with fences, guard towers and low outbuildings",
+        "caption": "Sterling Correctional Facility, Colorado's largest state prison, on Nov. 17, 2026.",
+        "credit": "Cheney Orr/The Colorado Sun, via Report for America."
+      }
+    },
+    {
+      "id": "2026-12-01-denver-school-goals",
+      "headline": "A split Denver school board approves the superintendent's goals",
+      "summary": "The Denver school board voted 4-2 Monday to approve Superintendent Alex Marrero's goals for this school year, after he said he was frustrated, not defensive. Vice President Monica Hunter and member John Youngquist voted no. They wanted test-score targets for Asian and Native American students added to goals that already cover Black and Latino students, students with disabilities and multilingual students. Staff said Native American students are about half of 1 percent of the district's 89,000 students, so a few scores can swing the result. The newest member, Caron Blanke, abstained 11 days after her appointment. The goals include lifting grades 3-8 reading from 42.5 percent meeting expectations to 43 percent, and math from 35 percent to 37 percent.",
+      "sourceName": "Chalkbeat",
+      "sourceUrl": "https://www.chalkbeat.org/colorado/2026/12/01/split-denver-school-board-approves-superintendent-yearly-goals/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-01T03:52:00+00:00",
+      "image": {
+        "file": "2026-12-01-denver-school-goals.webp",
+        "alt": "Superintendent Alex Marrero, in a black DPS sweater, talks with students and adults in a school hallway lined with orange lockers",
+        "caption": "file photo of Denver Public Schools Superintendent Alex Marrero with students on the first day of school in August.",
+        "credit": "Jimena Peck for Chalkbeat."
+      }
+    },
+    {
+      "id": "2026-11-29-supreme-court-ar15-argument",
+      "headline": "Supreme Court hears AR-15 ban challenges on Wednesday",
+      "summary": "The Supreme Court hears argument Wednesday on whether the Second and 14th Amendments guarantee a right to possess AR-15-style rifles and similar semiautomatics. The hour of argument, set for 10 a.m. Eastern, covers Khaya v. Cook County, a challenge to a Cook County, Illinois, ban, consolidated with Grant v. Higgins, a challenge to Connecticut's law. Congress banned these weapons in 1994, and that ban expired a decade later. NPR reported that at least 16 million are now in circulation, and that lower courts have mostly upheld state bans. A ruling is not expected Wednesday.",
+      "sourceName": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+      "category": "National",
+      "publishedAt": "2026-12-01T07:12:00-05:00"
+    }
+  ]
+}
