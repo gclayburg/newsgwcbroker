@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-02",
+  "title": "Morning Briefing — December 2, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Wednesday morning.",
+  "intro": "Six national stories, two world stories and two Colorado stories, as of about 6:06 a.m. Mountain Time on Wednesday, Dec. 2. Carried stories keep their original ids. The Huang photo is from Dec. 3, 2025, and the Aurora detention photo is from July 2019. The Supreme Court, FAA and Fort Hood stories have no photo.",
+  "publishedAt": "2026-12-02T06:06:00-07:00",
+  "stories": [
+    {
+      "id": "2026-11-29-supreme-court-ar15-argument",
+      "headline": "Supreme Court hears AR-15 ban challenges this morning",
+      "summary": "The Supreme Court hears argument at 10 a.m. Eastern on whether the Second and 14th Amendments guarantee a right to possess AR-15-style rifles. The hour covers Viramontes v. Cook County, a challenge to a Cook County, Illinois, ban, consolidated with Grant v. Higgins, a challenge to Connecticut's law, enacted after the 2012 Sandy Hook shooting. California, New York, eight other states and the District of Columbia have similar bans that a ruling could affect. Congress banned these weapons in 1994, and that ban expired a decade later. NPR has reported that at least 16 million are now in circulation and that lower courts have mostly upheld state bans. A ruling is not expected Wednesday.",
+      "sourceName": "NBC News",
+      "sourceUrl": "https://www.nbcnews.com/politics/politics-news/live-blog/supreme-court-arguments-ar15-ban-trump-nvidia-live-updates-rcna612276",
+      "category": "National",
+      "publishedAt": "2026-12-02T07:36:00-05:00"
+    },
+    {
+      "id": "2026-12-01-senate-democrats-leader",
+      "headline": "Schumer keeps the Senate Democratic leadership, 38-12",
+      "summary": "Chuck Schumer of New York defeated Chris Van Hollen of Maryland on Tuesday in a secret-ballot vote for Senate Democratic leader, 38-12. Democrats will hold 56 seats in January after the midterms, and Schumer has led the caucus since 2017. He called the result one of the greatest honors of his life and said he is focused on 2027. Sen. Jon Ossoff abstained. Sen. Chris Murphy remains away after a stroke, and Sen. Amy Klobuchar said she would not vote because she is resigning to become Minnesota's governor. Sen.-elect Josh Turek said he voted for Sen. Tammy Duckworth. Incoming minority leader John Thune said he and Schumer will still have to find ways to get basic business done.",
+      "sourceName": "CBS News",
+      "sourceUrl": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/",
+      "category": "National",
+      "publishedAt": "2026-12-01T23:39:00-05:00",
+      "image": {
+        "file": "2026-12-01-senate-democrats-leader.webp",
+        "alt": "Chuck Schumer, in a navy suit and black glasses, speaks with American flags behind him",
+        "caption": "Senate Democratic leader Chuck Schumer.",
+        "credit": "Getty Images, via NBC News."
+      }
+    },
+    {
+      "id": "2026-11-30-huang-congress-hearings",
+      "headline": "House chairs say Huang showed a willful blindness on chips and China",
+      "summary": "Nvidia chief executive Jensen Huang finished a closed-door House interview Tuesday, and the committee chairs said it did not satisfy them. Foreign Affairs Chair Brian Mast said he mostly heard that Huang did not recall or did not know, and called that a willful blindness where national security meets Nvidia's chips. China Select Chair John Moolenaar said Huang seemed naive about the Chinese Communist Party and was coached by a roomful of lawyers. Huang said he did not believe Alice Huang, a former Megaspeed executive with whom he had an affair, was a Chinese intelligence asset. Rep. Ro Khanna said Huang described Vice President JD Vance assuring the board he was not a security threat. General counsel Tim Teter is set for Wednesday, and Huang faces a public Senate Banking hearing Thursday.",
+      "sourceName": "CBS News",
+      "sourceUrl": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/",
+      "category": "Technology",
+      "publishedAt": "2026-12-01T23:39:00-05:00",
+      "image": {
+        "file": "2026-11-30-huang-congress-hearings.webp",
+        "alt": "Jensen Huang, in a navy suit and green tie, speaks into a cluster of microphones as reporters and aides crowd around him",
+        "caption": "file photo of Nvidia chief executive Jensen Huang speaking to reporters ahead of a Senate Banking Committee meeting in Washington on Dec. 3, 2025.",
+        "credit": "Reuters, via CNBC."
+      }
+    },
+    {
+      "id": "2026-12-01-california-flood-storm",
+      "headline": "A man is presumed dead as Southern California flooding continues",
+      "summary": "A slow-moving storm brought flash floods, mudslides and rescues across Los Angeles and Ventura counties on Tuesday, and heavy rain and gusty winds were still possible Wednesday. The National Weather Service said one Ventura County spot recorded 8.99 inches of rain. A 72-year-old man was swept from his home in floodwater and is presumed dead after a search became a recovery; officials have not named him. About 29,000 customers were without power at the peak, and more than 500 flights at Los Angeles International were delayed, with 27 canceled. Residents of about 200 homes in high-risk areas had been told to evacuate, and officials said saturated hillsides would keep the risk up into Wednesday.",
+      "sourceName": "BBC",
+      "sourceUrl": "https://www.bbc.com/news/articles/cq36gz582ex6o",
+      "category": "National",
+      "image": {
+        "file": "2026-12-01-california-flood-storm.webp",
+        "alt": "Mayor Karen Bass speaks at a city podium, gesturing, with fire and police officials standing behind her",
+        "caption": "Los Angeles Mayor Karen Bass at a storm briefing on Nov. 30, 2026.",
+        "credit": "Jason Armond/Los Angeles Times."
+      }
+    },
+    {
+      "id": "2026-12-01-faa-bedford-hearing",
+      "headline": "Duffy tells senators a router clash caused last month's ground stop",
+      "summary": "Transportation Secretary Sean Duffy testifies Wednesday on November's nationwide ground stop and a request for about $50 billion to rebuild air-traffic systems, up from $30 billion. In written testimony released Tuesday night, he said the failure has been addressed and that other outages remain possible until the aging system is replaced. FAA Administrator Bryan Bedford told the House that a bad router installation caused the breakdown. Contractor L3Harris said two kinds of routers were incompatible, and a copper-to-fiber upgrade flooded the network with messages. It said it has added safeguards and asked the manufacturer for a software fix. The request would fund up to 140 towers and as many as five new en route centers.",
+      "sourceName": "ABC News",
+      "sourceUrl": "https://abcnews.com/Politics/transportation-secretary-duffy-testify-ground-stop-50b-funding/story?id=138536973",
+      "category": "National"
+    },
+    {
+      "id": "2026-12-01-kim-china-visit",
+      "headline": "Kim and Xi talk over tea on the second day of his China visit",
+      "summary": "North Korean leader Kim Jong Un and President Xi Jinping met again Wednesday at Zhongnanhai, the Communist Party leadership compound in Beijing, and stressed closer exchanges, China's Xinhua news agency said. The leaders and their wives talked over tea on the second day of Kim's state visit, the first by a North Korean leader labeled a state visit since Kim Il Sung's trip in 1982. Xinhua said Kim expressed a desire to lift the relationship to a new historical height. Kim's wife, Ri Sol Ju, and his sister, Kim Yo Jong, are with the delegation. Seoul's spy agency has expected Kim to leave Thursday. Analysts have said the trip is meant to show Beijing's backing as Kim weighs new talks with President Trump.",
+      "sourceName": "Kyodo News",
+      "sourceUrl": "https://english.kyodonews.net/articles/-/93208",
+      "category": "World",
+      "image": {
+        "file": "2026-12-01-kim-china-visit.webp",
+        "alt": "People in a restaurant watch a television showing Xi Jinping, Peng Liyuan, Kim Jong Un and Ri Sol Ju standing before Chinese and North Korean flags",
+        "caption": "a restaurant television shows Xi Jinping and Peng Liyuan with Kim Jong Un and Ri Sol Ju at the Great Hall of the People in Beijing on Dec. 1, 2026.",
+        "credit": "Go Nakamura/Reuters, via CNA."
+      }
+    },
+    {
+      "id": "2026-12-02-eisenkot-coalition",
+      "headline": "Eisenkot adds Bennett's party and is still short of a majority",
+      "summary": "Gadi Eisenkot, the former Israeli military chief trying to replace Benjamin Netanyahu, said Tuesday he had reached a coalition deal with the Together party of former Prime Minister Naftali Bennett. He already had agreements with the right-wing Israel Our Home and the left-wing Democrats. Reuters reported that Eisenkot and those three partners hold 48 of the Knesset's 120 seats, short of the 61 needed for a majority. He said he and his partners intend to move quickly to present a government. His office also said he spoke with President Trump about Iran, Hamas, and the Abraham Accords. Trump told Axios the call was respectful and that Eisenkot seemed like a good man.",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/3fec1b0a85a0/world/israels-eisenkot-reaches-coalition-agreement-with-centre-right-political-party-2026-12-01/",
+      "category": "World",
+      "publishedAt": "2026-12-01T12:29:00+00:00",
+      "image": {
+        "file": "2026-12-02-eisenkot-coalition.webp",
+        "alt": "Gadi Eisenkot, gray-haired in a dark suit and red patterned tie, stands before a blue backdrop with Hebrew lettering and Stars of David",
+        "caption": "Gadi Eisenkot at a Yashar party meeting in the Knesset in Jerusalem on Nov. 30, 2026.",
+        "credit": "Ronen Zvulun/Reuters."
+      }
+    },
+    {
+      "id": "2026-12-01-hasan-execution-stay",
+      "headline": "The Fort Hood shooter's firing-squad date stays on hold",
+      "summary": "A federal judge in Kansas has stayed the execution of Nidal Hasan, the former Army major convicted of killing 13 people and wounding more than 30 at Fort Hood in 2009. The Army had set a firing squad for 1 p.m. Thursday, which would have been the first U.S. military execution since 1961. Judge Anthony Mattivi gave Hasan until June 1, 2027, to file a first federal habeas petition. Hasan, now represented by ACLU lawyers, plans to argue that President Trump and Defense Secretary Pete Hegseth overstepped the Army secretary's authority, including an early plan to livestream the execution. The Justice Department has asked an appeals court to restore Thursday's date. Survivor Kathy Platoni called another stay outrageous after 17 years.",
+      "sourceName": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/01/nx-s1-6058239/federal-judge-delays-execution-of-fort-hood-shooter",
+      "category": "National",
+      "publishedAt": "2026-12-01T06:47:00-05:00"
+    },
+    {
+      "id": "2026-12-02-aurora-tb-records",
+      "headline": "Aurora detention operator turns over tuberculosis records",
+      "summary": "GEO Group, which runs the Aurora immigrant detention center for ICE, has given Colorado public-health investigators records it fought for months, The Colorado Sun reported. The state sued in August after GEO refused an order tied to a confirmed tuberculosis case in a detainee. GEO said federal officials had told it to withhold the files. A filing last week said GEO is now authorized to respond. It turned over documents on Nov. 20 that cover only part of the order, and its lawyers said they will hear what else the state needs. Sen. John Hickenlooper visited in August and left frustrated by the lack of cooperation. Judge Philip Brimmer set a hearing later this month if the case is not resolved. Homeland Security and ICE have until mid-month to answer the lawsuit.",
+      "sourceName": "The Colorado Sun",
+      "sourceUrl": "https://coloradosun.com/2026/12/02/aurora-ice-detention-center-tuberculosis-lawsuit/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-02T03:45:00-07:00",
+      "image": {
+        "file": "2026-12-02-aurora-tb-records.webp",
+        "alt": "A blue and white GEO sign reading Aurora ICE Processing Center stands in front of a low brown building flying the Colorado and United States flags",
+        "caption": "file photo of the GEO immigration detention center in Aurora on July 22, 2019.",
+        "credit": "Jesse Paul, The Colorado Sun."
+      }
+    },
+    {
+      "id": "2026-12-02-colorado-trail-floods",
+      "headline": "November floods erase 20 miles of the Colorado Trail near Durango",
+      "summary": "About 20 miles of the Colorado Trail along Junction Creek, the last stretch into Durango, was buried or washed out in November flooding, the Durango Herald reported. San Juan National Forest spokeswoman Lorena Williams said the trail largely no longer exists and that hiking it is closer to cross-country travel. Two bridges were destroyed, one near Gudy's Rest and the Walls Gulch bridge about 14 miles up, which may need materials flown in by helicopter. The Forest Service has not closed the trail, but Williams said most people will not try it. Partners are documenting the damage and hope to start rebuilding in 2027. About 500 people finish the full trail each year, the Colorado Trail Foundation says. Hundreds of other miles of forest trails still need to be assessed.",
+      "sourceName": "Durango Herald",
+      "sourceUrl": "https://www.durangoherald.com/articles/news/november-floods-destroy-bridges-wash-away-20-miles-of-colorado-trail/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-02T05:00:00-07:00",
+      "image": {
+        "file": "2026-12-02-colorado-trail-floods.webp",
+        "alt": "Trail signs beside a rocky wash, including a caution notice that the trail is not passable a half mile ahead because of rockfall",
+        "caption": "flood damage on the Colorado Trail northwest of Durango on Nov. 10, 2026.",
+        "credit": "Jerry McBride/Durango Herald."
+      }
+    }
+  ]
+}
