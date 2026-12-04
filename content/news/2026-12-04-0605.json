@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "title": "Morning Briefing — December 4, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Friday morning.",
+  "intro": "Five national stories, two world stories and three Colorado stories, as of about 6:05 a.m. Mountain Time on Friday, Dec. 4. Carried stories keep their original ids. The Hasan photo is from 2015, and the Hudson photo is from Nov. 16. The jobs, Bolton, encryption, Hormuz, Syria, snow and myColorado stories have no photo.",
+  "publishedAt": "2026-12-04T06:05:00-07:00",
+  "stories": [
+    {
+      "id": "2026-11-30-huang-congress-hearings",
+      "headline": "Huang tells senators Nvidia chips are being smuggled into China",
+      "summary": "Nvidia chief executive Jensen Huang told the Senate Banking Committee on Thursday that computers containing the company's chips are being smuggled, the BBC reported, while saying Nvidia had not knowingly sold restricted chips to customers it thought would send them to China. Senators from both parties pressed him on his affair with Alice Huang, a former Megaspeed executive accused of links to Chinese intelligence. He said he shared no sensitive information and did not believe she was a spy. He said site visits found no evidence Megaspeed diverted chips, though a 2025 visit left some boxes off limits and the firm was later put on a no-ship list. Chairman Tim Scott and Sen. Elizabeth Warren indicated they would subpoena Nvidia's board.",
+      "sourceName": "BBC",
+      "sourceUrl": "https://www.bbc.com/news/articles/cmrrgn7k29wdo",
+      "category": "Technology",
+      "publishedAt": "2026-12-04T06:00:00-07:00",
+      "image": {
+        "file": "2026-11-30-huang-congress-hearings-3.webp",
+        "alt": "Jensen Huang, gray-haired with glasses, speaks into a microphone and gestures with both hands at a Senate hearing table labeled Mr. Jensen Huang",
+        "caption": "Nvidia chief executive Jensen Huang testifies before the Senate Banking Committee on Dec. 3, 2026.",
+        "credit": "Getty Images, via BBC."
+      }
+    },
+    {
+      "id": "2026-12-01-hasan-execution-stay",
+      "headline": "Hasan's firing squad stays set for Saturday as the Court weighs a stay",
+      "summary": "Nidal Hasan remains scheduled for a firing squad at 1 p.m. Central on Saturday at Fort Hood, and the Supreme Court had not ruled early Friday on his request to stop it. The former Army major was convicted of killing 13 people and wounding more than 30 in the 2009 attack. A federal judge in Kansas had stayed the execution so he could file a first habeas petition. The 10th Circuit lifted that stay on Wednesday, and Acting Army Secretary Adam Telle moved the execution from Thursday to Saturday so witnesses could travel. Hasan's lawyers say an execution now would be the first modern federal or military execution without a counseled first habeas review. Solicitor General D. John Sauer asked the justices to let it proceed. If it goes ahead, it would be the military's first execution since 1961.",
+      "sourceName": "SCOTUSblog",
+      "sourceUrl": "https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/",
+      "category": "National",
+      "publishedAt": "2026-12-03T00:00:00-05:00",
+      "image": {
+        "file": "2026-12-01-hasan-execution-stay.webp",
+        "alt": "Nidal Hasan, balding with a dark beard, faces the camera in an orange jail shirt",
+        "caption": "file photo of Nidal Hasan in 2015.",
+        "credit": "NBC News."
+      }
+    },
+    {
+      "id": "2026-12-04-jobless-claims-low",
+      "headline": "New jobless claims fall to 181,000, the lowest since 1969",
+      "summary": "The number of Americans filing new claims for unemployment benefits fell to 181,000 in the week ending Nov. 28, the Labor Department said Thursday, down 10,000 from a revised 191,000 the week before. The Associated Press said that is the lowest level since May 1969. The four-week average slipped to 194,000. The week included Thanksgiving, a period when the figures often swing. Insured unemployment, a measure of people still receiving benefits, rose by 44,000 to 1,730,000 in the week ending Nov. 21. The November hiring report is due later Friday.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/jobs-layoffs-economy-consumers-e4f86442b550736793527887f84f4cbb",
+      "category": "Markets",
+      "publishedAt": "2026-12-03T08:30:00-05:00"
+    },
+    {
+      "id": "2026-12-04-bolton-sentencing",
+      "headline": "Bolton faces sentencing over classified material sent to relatives",
+      "summary": "Former national security adviser John Bolton is due to be sentenced Friday in federal court in Greenbelt, Maryland, after pleading guilty in June to unlawfully retaining classified information. Prosecutors are asking Judge Theodore D. Chuang for five years, the cap in the plea deal, plus a $2.25 million fine Bolton agreed to pay. They say he sent classified notes about his time in office to two relatives for a book, and that a hacker linked to Iran later obtained some of that material from his email. His lawyer, Abbe Lowell, asked for probation, writing that Bolton is remorseful. Bolton, 77, became a critic of President Trump after leaving the first administration in 2019.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/bolton-trump-classified-information-sentence-3651cef49f0a7c6d6ea4a0cec0a59842",
+      "category": "National",
+      "publishedAt": "2026-12-04T05:00:00-05:00"
+    },
+    {
+      "id": "2026-12-04-encryption-warning",
+      "headline": "NSA and major tech firms urge a faster move to post-quantum encryption",
+      "summary": "The National Security Agency said Wednesday that frontier AI companies had disclosed discoveries that affect some cryptographic systems now in use, and it told operators of national security systems to speed a shift to post-quantum cryptography. The agency said adversaries are already collecting encrypted data to unlock later, and that some firmware and hardware roots of trust are hard to change once a device is fielded. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle then backed U.S. guidance to adopt National Institute of Standards and Technology post-quantum standards and to migrate as soon as possible. The Associated Press described the statements as a rare public alignment between the government and those companies.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-a3b2a091e71e6ab8c166fe07f1cbe0cf",
+      "category": "Technology",
+      "publishedAt": "2026-12-03T12:00:00-05:00"
+    },
+    {
+      "id": "2026-12-04-hormuz-mines",
+      "headline": "Iran says three tankers hit mines in the Strait of Hormuz",
+      "summary": "Iran's Revolutionary Guard Navy said Friday that three tankers trying to pass through the Strait of Hormuz struck mines since Thursday night, causing fires and explosions, the Associated Press reported. The Guard said two other tankers traveling with them turned back. The claim comes as Iran has tried and failed to break the U.S. military's hold on the strait, and as Tehran hosts a summit of Eurasian neighbors that it presents as a show of the limits of U.S. sanctions.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/mideast-iran-saudi-yemen-israel-december-4-2026-ccff1468a2a8e87631164e28f37b5ffc",
+      "category": "World",
+      "publishedAt": "2026-12-04T05:07:00-07:00"
+    },
+    {
+      "id": "2026-12-04-syrian-officers-saudi",
+      "headline": "Syria's navy chief and three officers are killed at a Saudi base",
+      "summary": "A strike Thursday by Yemen's Houthis on a military base in Saudi Arabia killed Syria's navy commander and three other Syrian officers, officials told the Associated Press. Defense Minister Murhaf Abu Qasra named the senior officer as Maj. Gen. Mohammed al-Saud and said the four died during a joint training exercise. The ministry had first called it an accidental error. Houthi spokesman Brig. Gen. Yahya Saree said the group killed or wounded a large number of Saudi officers in attacks on two southern camps. He did not mention Syrians, and it was not clear whether he meant the same strike. Syria has sent a small number of personnel to the kingdom under a defense agreement signed in November.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937",
+      "category": "World",
+      "publishedAt": "2026-12-03T14:00:00-05:00"
+    },
+    {
+      "id": "2026-12-04-colorado-weekend-snow",
+      "headline": "A weekend storm watch follows Denver's first measurable snow",
+      "summary": "The National Weather Service has a winter storm watch for Saturday into Sunday over the southern and southeastern Denver suburbs, where 6 to 10 inches are possible, and parts of the northeast plains, where 9NEWS said 4 to 9 inches could come with winds near 50 mph. The station's most likely forecast for Denver is 3 to 6 inches, starting around 6 p.m. Saturday, overlapping the Parade of Lights and the state football championships in Fort Collins. Thursday already brought Denver's first measurable snow, a tenth of an inch at the airport, after a daily rainfall record of 0.83 inches, CBS Colorado reported. Avalanche danger is considerable near and above treeline in parts of the central and southern mountains.",
+      "sourceName": "9NEWS",
+      "sourceUrl": "https://www.9news.com/article/weather/weather-impact/winter-storm-watch-i-colorado-weather-impact-alert/73-4e2b046e-0202-44e5-a575-7047cba39945",
+      "category": "Colorado",
+      "publishedAt": "2026-12-04T04:50:00-07:00"
+    },
+    {
+      "id": "2026-12-04-hudson-ice-halt",
+      "headline": "Judge blocks work on a 1,200-bed ICE detention site in Hudson",
+      "summary": "U.S. District Judge S. Kato Crews has temporarily barred further renovation, construction or operation of the planned Big Horn immigration detention facility in Hudson until the government finishes an environmental review. Colorado Public Radio reported that the former prison, closed for 12 years, could hold up to 1,200 people and nearly double the town's population. Attorney General Phil Weiser, now governor-elect, sued in September, arguing the government skipped the required look at effects on the town, air, water and infrastructure. Crews wrote that a delay at this one site had not been shown to impede immigration enforcement. Weiser called the ruling a victory for Hudson and the rule of law.",
+      "sourceName": "Colorado Public Radio",
+      "sourceUrl": "https://www.cpr.org/2026/12/02/ice-detention-center-hudson-temporarily-blocked/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-02T22:22:00-07:00",
+      "image": {
+        "file": "2026-12-04-hudson-ice-halt.webp",
+        "alt": "A long, low concrete building behind coiled razor wire, light poles and dry grass under a clear sky",
+        "caption": "file photo of the former Hudson correctional facility on Nov. 16, 2026.",
+        "credit": "CBS Colorado."
+      }
+    },
+    {
+      "id": "2026-12-03-mycolorado-breach-notices",
+      "headline": "myColorado digital IDs are back, but the rest of the app is not",
+      "summary": "Existing myColorado users can again open a Colorado digital ID after updating the app and signing in with a text-message code, the Governor's Office of Information Technology said Thursday. New accounts and other features, including uploaded documents, stay offline after the Nov. 18 breach. Officials estimate files belonging to about 100,000 of the app's 2.1 million users were involved, such as passports, registrations and insurance cards. Payment data was not. Chief information officer Sarah Tuneberg said the remaining services would not be rushed. People whose files were involved can expect Experian letters this week that name the documents and offer credit monitoring. Until the rest returns, the state is pointing residents to agency websites for renewals.",
+      "sourceName": "Colorado Public Radio",
+      "sourceUrl": "https://www.cpr.org/2026/12/03/the-mycolorado-app-is-partially-back-online/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-03T14:48:00-07:00"
+    }
+  ]
+}
