@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "title": "Morning Briefing — December 5, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Saturday morning.",
+  "intro": "Three world stories, three national and economic stories and four Colorado stories, as of about 6:03 a.m. Mountain Time on Saturday, Dec. 5. Carried stories keep their original ids. The Hasan photo is from 2015, the Colorado State photo is from the Nov. 28 game against Boise State, and the Hudson photo is from Nov. 16. The F-16, Pakistan, Bolton, jobs, tunnel fire, snow and myColorado stories have no photo.",
+  "publishedAt": "2026-12-05T06:03:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-05-f16-hormuz-rescue",
+      "headline": "F-16 goes down over the Strait of Hormuz; a drone boat rescues the pilot",
+      "summary": "An F-16 went down Friday over the Strait of Hormuz, and a U.S. official told the Associated Press that a drone boat helped rescue the pilot. President Trump said the pilot was fine and in great shape. He said it was unclear whether the jet was shot down or had a mechanical problem as the war with Iran stretches past nine months. The strait is a main route for energy shipments that the conflict has disrupted.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/f16-pilot-rescued-strait-hormuz-96ed1f4b390d5e3e8be845d7e1181b46",
+      "category": "World"
+    },
+    {
+      "id": "2026-12-01-hasan-execution-stay",
+      "headline": "Supreme Court lets Hasan's firing squad proceed Saturday at Fort Hood",
+      "summary": "The Supreme Court refused Friday to halt the execution of former Army Maj. Nidal Hasan, clearing the way for a firing squad at Fort Hood on Saturday at 1 p.m. Central. The brief unsigned order gave no explanation and noted no dissents. Hasan was convicted of killing 13 people and wounding more than 30 in the 2009 attack at the same base. His lawyers had asked the justices to let him pursue a first federal habeas petition with counsel. After the order, they filed a new emergency request in federal court in Kansas, less than 24 hours before an execution that would be the military's first since 1961.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-supreme-court-5ff014580e581425749a95ec80ebd4a5",
+      "category": "National",
+      "publishedAt": "2026-12-04T22:05:00-07:00",
+      "image": {
+        "file": "2026-12-01-hasan-execution-stay.webp",
+        "alt": "Nidal Hasan, balding with a dark beard, faces the camera in an orange jail shirt",
+        "caption": "file photo of Nidal Hasan in 2015.",
+        "credit": "NBC News."
+      }
+    },
+    {
+      "id": "2026-12-05-pakistan-mine-hostages",
+      "headline": "Five killed in an attack on a Pakistan mine camp; hostages still held",
+      "summary": "Four civilians and a member of Pakistan's security forces were killed after gunmen attacked a camp at a copper and gold mining project in Balochistan, a top provincial official said Saturday. About two dozen people, including several foreigners, were still being held. Sarfraz Bugti, the province's chief minister, said security forces had rescued 950 people, including foreign nationals, and cleared much of the camp in Chagai district, with an operation still under way. The Australian government was the first to say two of its citizens were among the hostages.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/pakistan-mine-attack-balochistan-foreign-hostages-4ff3de6b25722bbe7c1442e28301a68b",
+      "category": "World",
+      "publishedAt": "2026-12-05T05:56:00-07:00"
+    },
+    {
+      "id": "2026-12-05-bolton-sentence",
+      "headline": "Bolton is sentenced to six months over classified notes sent to relatives",
+      "summary": "Former national security adviser John Bolton was sentenced Friday to six months in federal prison for sending classified information to relatives. U.S. District Judge Theodore Chuang in Greenbelt, Maryland, said probation would be insufficient. Prosecutors had asked for five years, the cap in Bolton's June plea deal, on top of a $2.25 million fine he agreed to pay. Bolton told the court he had erred seriously in mishandling the material. He had sent diary notes from his time in office to two relatives, and a hacker linked to Iran later reached his personal email.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/bolton-trump-classified-information-sentence-3651cef49f0a7c6d6ea4a0cec0a59842",
+      "category": "National"
+    },
+    {
+      "id": "2026-12-05-november-jobs",
+      "headline": "Employers cut 6,000 jobs in November as unemployment falls to 4 percent",
+      "summary": "U.S. employers cut 6,000 jobs in November, the Labor Department said Friday, far short of the roughly 90,000 gain economists had expected. Revisions removed 78,000 jobs from the September and October counts. The unemployment rate fell to 4 percent, the lowest since January 2025, as 178,000 people left the labor force. Hotels, restaurants and bars cut more than 26,000 jobs, and transportation and warehousing shed nearly 13,000.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/jobs-unemployment-artificial-intelligence-trump-inflation-960e9cbeb042b9d0ef9607ade6684ae9",
+      "category": "Markets",
+      "publishedAt": "2026-12-04T08:30:00-05:00"
+    },
+    {
+      "id": "2026-12-05-fujian-tunnel-fire",
+      "headline": "A highway tunnel fire in China's Fujian province kills 26",
+      "summary": "At least 26 people died after a truck caught fire inside the Jikeng Tunnel on a highway in Fujian province, state media told the BBC. Twenty-two people were dead at the scene and four more died after reaching a hospital. The trailer's tires caught fire about 600 meters from the exit. State media said the driver unhitched the tractor and drove off, leaving the burning trailer, whose cargo included woven bags and plastic goods. Most of the dead were passengers on a bus trapped behind it. A truck driver was taken into custody, and local authorities are investigating.",
+      "sourceName": "BBC",
+      "sourceUrl": "https://www.bbc.com/news/articles/cmg46g5657e6o",
+      "category": "World"
+    },
+    {
+      "id": "2026-12-04-colorado-weekend-snow",
+      "headline": "Winter storm warning covers the Palmer Divide as Denver braces for snow",
+      "summary": "A winter storm warning covers the Palmer Divide and stretches onto the eastern plains for Saturday into Sunday, CBS Colorado reported. Parts of southern Douglas County could see 4 to 10 inches, with 3 to 9 inches from northern Douglas and Elbert counties east along Interstate 70. The Denver metro forecast is 2 to 5 inches from Saturday night into early Sunday afternoon, and 1 to 3 inches from north of Denver toward Fort Collins. Gusts of 40 to 50 mph could bring blizzard-like conditions on the plains by Sunday morning. Highs Sunday are expected in the 20s and 30s.",
+      "sourceName": "CBS Colorado",
+      "sourceUrl": "https://www.cbsnews.com/colorado/news/weekend-wallop-set-to-bring-snow-and-slippery-travel-this-weekend/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-04T23:13:00-07:00"
+    },
+    {
+      "id": "2026-12-05-csu-mora-weber-lawsuits",
+      "headline": "Fired Colorado State coach Mora and athletic director Weber sue the school",
+      "summary": "Fired Colorado State football coach Jim Mora sued the university and system chancellor Tony Frank on Friday, and fired athletic director John Weber has filed his own case. Mora's suit, in Larimer County, accuses CSU of a sham investigation and of denying him due process after he was fired for cause over the athletic department's training and medical staff. The university said he showed a pattern of intimidating, demeaning and unprofessional behavior. His contract would pay about 75 percent of the remaining term, roughly $8 million, if the firing was without cause. He went 3-9 in his only season. Weber's suit says Frank retaliated after Weber pressed concerns about sports-medicine care, including a January case a later review called a near miss.",
+      "sourceName": "Colorado Public Radio",
+      "sourceUrl": "https://www.cpr.org/2026/12/04/csu-coach-jim-mora-john-weber-sue-lawsuits/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-04T18:35:00-07:00",
+      "image": {
+        "file": "2026-12-05-csu-mora-weber-lawsuits.webp",
+        "alt": "Colorado State coach Jim Mora, in a black puffer jacket and cap, gestures while talking with a player in a green jersey and a gold helmet numbered 1",
+        "caption": "Colorado State coach Jim Mora talks with safety D'Mon Brinson during a game against Boise State in Fort Collins on Nov. 28, 2026.",
+        "credit": "David Zalubowski/Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-03-mycolorado-breach-notices",
+      "headline": "myColorado digital IDs stay available while other features remain down",
+      "summary": "Existing myColorado users can still open a Colorado digital ID after updating the app and signing in, and the state's outage page on Saturday still showed Thursday's restoration as the latest update. New accounts and other features, including uploaded documents, remain offline after the Nov. 18 breach. Officials estimate files belonging to about 100,000 of the app's 2.1 million users were involved, such as passports, registrations and insurance cards. Payment data was not. People whose files were involved were told to expect Experian letters this week naming the documents and offering credit monitoring. Until the rest returns, the state is pointing residents to agency websites for renewals.",
+      "sourceName": "Colorado Public Radio",
+      "sourceUrl": "https://www.cpr.org/2026/12/03/the-mycolorado-app-is-partially-back-online/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-03T14:48:00-07:00"
+    },
+    {
+      "id": "2026-12-04-hudson-ice-halt",
+      "headline": "Judge blocks work on a 1,200-bed ICE detention site in Hudson",
+      "summary": "U.S. District Judge S. Kato Crews has temporarily barred further renovation, construction or operation of the planned Big Horn immigration detention facility in Hudson until the government finishes an environmental review. Colorado Public Radio reported that the former prison, closed for 12 years, could hold up to 1,200 people and nearly double the town's population. Attorney General Phil Weiser, now governor-elect, sued in September, arguing the government skipped the required look at effects on the town, air, water and infrastructure. Crews wrote that a delay at this one site had not been shown to impede immigration enforcement. Weiser called the ruling a victory for Hudson and the rule of law.",
+      "sourceName": "Colorado Public Radio",
+      "sourceUrl": "https://www.cpr.org/2026/12/02/ice-detention-center-hudson-temporarily-blocked/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-02T22:22:00-07:00",
+      "image": {
+        "file": "2026-12-04-hudson-ice-halt.webp",
+        "alt": "A long, low concrete building behind coiled razor wire, light poles and dry grass under a clear sky",
+        "caption": "file photo of the former Hudson correctional facility on Nov. 16, 2026.",
+        "credit": "CBS Colorado."
+      }
+    }
+  ]
+}
