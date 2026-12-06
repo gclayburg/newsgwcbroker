@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-06",
+  "title": "Morning Briefing — December 6, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Sunday morning.",
+  "intro": "Four world stories, three national stories and three Colorado stories, as of about 6:05 a.m. Mountain Time on Sunday, Dec. 6. Carried stories keep their original ids. The Hasan photo is from 2015, the Schumer photo is from Dec. 1, and the Colorado State photo is from the Nov. 28 game against Boise State. The Gaza and Pakistan photos are from Sunday. The Hormuz, Eisenkot, Mangione, snow and myColorado stories have no photo.",
+  "publishedAt": "2026-12-06T06:05:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-01-hasan-execution-stay",
+      "headline": "Army firing squad executes Nidal Hasan at Fort Hood",
+      "summary": "A U.S. Army firing squad executed former Maj. Nidal Hasan on Saturday at Fort Hood, the Texas base where he killed 13 people and wounded 32 others in 2009. The Army said he was pronounced dead at 1:17 p.m. Central. Fourteen soldiers volunteered for the squad, including four with live rounds, nine with blanks, one officer in charge and one woman. Hasan, who was paralyzed from the chest down, was seated, charges were read, and a hood was placed over his head. Fifty-five victims and relatives watched. It was the first U.S. military execution since 1961 and the first by firing squad since 1945. The Supreme Court rejected a final stay minutes before the execution. President Trump called it an act of justice. His lawyer called the execution a barbaric and politicized spectacle.",
+      "sourceName": "BBC",
+      "sourceUrl": "https://www.bbc.com/news/articles/cv8e0507432jo",
+      "category": "National",
+      "publishedAt": "2026-12-05T12:17:00-06:00",
+      "image": {
+        "file": "2026-12-01-hasan-execution-stay.webp",
+        "alt": "Nidal Hasan, balding with a dark beard, faces the camera in an orange jail shirt",
+        "caption": "file photo of Nidal Hasan in 2015.",
+        "credit": "NBC News."
+      }
+    },
+    {
+      "id": "2026-12-06-schumer-retirement",
+      "headline": "Schumer says he will not run again in 2028",
+      "summary": "New York Sen. Chuck Schumer will not seek reelection in 2028, after turning back a challenge to his place as the Senate's Democratic leader. \"It's time to pass the torch,\" he told The New York Times. His office confirmed the decision to the Associated Press. Democrats last week chose him as majority leader for the next Congress, rejecting an insurgent bid by Sen. Chris Van Hollen of Maryland that followed the party's midterm gains. Schumer, 76, is in his fifth term, which runs through Jan. 3, 2029.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/schumer-retires-senate-4c278b5c35b94bc4aa6da82a6e9b6201",
+      "category": "National",
+      "image": {
+        "file": "2026-12-06-schumer-retirement.webp",
+        "alt": "Chuck Schumer, in a blue suit and dark-rimmed glasses, speaks into a microphone",
+        "caption": "Senate Minority Leader Chuck Schumer speaks at the U.S. Capitol on Dec. 1, 2026, after Democrats chose him as the next Senate majority leader.",
+        "credit": "John McDonnell/Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-06-hamas-sobaih-killed",
+      "headline": "Israeli strike kills Hamas military chief Nafiz Sobaih in Gaza",
+      "summary": "An Israeli airstrike killed Hamas' military chief early Sunday in the Gaza Strip, Israel and Hamas said. Prime Minister Benjamin Netanyahu and Defense Minister Israel Katz announced the strike in a joint statement. Hours later, senior Hamas official Bassem Naim said Nafiz Sobaih was killed along with other leaders. Sobaih was the third leader of Hamas' military wing killed by Israel since Yahya Sinwar was struck in October 2024.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/israel-hamas-gaza-militants-ceasefire-sobaih-47441d4acef979e171e5b765d8ea0e25",
+      "category": "World",
+      "publishedAt": "2026-12-06T05:59:00-06:00",
+      "image": {
+        "file": "2026-12-06-hamas-sobaih-killed.webp",
+        "alt": "People stand in and around the collapsed floors of a concrete apartment building",
+        "caption": "rescue workers and residents in the rubble of an apartment building in Gaza City on Dec. 6, 2026.",
+        "credit": "Jehad Alshrafi/Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-05-pakistan-mine-hostages",
+      "headline": "Barrick halts a Pakistan mine after militants kill eight hostages",
+      "summary": "Canadian mining company Barrick suspended all operations at its Reko Diq copper and gold project in southwestern Pakistan after militants killed eight hostages, including an Australian and two South Africans, the Associated Press reported. Pakistan said all seven attackers were killed in the rescue operation, along with a Pakistani soldier. Officials said the gunmen took about two dozen people hostage at the camp in Balochistan's Chagai district. The attack is a sharp escalation for separatist violence that had mostly hit smaller mines and roads, and it could complicate efforts to draw foreign investment to the project.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/pakistan-canadian-mining-suspended-operations-hostages-balochistan-393310f09bc2832fe97034adbdd437a1",
+      "category": "World",
+      "publishedAt": "2026-12-06T01:13:00-07:00",
+      "image": {
+        "file": "2026-12-05-pakistan-mine-hostages.webp",
+        "alt": "A bearded man lies in a hospital bed while a clinician in maroon scrubs holds his hand",
+        "caption": "an injured victim of the mining-camp attack is treated at a hospital in Quetta, Pakistan, on Dec. 6, 2026.",
+        "credit": "Arshad Butt/Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-06-eisenkot-deadline",
+      "headline": "Eisenkot has until midnight to form a government and unseat Netanyahu",
+      "summary": "Israeli opposition leader Gadi Eisenkot has until midnight to assemble a coalition. If he succeeds, he would replace Benjamin Netanyahu, the country's longest-serving prime minister. After the Oct. 27 election, Eisenkot has spent the past month negotiating with possible partners in the Knesset. As of midday Sunday he was still short of the 61 seats needed for a majority. He has said in recent days that he is close.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165",
+      "category": "World"
+    },
+    {
+      "id": "2026-12-05-f16-hormuz-rescue",
+      "headline": "Iran says five oil tankers caught fire in the Strait of Hormuz",
+      "summary": "Iran's Revolutionary Guard Navy said five oil tankers exploded and caught fire during ship-to-ship crude transfers on routes Tehran called unauthorized. Iran's state broadcaster carried the statement and aired footage that appeared to show the fires. The U.S. military is separately investigating an F-16 that went down Friday over the strait. A drone boat rescued the pilot, and President Trump said the pilot was fine while the cause of the crash remained unclear.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/saudi-houthis-f16-doha-forum-gaza-december-5-2026-9e75a295d3fb01036a73ab0c8fd96e6c",
+      "category": "World"
+    },
+    {
+      "id": "2026-12-06-mangione-sentence",
+      "headline": "Mangione asks a judge for no more than 25 years, and says he is not a hero",
+      "summary": "Luigi Mangione asked a federal judge to sentence him to no more than 25 years for stalking and killing UnitedHealthcare chief executive Brian Thompson, in a filing on Saturday. In a letter to U.S. District Judge Margaret Garnett, the 28-year-old apologized to Thompson's family and wrote, \"I am certainly not a hero.\" Prosecutors plan to seek life in prison. Garnett is set to sentence him on Dec. 18. She earlier dismissed murder and weapons charges on legal grounds, removing the death penalty from the federal case. Mangione pleaded guilty in August to stalking and confessed to the killing.",
+      "sourceName": "NBC News",
+      "sourceUrl": "https://www.nbcnews.com/news/us-news/luigi-mangiones-lawyers-suggest-25-year-sentence-health-insurance-ceo-rcna612948",
+      "category": "National",
+      "publishedAt": "2026-12-05T04:02:00-07:00"
+    },
+    {
+      "id": "2026-12-04-colorado-weekend-snow",
+      "headline": "Snow and wind linger over Denver and the Palmer Divide through Sunday",
+      "summary": "A winter storm warning remains in effect for Douglas County, the Palmer Divide and the eastern plains until 5 p.m. Sunday, Denver7 reported, with 5 to 9 inches possible in places and gusts of 40 to 50 mph. A winter weather advisory covers the foothills, the I-25 corridor and northern Colorado through 11 a.m. Denver and the rest of the metro are expected to finish in the 2-to-5-inch range, and areas north of the city closer to 1 to 3 inches. Snow that began Saturday afternoon already slowed and closed stretches of Interstate 70 around Floyd Hill. Snow may still be falling at the Broncos' 2:05 p.m. kickoff against the Dolphins, then clear by the end of the game.",
+      "sourceName": "Denver7",
+      "sourceUrl": "https://www.denver7.com/weather/denver-weather/widespread-snow-strong-winds-for-colorado-through-sunday-morning",
+      "category": "Colorado"
+    },
+    {
+      "id": "2026-12-05-csu-mora-weber-lawsuits",
+      "headline": "Fired Colorado State coach Mora and athletic director Weber sue the school",
+      "summary": "Fired Colorado State football coach Jim Mora sued the university and system chancellor Tony Frank on Friday, and fired athletic director John Weber has filed his own case. Mora's suit, in Larimer County, accuses CSU of a sham investigation and of denying him due process after he was fired for cause over the athletic department's training and medical staff. The university said he showed a pattern of intimidating, demeaning and unprofessional behavior. His contract would pay about 75 percent of the remaining term, roughly $8 million, if the firing was without cause. He went 3-9 in his only season. Weber's suit says Frank retaliated after Weber pressed concerns about sports-medicine care, including a January case a later review called a near miss.",
+      "sourceName": "Colorado Public Radio",
+      "sourceUrl": "https://www.cpr.org/2026/12/04/csu-coach-jim-mora-john-weber-sue-lawsuits/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-04T18:35:00-07:00",
+      "image": {
+        "file": "2026-12-05-csu-mora-weber-lawsuits.webp",
+        "alt": "Colorado State coach Jim Mora, in a black puffer jacket and cap, gestures while talking with a player in a green jersey and a gold helmet numbered 1",
+        "caption": "Colorado State coach Jim Mora talks with safety D'Mon Brinson during a game against Boise State in Fort Collins on Nov. 28, 2026.",
+        "credit": "David Zalubowski/Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-03-mycolorado-breach-notices",
+      "headline": "myColorado digital IDs stay available while other features remain down",
+      "summary": "Existing myColorado users can still open a Colorado digital ID after updating the app and signing in. The state's outage page on Sunday morning still listed Thursday's restoration as the latest update. New accounts and other features, including uploaded documents, remain offline after the Nov. 18 breach. Officials estimate files belonging to about 100,000 of the app's 2.1 million users were involved, such as passports, registrations and insurance cards. Payment data was not. People whose files were involved were told to expect Experian letters naming the documents and offering credit monitoring. Until the rest returns, the state is pointing residents to agency websites for renewals.",
+      "sourceName": "Colorado Public Radio",
+      "sourceUrl": "https://www.cpr.org/2026/12/03/the-mycolorado-app-is-partially-back-online/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-03T14:48:00-07:00"
+    }
+  ]
+}
