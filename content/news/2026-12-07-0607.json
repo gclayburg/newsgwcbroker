@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "title": "Morning Briefing — December 7, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Monday morning.",
+  "intro": "Five world and national stories, three more from Washington and two from Colorado, as of about 6:07 a.m. Mountain Time on Monday, Dec. 7. Carried stories keep their original ids. The Hormuz photo shows ships near the strait on Dec. 3, not the F-16. The Starship photo is from a Nov. 14 test flight. The Roan Plateau photo is from July 8, the Schumer photo is from Dec. 1, and the Gaza photo is from Sunday. The Capitol photo is from Dec. 4. The Riyadh strike and the funding-deadline story have no photo.",
+  "publishedAt": "2026-12-07T06:07:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-06-eisenkot-deadline",
+      "headline": "Eisenkot says he has formed a government to replace Netanyahu",
+      "summary": "Israeli opposition leader Gadi Eisenkot said Sunday he has formed a government and will ask parliament to approve it, a step toward unseating Benjamin Netanyahu, the country's longest-serving prime minister. He told President Isaac Herzog hours before a midnight deadline on the mandate Herzog gave him after the Oct. 27 election, which left neither side with a majority. Eisenkot called it an emergency government. He has also notified the Knesset speaker, opening a window of up to a week for a confidence vote. Talks were still underway with the ultra-Orthodox United Torah Judaism party, and the coalition is expected to need support from Arab parties. Netanyahu has described a government backed that way as one supported by enemies of the state.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165",
+      "category": "World",
+      "publishedAt": "2026-12-06T19:25:00-05:00",
+      "image": {
+        "file": "2026-12-06-eisenkot-deadline.webp",
+        "alt": "Gadi Eisenkot, gray-haired in a dark suit and tie, looks down inside a wood-paneled hall with a menorah emblem behind him",
+        "caption": "Gadi Eisenkot at the Knesset in Jerusalem.",
+        "credit": "Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-07-funding-deadline-iran",
+      "headline": "Democrats press Iran-war limits ahead of a Friday funding deadline",
+      "summary": "Democrats say the coming government funding deadline gives them leverage to restrict President Trump's war in Iran. Republicans need some Democratic votes in the Senate to keep agencies open after Friday. Democrats are pressing for limits on money for military operations as part of any deal. Sen. Tim Kaine of Virginia said using Congress's power of the purse to stop a war is unusual and something Congress does not ordinarily do.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/government-funding-shutdown-deadline-trump-iran-war-eeccad52e4d6cdebb884339ee8b438ba",
+      "category": "National"
+    },
+    {
+      "id": "2026-12-05-f16-hormuz-rescue",
+      "headline": "U.S. says another American aircraft brought down an F-16 near Hormuz",
+      "summary": "The U.S. military said Sunday that an F-16 went down near the Strait of Hormuz on Friday after another American aircraft incorrectly targeted it. Central Command said the pilot ejected in an emergency and remains in good condition. The incident followed drone and missile threats that Iran's Revolutionary Guard launched toward commercial shipping and U.S. forces in and near the strait. A full investigation is still underway. The Pentagon said it will describe such cases as incorrect targeting rather than friendly fire.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/iran-hormuz-f16-friendly-fire-e422e4a81b3ca927623fa991d94f8b6c",
+      "category": "World",
+      "publishedAt": "2026-12-06T13:50:00-08:00",
+      "image": {
+        "file": "2026-12-05-f16-hormuz-rescue.webp",
+        "alt": "Several cargo ships and a small motorboat on a gray sea under a hazy sky",
+        "caption": "a motorboat passes ships in the Gulf of Oman near the approaches to the Strait of Hormuz on Dec. 3, 2026.",
+        "credit": "Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-07-riyadh-faisaliah-strike",
+      "headline": "Houthi drone hits Riyadh's Faisaliah Tower",
+      "summary": "A drone struck the Faisaliah Tower, a landmark skyscraper in a commercial district of Riyadh, on Sunday evening, causing limited damage and no injuries, Saudi civil defense said. It was the fifth Houthi strike on an office tower in the Saudi capital since November. Yemen's Houthis claimed the attack a day after threatening the tower, which rises more than 250 meters and is capped by a glass globe, in response to a Saudi-led coalition strike on an oil installation in Sanaa. Saudi authorities said they intercepted several drones aimed at Riyadh and that one projectile hit a tower. A Reuters reporter saw a drone fly low over the city and explode against the tower's east-facing side.",
+      "sourceName": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
+      "category": "World",
+      "publishedAt": "2026-12-06T15:23:00-05:00"
+    },
+    {
+      "id": "2026-12-07-tesla-spacex-talks",
+      "headline": "Tesla and SpaceX call off merger talks",
+      "summary": "Tesla and SpaceX have ended discussions of a possible merger after their boards' special committees could not agree on terms, including valuation, the companies said in filings on Monday. Tesla said its special committee has been dissolved and its advisers' work has stopped. SpaceX said it will keep pursuing its own strategy. Elon Musk, who leads both companies, told analysts in October that the committees had been formed to negotiate and that, as the largest owner of both, he was not taking part in those talks.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-fb1347340c470afd53d7fb31bbbf9428",
+      "category": "Business",
+      "publishedAt": "2026-12-07T02:36:00-10:00",
+      "image": {
+        "file": "2026-12-07-tesla-spacex-talks.webp",
+        "alt": "A dark SpaceX Starship rocket is held by a launch tower as flame shoots from its base",
+        "caption": "file photo of SpaceX's Starship being caught at its launch tower after a test flight from Starbase, Texas, on Nov. 14, 2026.",
+        "credit": "Eric Gay/Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-06-schumer-retirement",
+      "headline": "Schumer says he will not run again in 2028",
+      "summary": "New York Sen. Chuck Schumer will not seek reelection in 2028, after turning back a challenge to his place as the Senate's Democratic leader. \"It's time to pass the torch,\" he told The New York Times. His office confirmed the decision to the Associated Press. Democrats last week chose him as majority leader for the next Congress, rejecting an insurgent bid by Sen. Chris Van Hollen of Maryland that followed the party's midterm gains. Schumer, 76, is in his fifth term, which runs through Jan. 3, 2029.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/schumer-retires-senate-4c278b5c35b94bc4aa6da82a6e9b6201",
+      "category": "National",
+      "image": {
+        "file": "2026-12-06-schumer-retirement.webp",
+        "alt": "Chuck Schumer, in a blue suit and dark-rimmed glasses, speaks into a microphone",
+        "caption": "Senate Minority Leader Chuck Schumer speaks at the U.S. Capitol on Dec. 1, 2026, after Democrats chose him as the next Senate majority leader.",
+        "credit": "John McDonnell/Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-07-waltz-press-secretary",
+      "headline": "Trump names U.N. Ambassador Mike Waltz as press secretary",
+      "summary": "President Trump said United Nations Ambassador Mike Waltz will be the next White House press secretary, starting Jan. 1. Waltz left the national security adviser job in May 2025 after he added a journalist to a Signal group chat about U.S. strikes on Houthi rebels in Yemen. He later won Senate confirmation as U.N. ambassador. Karoline Leavitt, the first press secretary of Trump's second term, resigned in August, and her successor, Katie Zacharia, left after about a week. Trump said a replacement for Waltz at the United Nations would be announced later.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/trump-press-secretary-un-mike-waltz-65505a7128b82541f350eb46179e995c",
+      "category": "National",
+      "publishedAt": "2026-12-04T22:03:00-08:00",
+      "image": {
+        "file": "2026-12-07-waltz-press-secretary.webp",
+        "alt": "Mike Waltz, in a navy suit and maroon tie, sits in a white chair at an outdoor event",
+        "caption": "U.N. Ambassador Mike Waltz listens as President Trump speaks at a groundbreaking in Phoenix on Dec. 4, 2026.",
+        "credit": "Julia Demaree Nikhinson/Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-06-hamas-sobaih-killed",
+      "headline": "Israeli strike kills Hamas military chief Nafiz Sobaih in Gaza",
+      "summary": "An Israeli airstrike killed Hamas' military chief early Sunday in the Gaza Strip, Israel and Hamas said. Prime Minister Benjamin Netanyahu and Defense Minister Israel Katz announced the strike in a joint statement. Hours later, senior Hamas official Bassem Naim said Nafiz Sobaih was killed along with other leaders. Sobaih was the third leader of Hamas' military wing killed by Israel since Yahya Sinwar was struck in October 2024.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/israel-hamas-gaza-militants-ceasefire-sobaih-47441d4acef979e171e5b765d8ea0e25",
+      "category": "World",
+      "publishedAt": "2026-12-06T05:59:00-06:00",
+      "image": {
+        "file": "2026-12-06-hamas-sobaih-killed.webp",
+        "alt": "People stand in and around the collapsed floors of a concrete apartment building",
+        "caption": "rescue workers and residents in the rubble of an apartment building in Gaza City on Dec. 6, 2026.",
+        "credit": "Jehad Alshrafi/Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-07-roan-plateau-leases",
+      "headline": "Colorado objects to oil and gas leases on the Roan Plateau",
+      "summary": "Colorado's Department of Natural Resources and Colorado Parks and Wildlife have protested a Bureau of Land Management lease sale set for Tuesday that still includes four parcels covering about 5,000 acres on the Roan Plateau near Rifle. The state says the plan does not adequately protect streams designated Outstanding Waters, including habitat restored for a rare population of Uncompahgre cutthroat trout. The Wilderness Society and Wilderness Workshop sued on Nov. 30 to pull those parcels, which also include elk habitat. The bureau said the parcels remain in a sale of 114 parcels covering 126,440 acres on the Western Slope. A 2016 settlement had sharply limited drilling on the plateau after earlier leases were given back.",
+      "sourceName": "The Colorado Sun",
+      "sourceUrl": "https://coloradosun.com/2026/12/07/roan-plateau-blm-oil-and-gas-lease-sales-objection-lawsuit/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-07T04:20:00-07:00",
+      "image": {
+        "file": "2026-12-07-roan-plateau-leases.webp",
+        "alt": "Aerial view of forested cliffs and canyons on the Roan Plateau under a clear sky",
+        "caption": "file photo of the Roan Plateau outside Rifle on July 8, 2026.",
+        "credit": "Kelsey Brunner, The Colorado Sun."
+      }
+    },
+    {
+      "id": "2026-12-07-polis-clemency-review",
+      "headline": "Review finds Polis bypassed usual steps in the Tina Peters commutation",
+      "summary": "A Colorado Sun review of Gov. Jared Polis's clemency record found that former Mesa County Clerk Tina Peters was released after the state's advisory board rejected her applications twice. Former board members said they never saw a waiver that was supposed to be required because her case was still on appeal. Polis commuted her nine-year sentence on May 15, less than two years after she was sentenced for crimes tied to a breach of the county's election system. The Sun found that people Polis has freed by commutation had served about 20 years on average. His office said the state constitution gives the governor exclusive clemency power, including while a case is on appeal. The board's work is exempt from Colorado's open-records and open-meetings laws.",
+      "sourceName": "The Colorado Sun",
+      "sourceUrl": "https://coloradosun.com/2026/12/07/tina-peters-jared-polis-clemency-investigation-key-takeaways/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-07T04:00:00-07:00",
+      "image": {
+        "file": "2026-12-07-polis-clemency-review.webp",
+        "alt": "The gold dome of the Colorado State Capitol glows at dusk above downtown Denver",
+        "caption": "the Colorado State Capitol in Denver on Dec. 4, 2026.",
+        "credit": "Cheney Orr, The Colorado Sun."
+      }
+    }
+  ]
+}
