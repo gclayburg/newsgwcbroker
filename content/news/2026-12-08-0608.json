@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-08",
+  "title": "Morning Briefing — December 8, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Tuesday morning.",
+  "intro": "Five national and world stories, three more from Washington and markets, and two from Colorado, as of about 6:08 a.m. Mountain Time on Tuesday, Dec. 8. Carried stories keep their original ids. The Washington photo shows traffic near the proposed arch site on Nov. 13. The Durango flood photo is from Nov. 4. The Schumer photo is from Dec. 1, and the Roan Plateau photo is from July 8. The Nvidia testimony, the expected Fed rate move, the southern storms, the funding deadline and the Denver pay proposal have no photo.",
+  "publishedAt": "2026-12-08T06:08:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-08-tiktok-settlement-projects",
+      "headline": "White House plans to spend TikTok settlement money on Trump's Washington projects",
+      "summary": "The Trump administration plans to use $300 million from TikTok's settlement with the Justice Department for President Trump's construction projects in Washington, Vice President JD Vance said Monday. The projects, begun without a funding request to Congress, include a proposed 250-foot triumphal arch, a new White House ballroom and a remake of the East Potomac Park golf course. TikTok paid $300 million at once under an August settlement of about $400 million over children's privacy. Attorney General Todd Blanche said the money went to an Interior Department account and that the move was legal. Democrats called it an end run around Congress. Two federal judges have already blocked the arch, and a judge is weighing a broader halt to work at the golf course.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/trump-tiktok-arch-ballroom-golf-course-e13fc5a55fc33ecde7366d77f4e59a00",
+      "category": "National",
+      "publishedAt": "2026-12-07T16:34:00-05:00",
+      "image": {
+        "file": "2026-12-08-tiktok-settlement-projects.webp",
+        "alt": "A yellow arrow sign stands in the foreground of a bridge lined with stone pylons, with the Lincoln Memorial visible in the distance and cars on the roadway",
+        "caption": "traffic near the site of President Trump's proposed triumphal arch at Memorial Circle on Columbia Island in Washington on Nov. 13, 2026.",
+        "credit": "Tom Brenner/Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-06-eisenkot-deadline",
+      "headline": "Eisenkot's bid to replace Netanyahu faces a tight confidence vote",
+      "summary": "Gadi Eisenkot has told Israel's president he formed a government, but he still needs the Knesset to approve it, and lawmakers inside his own camp may decide whether it survives. His anti-Netanyahu bloc holds 48 seats, short of a majority, so he is negotiating with ultra-Orthodox United Torah Judaism and may also need Arab parties. A confidence vote needs more yes votes than no votes, not 61. The Times of Israel reported he is aiming for a vote as soon as Thursday, with a deadline of Monday, Dec. 14. Several lawmakers oppose relying on Arab parties, Haredi parties, or both, and a few defections or votes against him could sink the government.",
+      "sourceName": "The Times of Israel",
+      "sourceUrl": "https://www.timesofisrael.com/beset-by-internal-dissent-eisenkots-own-party-may-yet-sink-his-hoped-for-government/",
+      "category": "World",
+      "image": {
+        "file": "2026-12-06-eisenkot-deadline.webp",
+        "alt": "Gadi Eisenkot, gray-haired in a dark suit and tie, looks down inside a wood-paneled hall with a menorah emblem behind him",
+        "caption": "Gadi Eisenkot at the Knesset in Jerusalem.",
+        "credit": "Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-07-funding-deadline-iran",
+      "headline": "Iran-war limits remain the sticking point before Friday's funding deadline",
+      "summary": "Congress has until Friday to keep federal agencies open, and Democrats are trying to use that deadline to restrict money for President Trump's war in Iran. Republicans need some Democratic votes in the Senate. Sen. Tim Kaine of Virginia said using Congress's power of the purse to stop a war is unusual. Negotiators have discussed a short-term bill that would keep spending near current levels, with Democrats pressing for limits on offensive operations and offering money to replenish munitions. House Republican leaders have favored a funding bill without those restrictions.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/government-funding-shutdown-deadline-trump-iran-war-eeccad52e4d6cdebb884339ee8b438ba",
+      "category": "National"
+    },
+    {
+      "id": "2026-12-08-nvidia-china-conditions",
+      "headline": "Nvidia's lawyer says China set nonpublic terms for a key deal",
+      "summary": "A transcript released Monday shows Nvidia's general counsel, Tim Teter, telling House investigators that the company accepted nonpublic conditions from Chinese regulators so they would approve Nvidia's 2020 purchase of the Israeli networking firm Mellanox. Teter said Nvidia agreed to keep Mellanox's engineering staff in Israel, which he believed was meant to keep Chinese customers from losing access if the work moved to the United States. He objected to calling the clauses confidential, saying they were nonpublic and not confidential from Congress. The release comes before CEO Jensen Huang is due back on Capitol Hill this week. House committee leaders said Teter's answers left more questions about export controls and Nvidia's dealings with the customer Megaspeed.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/nvidia-jensen-huang-congress-61bd6158b61db4a93d3865bf7333578f",
+      "category": "Business"
+    },
+    {
+      "id": "2026-12-08-fed-hike-expected",
+      "headline": "Fed is expected to raise rates again this week",
+      "summary": "The Federal Reserve is widely expected to raise its benchmark interest rate by a quarter point this week, to about 4.1 percent, which would be the second increase this year. Chair Kevin Warsh's central bank is also expected to signal at least one more hike next year as inflation stays stubborn. Officials will publish quarterly projections, including where they expect the rate to stand at the end of next year. Most economists expect those projections to show one or two further increases.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/federal-reserve-inflation-trump-f0124787a6628befee2be98e9ec5fd77",
+      "category": "Markets"
+    },
+    {
+      "id": "2026-12-08-south-storm-cleanup",
+      "headline": "South cleans up after tornadoes and damaging storms",
+      "summary": "Communities across the South were clearing damage Monday from a line of violent storms. In Siloam Springs, Arkansas, a tornado on Sunday damaged or destroyed more than 200 buildings. Local officials said more than two dozen people were injured and that no one was killed. Residents told the Associated Press they were staying with friends while they looked for housing. The storms continued east through Alabama, Georgia and other states. In Atlanta, heavy rain caused part of a parking lot to collapse. The weather service planned to survey damage in northern Georgia to see whether a tornado struck there.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/tornado-arkansas-extreme-weather-south-a1693d8ace3281d036fa07fcc9a2a6bd",
+      "category": "National"
+    },
+    {
+      "id": "2026-12-06-schumer-retirement",
+      "headline": "Schumer says the new Senate majority will open with costs and corruption bills",
+      "summary": "Incoming Senate Majority Leader Chuck Schumer said Democrats will start next year with bills to ban stock trading by government officials, restore tax credits for Affordable Care Act plans and repeal President Trump's tariff increases. In an Associated Press interview the day after he said he will not run again in 2028, Schumer also said Democrats want to stop the war in Iran and bring down gas prices. He turned back a challenge last week from Sen. Chris Van Hollen and will lead the majority the party won in the midterms. Schumer, 76, is in his fifth term, which runs through Jan. 3, 2029.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/senate-democrats-chuck-schumer-bea58e21ded428a716c6b14bf285f39e",
+      "category": "National",
+      "image": {
+        "file": "2026-12-06-schumer-retirement.webp",
+        "alt": "Chuck Schumer, in a blue suit and dark-rimmed glasses, speaks into a microphone",
+        "caption": "Senate Minority Leader Chuck Schumer speaks at the U.S. Capitol on Dec. 1, 2026, after Democrats chose him as the next Senate majority leader.",
+        "credit": "John McDonnell/Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-08-southwest-flood-aid",
+      "headline": "Southwestern Colorado flood victims face winter without FEMA home aid",
+      "summary": "Residents of La Plata and Archuleta counties are still displaced after late-October floods that hit more than 400 homes in southwestern Colorado, leaving more than 270 uninhabitable. Many had no flood insurance. The Trump administration approved public-infrastructure aid after the first storm in Archuleta and Rio Grande counties, then denied the state's full disaster request for the second flood, which sought help for private and public property in six counties. That leaves La Plata County without FEMA recovery money. Gov. Jared Polis is still deciding whether to appeal. In Durango, emergency housing help is expiring, and some mobile-home residents have returned to parks still ringed by mud.",
+      "sourceName": "The Colorado Sun",
+      "sourceUrl": "https://coloradosun.com/2026/12/08/southwestern-colorado-flood-insurance-federal-aid/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-08T04:00:00-07:00",
+      "image": {
+        "file": "2026-12-08-southwest-flood-aid.webp",
+        "alt": "Aerial view of mobile homes surrounded by brown floodwater and mud beside a red dirt road",
+        "caption": "flooding around Trimble, north of Durango, on Nov. 4, 2026.",
+        "credit": "Mitch Tobin, The Water Desk, via The Colorado Sun."
+      }
+    },
+    {
+      "id": "2026-12-08-denver-appointee-raises",
+      "headline": "Denver council scales back proposed raises for the mayor's appointees",
+      "summary": "Denver City Council voted 11-2 Monday to cap a proposed pay increase for 12 of Mayor Mike Johnston's appointed department heads at 15 percent, scrapping a plan that would have raised some salaries by as much as 60 percent. Councilmember Amanda Sawyer, the sponsor, said she cut the larger raises after colleagues objected. She said the 15 percent matches the cumulative raises career-service employees received from 2022 through 2026, a stretch in which the executives got none. The earlier plan would have added about $822,000 a year in payroll costs. No one spoke for the raises during public comment. The amended ordinance is set for a first reading next week.",
+      "sourceName": "The Denver Gazette",
+      "sourceUrl": "https://www.denvergazette.com/2026/12/07/denver-council-cuts-proposed-raises-for-mayors-appointees-to-15/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-07T18:49:00-07:00"
+    },
+    {
+      "id": "2026-12-07-roan-plateau-leases",
+      "headline": "Colorado's objection stands as Roan Plateau leases go to sale",
+      "summary": "A Bureau of Land Management lease sale set for Tuesday still includes four parcels covering about 5,000 acres on the Roan Plateau near Rifle, despite protests from Colorado's Department of Natural Resources and Colorado Parks and Wildlife. The state says the plan does not adequately protect streams designated Outstanding Waters, including habitat restored for a rare population of Uncompahgre cutthroat trout. The Wilderness Society and Wilderness Workshop sued on Nov. 30 to pull those parcels, which also include elk habitat. The bureau said the parcels remain in a sale of 114 parcels covering 126,440 acres on the Western Slope. A 2016 settlement had sharply limited drilling on the plateau after earlier leases were given back.",
+      "sourceName": "The Colorado Sun",
+      "sourceUrl": "https://coloradosun.com/2026/12/07/roan-plateau-blm-oil-and-gas-lease-sales-objection-lawsuit/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-07T04:20:00-07:00",
+      "image": {
+        "file": "2026-12-07-roan-plateau-leases.webp",
+        "alt": "Aerial view of forested cliffs and canyons on the Roan Plateau under a clear sky",
+        "caption": "file photo of the Roan Plateau outside Rifle on July 8, 2026.",
+        "credit": "Kelsey Brunner, The Colorado Sun."
+      }
+    }
+  ]
+}
