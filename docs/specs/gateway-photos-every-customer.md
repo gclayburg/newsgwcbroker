@@ -76,7 +76,7 @@ If a different design suits the gateway better, for example uploading a file onc
 
 ### 3a. Gateway response (2026-12-09)
 
-The gateway side agreed to the request as proposed. The final contract will be posted in this pull request after testing.
+Tracked on the gateway side as **PH0402**. The gateway side agreed to the request as proposed. The final contract will be posted in this pull request after testing.
 
 - **Request shape:** optional `files` in `everyCustomer` on `POST /api/owner-message-batches`, in the shape shown above.
 - **Implementation:** reuses the attachment path already used by `referenceHolders`.
@@ -109,6 +109,8 @@ Photos are already resized and stripped of camera and location metadata before t
 - Notifications and conversation lists still show plain text, with pictures as alt text.
 
 ## 6. Changes on the news site (after the gateway ships)
+
+**Status:** implemented in this pull request, switched off (`PHOTO_MESSAGES_FROM = null`) and tested against a mock gateway (`npm run test:notify`). Waiting for PH0402 on a test gateway.
 
 1. `src/lib/subscriber-message.ts`:
    - Render Markdown, escaping every headline, summary and source.

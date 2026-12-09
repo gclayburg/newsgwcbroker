@@ -59,7 +59,17 @@ export function imageUrl(image: StoryImage): string {
   return `/${IMAGES_PATH}/${encodeURIComponent(image.file)}`;
 }
 
-const FILE_RE = /^(\d{4}-\d{2}-\d{2}-\d{4})\.json$/;
+/**
+ * Path on disk of a story photo (public/<IMAGES_PATH>/<file>). Used by the
+ * subscriber notification, which attaches the photos to its message; on Vercel
+ * the files ship with that function via outputFileTracingIncludes.
+ */
+export function imageFilePath(file: string): string {
+  if (file !== path.basename(file)) throw new Error(`Invalid image file name: ${file}`);
+  return path.join(/*turbopackIgnore: true*/ process.cwd(), "public", IMAGES_PATH, file);
+}
+
+const FILE_RE =/^(\d{4}-\d{2}-\d{2}-\d{4})\.json$/;
 
 /** All editions, newest first (by publishedAt). Returns [] if the folder is missing. */
 export function getAllEditions(): Edition[] {

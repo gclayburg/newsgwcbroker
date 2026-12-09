@@ -13,7 +13,8 @@
 # environment variable in Vercel (Production). See AGENTS.md.
 #
 # Manual run: Actions → "Notify subscribers" → Run workflow. Leave "dry run" on
-# to preview the message without sending it.
+# to preview the message without sending it; tick "preview photos" to see the
+# Markdown message with photos even before the first photo edition.
 
 name: Notify subscribers
 
@@ -25,6 +26,10 @@ on:
         description: "Dry run: build the message and show it, but send nothing"
         type: boolean
         default: true
+      photos_preview:
+        description: "With dry run: preview the Markdown message with photos"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -47,6 +52,7 @@ jobs:
       SITE_URL: https://news.gwcbroker.com
       NOTIFY_SECRET: ${{ secrets.NOTIFY_SECRET }}
       DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+      PHOTOS_PREVIEW: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && inputs.photos_preview }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -76,7 +82,7 @@ jobs:
           if [ -z "$NOTIFY_SECRET" ]; then
             echo "::error::Repository secret NOTIFY_SECRET is not set."; exit 1
           fi
-          body=$(printf '{"editionId":"%s","dryRun":%s}' "$EDITION_ID" "${DRY_RUN:-false}")
+          body=$(printf '{"editionId":"%s","dryRun":%s,"photos":%s}' "$EDITION_ID" "${DRY_RUN:-false}" "${PHOTOS_PREVIEW:-false}")
           # The custom domain can take a moment to point at the new deployment:
           # on edition_mismatch, wait and try again.
           for attempt in 1 2 3 4 5 6; do

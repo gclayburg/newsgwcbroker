@@ -13,6 +13,7 @@
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "validate:content": "node scripts/validate-content.mjs",
+    "test:notify": "node scripts/test-notify.mjs",
     "dev:sandbox": "NEWS_CONTENT_DIR=.sandbox/news NEWS_IMAGES_PATH=news-images-sandbox next dev",
     "build:sandbox": "NEWS_CONTENT_DIR=.sandbox/news NEWS_IMAGES_PATH=news-images-sandbox npm run build",
     "sandbox:seed": "node scripts/sandbox.mjs seed",

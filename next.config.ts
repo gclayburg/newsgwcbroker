@@ -7,7 +7,8 @@ const nextConfig: NextConfig = {
   // Pages read content/news at build time, but this route reads it per request
   // (on Vercel), so the edition files must ship with its function.
   outputFileTracingIncludes: {
-    "/api/notify-subscribers": ["./content/news/*.json"],
+    // ...and the story photos, which it attaches to the subscriber message.
+    "/api/notify-subscribers": ["./content/news/*.json", "./public/news-images/*.webp"],
     "/analytics": ["./content/news/*.json"],
   },
   turbopack: {
