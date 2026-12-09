@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Status | **Draft.** Open for discussion in this spec's pull request |
+| Status | **Agreed in principle** (gateway side, 2026-12-09). Waiting for gateway test results and the final contract (§3a) |
 | Requested by | news.gwcbroker.com (repository `gclayburg/newsgwcbroker`) |
 | Needs a change in | Private Handle Gateway (`POST /api/owner-message-batches`) |
 | Then changes | this site's subscriber notification (`src/lib/subscriber-message.ts`, `src/app/api/notify-subscribers/route.ts`) |
@@ -74,6 +74,19 @@ The behavior we'd expect (please confirm or correct each point):
 
 If a different design suits the gateway better, for example uploading a file once and referencing it by id, that's fine. Please describe the contract and we will build to it.
 
+### 3a. Gateway response (2026-12-09)
+
+The gateway side agreed to the request as proposed. The final contract will be posted in this pull request after testing.
+
+- **Request shape:** optional `files` in `everyCustomer` on `POST /api/owner-message-batches`, in the shape shown above.
+- **Implementation:** reuses the attachment path already used by `referenceHolders`.
+- **Limits:** the single-message limits: up to 10 files and 1 MiB decoded total by default. Files are validated before the batch is accepted.
+- **Placement:** file order is preserved, so `attachment:N` works as expected.
+- **Recipients and delivery:** active customers are snapshotted when the batch is accepted. Existing pacing and per-device encrypted delivery apply. Each device receives the photo bytes, so photos stay readable without fetching anything from the website.
+- **Unchanged:** text-only batches and the batch lookup used by `/analytics`.
+- **Idempotency:** while the request id is retained, an identical submission replays the original batch. Changing the files under that id returns `409 request_id_conflict`.
+- **Retention:** request ids expire 30 days after the batch completes, by default. That is why the cutover is pinned to one named edition (§6, point 4).
+
 ## 4. Our numbers
 
 Measured from all 28 editions published so far (2026-11 to 2026-12-08):
@@ -107,7 +120,11 @@ Photos are already resized and stripped of camera and location metadata before t
    - Read the photos from the deployment, which needs `public/news-images` included in the function bundle.
    - Dry runs return the text and the file names and sizes, not the bytes.
 3. `AGENTS.md` (*Subscriber notifications*): describe the new message.
-4. **Switching over can't double-send.** For an edition already sent as plain text, the new content conflicts with the stored batch. The route reports `already-sent-content-changed`, and nothing is sent. The first edition with photos is the first one published after the change is deployed.
+4. **An explicit first photo edition.** A constant in the code names the first edition to get the new message, for example `PHOTO_MESSAGES_FROM = "2026-12-12-0605"`:
+   - Editions from that one on are sent as Markdown with photos.
+   - Every earlier edition still produces **byte-for-byte the same plain text as today**. A re-run for an earlier edition is therefore a plain `200` replay, not a `409` conflict.
+   - Code-only deploys can never turn an old edition into a photo message, however long ago it was sent. That holds even after its request id has expired.
+   - The value is reviewed in this pull request and agreed here before merging. Moving the date is a one-line change.
 
 ## 7. Test plan
 
@@ -131,16 +148,18 @@ No test may send to the production `news.gwcbroker.com` domain before step 4.
 
 1. The gateway ships the change to production. It is backward compatible, so nothing changes for the site yet.
 2. The gateway side confirms in the pull request thread: the date it went live, the final contract and limits, and anything that differs from §3.
-3. The news site change is finished, reviewed and merged by the repository owner. It is deployed **after** that morning's notification, so the next morning edition is the first with photos.
-4. The next morning: check `/analytics`, and view the message as a subscriber.
+3. Both sides agree on the first photo edition (§6, point 4).
+4. The news site change is finished, reviewed and merged by the repository owner **before** that edition is published. Earlier editions are unaffected by the gate.
+5. A dry run of the first photo edition is checked before it goes out.
+6. The morning of the first photo edition: check `/analytics`, and view the message as a subscriber.
 
-**Rollback:** revert the news site change. The gateway change can stay, since messages without files are unaffected.
+**Rollback:** move `PHOTO_MESSAGES_FROM` past the next edition, or revert the news site change. The gateway change can stay, since messages without files are unaffected.
 
 ## 9. Open questions for the gateway side
 
-1. Is `files` in `everyCustomer` acceptable, or do you prefer another design (§3)?
-2. Is the production gateway (`register.privatehandle.com`) on the same version as the guide at `demo1.privatehandle.com/docs/gateway/`? Is `"format": "markdown"` already live in production?
-3. Which Private Handle apps show Markdown and inline attachment images today? What does an older app show?
+1. ~~Is `files` in `everyCustomer` acceptable, or do you prefer another design (§3)?~~ **Answered:** yes, as proposed (§3a).
+2. Is the production gateway (`register.privatehandle.com`) on the same version as the guide at `demo1.privatehandle.com/docs/gateway/`? Is `"format": "markdown"` already live in production? *Pending: the gateway side will confirm the production version and settings before rollout.*
+3. Which Private Handle apps show Markdown and inline attachment images today? What does an older app show? *Pending: part of the gateway's delivery and rendering tests.*
 4. Is there a test instance and test domain the news site can use for steps 1–3 of the test plan?
 5. Do any limits change for an every-customer message with files: pacing, the 10,000-recipient cap, request-id retention, or storage time?
 
