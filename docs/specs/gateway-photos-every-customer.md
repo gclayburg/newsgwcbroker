@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Status | **Contract confirmed and integration-tested** (§3b). Waiting for PH0402 in production, then the first photo edition |
+| Status | **Cutover set.** PH0402 is live on the production news gateway (gateway `main` `87f0eb0`). The first photo edition is the first published on **2026-12-09** (`PHOTO_MESSAGES_FROM = "2026-12-09-0000"`), approved by the repository owner |
 | Requested by | news.gwcbroker.com (repository `gclayburg/newsgwcbroker`) |
 | Needs a change in | Private Handle Gateway (`POST /api/owner-message-batches`) |
 | Then changes | this site's subscriber notification (`src/lib/subscriber-message.ts`, `src/app/api/notify-subscribers/route.ts`) |
@@ -129,7 +129,7 @@ Photos are already resized and stripped of camera and location metadata before t
 
 ## 6. Changes on the news site (after the gateway ships)
 
-**Status:** implemented in this pull request and switched off (`PHOTO_MESSAGES_FROM = null`). Tested against a mock gateway (`npm run test:notify`) and against a PH0402 test gateway (§3b).
+**Status:** implemented in this pull request. Tested against a mock gateway (`npm run test:notify`) and against a PH0402 test gateway (§3b). Switched on from the first edition of 2026-12-09.
 
 1. `src/lib/subscriber-message.ts`:
    - Render Markdown, escaping every headline, summary and source.

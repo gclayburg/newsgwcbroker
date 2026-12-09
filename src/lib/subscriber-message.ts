@@ -31,7 +31,7 @@ export const MAX_FILES_BYTES = 1_048_576;
  * gets photos yet. Agreed with the gateway side before it is set: see
  * docs/specs/gateway-photos-every-customer.md (§6.4).
  */
-export const PHOTO_MESSAGES_FROM: string | null = null;
+export const PHOTO_MESSAGES_FROM: string | null = "2026-12-09-0000";
 
 export type MessageFile = { fileName: string; fileData: string };
 /** A photo attached to the message (for logs and dry runs: no bytes). */
@@ -127,12 +127,13 @@ export function buildSubscriberMessage(edition: Edition): SubscriberMessage {
 
 /**
  * The first edition that gets the photo message. NOTIFY_PHOTO_MESSAGES_FROM
- * overrides the constant for local tests and test gateways only: it is
- * ignored in Vercel Production, where the reviewed constant decides.
+ * overrides the constant for local tests and test gateways only ("off" = no
+ * edition gets photos): it is ignored in Vercel Production, where the
+ * reviewed constant decides.
  */
 export function photoMessagesFrom(): string | null {
   const override = process.env.NOTIFY_PHOTO_MESSAGES_FROM?.trim();
-  if (override && process.env.VERCEL_ENV !== "production") return override;
+  if (override && process.env.VERCEL_ENV !== "production") return override === "off" ? null : override;
   return PHOTO_MESSAGES_FROM;
 }
 

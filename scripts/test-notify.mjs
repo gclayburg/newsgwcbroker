@@ -188,10 +188,17 @@ const photos = expectedPhotos(edition);
 console.log(`Latest edition ${edition.id}: ${edition.stories.length} stories, ${photos.length} photos expected\n`);
 const gw = await startMockGateway();
 
-// 1. Before the cutover: plain text, exactly as before.
-let site = await startSite(gw.port);
+// The reviewed cutover in src/lib/subscriber-message.ts (null = none).
+const gate = fs.readFileSync(path.join(ROOT, "src/lib/subscriber-message.ts"), "utf8")
+  .match(/export const PHOTO_MESSAGES_FROM: string \| null = (null|"([^"]+)")/);
+if (!gate) throw new Error("PHOTO_MESSAGES_FROM not found in src/lib/subscriber-message.ts");
+const gateFrom = gate[2] ?? null;
+
+// 1. Before the cutover (photos switched off with the test override): plain
+//    text, exactly as before.
+let site = await startSite(gw.port, { NOTIFY_PHOTO_MESSAGES_FROM: "off" });
 try {
-  console.log("Before the first photo edition (PHOTO_MESSAGES_FROM not reached):");
+  console.log("Before the first photo edition (photos switched off):");
   let r = await notify(site.base, { dryRun: true }, "wrong-secret-0000000000");
   check(r.status === 401, "wrong secret is refused", r);
 
@@ -269,12 +276,21 @@ try {
   site.stop();
 }
 
-// 3. The override is ignored in Vercel Production.
-site = await startSite(gw.port, { NOTIFY_PHOTO_MESSAGES_FROM: edition.id, VERCEL_ENV: "production" });
+// 3. The override is ignored in Vercel Production: the reviewed constant decides.
+const constantSendsPhotos = gateFrom !== null && edition.id >= gateFrom;
+site = await startSite(gw.port, {
+  NOTIFY_PHOTO_MESSAGES_FROM: constantSendsPhotos ? "off" : edition.id,
+  VERCEL_ENV: "production",
+});
 try {
-  console.log("\nIn Vercel Production the test override is ignored:");
+  console.log(`\nIn Vercel Production the test override is ignored (PHOTO_MESSAGES_FROM = ${JSON.stringify(gateFrom)}):`);
   const r = await notify(site.base, { editionId: edition.id, dryRun: true });
-  check(r.status === 200 && r.body.format === "text", "dry run: plain text (PHOTO_MESSAGES_FROM decides)", r.body.format);
+  const want = constantSendsPhotos ? "markdown" : "text";
+  check(
+    r.status === 200 && r.body.format === want && r.body.photoMessagesFrom === gateFrom,
+    `dry run: ${want} for ${edition.id}, as PHOTO_MESSAGES_FROM decides`,
+    r.body.format,
+  );
 } finally {
   site.stop();
 }
