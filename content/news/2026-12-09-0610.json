@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-09",
+  "title": "Morning Briefing — December 9, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Wednesday morning.",
+  "intro": "Four national stories, three from abroad and markets, and three from Colorado, as of about 6:10 a.m. Mountain Time on Wednesday, Dec. 9. Carried stories keep their original ids. The Riyadh photo shows damage to the glass facade of Kingdom Tower on Wednesday morning. The Pelosi photo is from Tuesday evening in Statuary Hall. The Eisenkot photo is from the Knesset, and the Durango flood photo is from Nov. 4. The funding talks, the Supreme Court case, the Fed email, the Nvidia indictment, the I-70 chain program and the wind watch have no photo.",
+  "publishedAt": "2026-12-09T06:10:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-09-riyadh-kingdom-tower",
+      "headline": "Houthi strike damages Riyadh's Kingdom Tower and injures 13",
+      "summary": "A projectile damaged the Kingdom Tower in central Riyadh early Wednesday and injured at least 13 people, Saudi authorities said. Civil Defence said seven of the injured were Saudi citizens and six were foreign residents. A Saudi-led coalition said air defenses intercepted ballistic missiles aimed at the capital and that a tower was damaged. The BBC reported it was not clear whether the building was struck directly or hit by debris. Prince Alwaleed bin Talal, whose company owns the tower, said he had ordered repairs to begin. The Houthis had warned Tuesday that the tower was a target. It was the second Riyadh landmark hit in less than a week, after a Sunday strike on the Al Faisaliah Tower that the coalition said caused limited damage and no injuries.",
+      "sourceName": "BBC",
+      "sourceUrl": "https://www.bbc.com/news/articles/cr782q4gv2glo",
+      "category": "World",
+      "image": {
+        "file": "2026-12-09-riyadh-kingdom-tower.webp",
+        "alt": "A blue glass skyscraper facade with a dark hole and missing panels, beside an unfinished concrete building and a yellow crane",
+        "caption": "damage to the glass facade of Kingdom Tower in Riyadh on Dec. 9, 2026.",
+        "credit": "Reuters."
+      }
+    },
+    {
+      "id": "2026-12-06-eisenkot-deadline",
+      "headline": "Knesset sets a Thursday vote on Eisenkot's bid to replace Netanyahu",
+      "summary": "Knesset Speaker Matan Kahana set a confidence vote for 2 p.m. Thursday on the government Gadi Eisenkot says he has formed, a session that still needs the arrangements committee's approval. Eisenkot's bloc is well short of a majority, so he is still seeking the ultra-Orthodox United Torah Judaism party, whose leaders said Tuesday night they had not signed a deal. A Yashar lawmaker resigned Tuesday rather than vote against the coalition, and his replacement is not seated until early Thursday afternoon. Eisenkot needs more yes votes than no votes. The deadline to form a government is Monday, Dec. 14. Netanyahu has called for a protest outside the Knesset.",
+      "sourceName": "The Times of Israel",
+      "sourceUrl": "https://www.timesofisrael.com/pivotal-knesset-vote-on-eisenkot-government-set-for-2-p-m-thursday-with-much-up-in-the-air/",
+      "category": "World",
+      "image": {
+        "file": "2026-12-06-eisenkot-deadline.webp",
+        "alt": "Gadi Eisenkot, gray-haired in a dark suit and tie, looks down inside a wood-paneled hall with a menorah emblem behind him",
+        "caption": "Gadi Eisenkot at the Knesset in Jerusalem.",
+        "credit": "Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-07-funding-deadline-iran",
+      "headline": "Senate talks near a funding deal that would limit offensive strikes on Iran",
+      "summary": "Senate negotiators said Tuesday they were close to language that would bar new offensive U.S. strikes on Iran, the main Democratic condition for a bill to keep the government open past Friday. Sen. Tammy Duckworth said the White House sent edits overnight and that the harder fight is now how much extra money to give the Pentagon. The emerging Senate package would fund agencies into March and carry a farm bill and the annual defense policy bill. It would still allow defensive action, evacuations and protection of shipping in the Strait of Hormuz. Senate Majority Leader John Thune wants the package passed before the deadline. House conservatives have objected to rushing a broad year-end deal.",
+      "sourceName": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/senate/6267375-defense-spending-iran-strike-debate/",
+      "category": "National"
+    },
+    {
+      "id": "2026-12-09-scotus-third-country",
+      "headline": "Supreme Court hears Trump's third-country deportations",
+      "summary": "The Supreme Court hears arguments Wednesday on whether the government may deport people to countries that are not listed in their removal orders. The case, Department of Homeland Security v. D.V.D., follows a 2025 policy that lets immigration officers send someone to a third country after a short chance to object, or with less process when that country has given diplomatic assurances against torture. A federal judge in Massachusetts had required written notice and a meaningful chance to challenge the destination. In September the Supreme Court let the removals continue while it took the case. The migrants' lawyers say Congress still requires an individual look at the risk of torture or persecution.",
+      "sourceName": "SCOTUSblog",
+      "sourceUrl": "https://www.scotusblog.com/2026/12/justices-to-hear-challenge-to-trump-administrations-deportation-of-immigrants-to-third-party-cou/",
+      "category": "National"
+    },
+    {
+      "id": "2026-12-09-trump-fed-email",
+      "headline": "Trump aide emails Fed governors to demand lower rates before today's decision",
+      "summary": "President Trump's aide Natalie Harp emailed members of the Federal Reserve's board over the weekend with a message urging lower interest rates, CNBC and The New York Times reported. The note came days before a meeting at which the Fed is widely expected to raise its benchmark by a quarter point on Wednesday. A White House official, speaking without a name, told CNBC the Fed is \"totally political\" and should know the facts. The Fed declined to comment. The Associated Press said the White House did not directly answer its question about the email. Trump has pressed Chair Kevin Warsh to cut rates even as inflation has stayed above the Fed's target.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/inflation-federal-reserve-rates-trump-0fc218e17a32a2ec3a4d9d17aee0137b",
+      "category": "Markets"
+    },
+    {
+      "id": "2026-12-09-nvidia-megaspeed-indictment",
+      "headline": "Indictment alleges a Chinese executive diverted Nvidia servers for Megaspeed",
+      "summary": "A superseding indictment unsealed Tuesday charges Shuwei \"Sam\" Shao, a Chinese electronics executive, with conspiring to send servers that contain Nvidia chips to China on behalf of the Singapore cloud company Megaspeed. The Justice Department says Shao financed the purchases and arranged the shipments, using other companies as a front after a U.S. manufacturer put a compliance hold on Megaspeed. Two other men were already charged; Shao and one of them remain fugitives. Prosecutors say the servers were export-controlled. It is the department's most direct public allegation so far that Megaspeed helped move Nvidia technology to China. Megaspeed has said it runs a lawful business.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5",
+      "category": "Business"
+    },
+    {
+      "id": "2026-12-09-pelosi-farewell",
+      "headline": "Pelosi gives her farewell address after nearly 40 years in Congress",
+      "summary": "Speaker Emerita Nancy Pelosi delivered her farewell address Tuesday evening from the House floor, closing a career of nearly 40 years in which she was the first woman to serve as speaker. She urged colleagues to use their offices to improve government for the public and to choose large changes over small steps. She also said policy on artificial intelligence should not become captive to a scientific and technological elite, pointing to Dwight Eisenhower's farewell warning. Pelosi, a California Democrat, is leaving at the end of this Congress.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/nancy-pelosi-farewell-speech-congress-db4cb433e22ee317bf2f452b9385b8ee",
+      "category": "National",
+      "image": {
+        "file": "2026-12-09-pelosi-farewell.webp",
+        "alt": "Nancy Pelosi in a royal blue suit and pearl necklace walks through Statuary Hall beside her husband Paul, who wears a dark blazer",
+        "caption": "Nancy Pelosi walks with her husband, Paul, through Statuary Hall at the U.S. Capitol on Dec. 8, 2026, after her farewell address.",
+        "credit": "Manuel Balce Ceneta/Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-09-i70-chain-permits",
+      "headline": "No company has signed up to chain semis on I-70, so CDOT is rewriting the terms",
+      "summary": "The Colorado Department of Transportation said it is revising a program meant to let private companies install tire chains on Interstate 70 trucks, and it plans to meet with tow operators next week. As of last week no company had applied. A 2025 law directs the department to permit firms to chain trucks for a fee paid by the driver. An August draft set the rate at $30 a chain, which Mountain Recovery owner Charlie Stubblefield said is too low. CDOT said Tuesday the price is still being discussed and a new draft is with the attorney general. After Saturday's storm, State Patrol said troopers handled eight crashes and 19 assists between Idaho Springs and Golden, most near the Floyd Hill work zone.",
+      "sourceName": "9NEWS",
+      "sourceUrl": "https://www.9news.com/article/weather/severe-weather/chain-up-semis-70-cdot/73-f18186aa-d7fa-447e-99ef-e3c6c38d5296",
+      "category": "Colorado",
+      "publishedAt": "2026-12-08T18:58:00-07:00"
+    },
+    {
+      "id": "2026-12-09-front-range-winds",
+      "headline": "High wind watch covers the northern Front Range this morning",
+      "summary": "A high wind watch is in effect for the northern foothills and northern Larimer County from 5 a.m. to 2 p.m. Wednesday. CBS Colorado said gusts in the mountains and foothills could reach 70 to 75 mph, with gusts as high as 60 mph toward Fort Collins. The Denver metro may see 30 to 40 mph gusts from late morning into early afternoon, easing after 4 p.m. A fast-moving cold front could also bring an inch or two of snow in parts of the northern and central mountains.",
+      "sourceName": "CBS Colorado",
+      "sourceUrl": "https://www.cbsnews.com/colorado/news/near-hurricane-force-winds-possible-along-front-range-foothills/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-08T22:44:00-07:00"
+    },
+    {
+      "id": "2026-12-08-southwest-flood-aid",
+      "headline": "Southwestern Colorado flood victims face winter without FEMA home aid",
+      "summary": "Residents of La Plata and Archuleta counties are still displaced after late-October floods that hit more than 400 homes in southwestern Colorado, leaving more than 270 uninhabitable. Many had no flood insurance. The Trump administration approved public-infrastructure aid after the first storm in Archuleta and Rio Grande counties, then denied the state's full disaster request for the second flood, which sought help for private and public property in six counties. That leaves La Plata County without FEMA recovery money. Gov. Jared Polis is still deciding whether to appeal. In Durango, emergency housing help is expiring, and some mobile-home residents have returned to parks still ringed by mud.",
+      "sourceName": "The Colorado Sun",
+      "sourceUrl": "https://coloradosun.com/2026/12/08/southwestern-colorado-flood-insurance-federal-aid/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-08T04:00:00-07:00",
+      "image": {
+        "file": "2026-12-08-southwest-flood-aid.webp",
+        "alt": "Aerial view of mobile homes surrounded by brown floodwater and mud beside a red dirt road",
+        "caption": "flooding around Trimble, north of Durango, on Nov. 4, 2026.",
+        "credit": "Mitch Tobin, The Water Desk, via The Colorado Sun."
+      }
+    }
+  ]
+}
