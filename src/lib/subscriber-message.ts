@@ -23,8 +23,10 @@ export const MAX_FILES = 10;
 export const MAX_FILES_BYTES = 1_048_576;
 
 /**
- * First edition sent as Markdown with story photos (an edition id, e.g.
- * "2026-12-12-0605"); every earlier edition keeps the plain-text message,
+ * First edition sent as Markdown with story photos: an edition id, compared
+ * with edition ids (which sort by publish time), so midnight of a day, e.g.
+ * "2026-12-12-0000", means "the first edition published that day". Every
+ * earlier edition keeps the plain-text message,
  * byte for byte, so re-runs for it stay harmless replays. null = no edition
  * gets photos yet. Agreed with the gateway side before it is set: see
  * docs/specs/gateway-photos-every-customer.md (§6.4).
