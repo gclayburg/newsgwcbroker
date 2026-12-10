@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-10",
+  "title": "Morning Briefing — December 10, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Thursday morning.",
+  "intro": "Five national stories, two from abroad and three from Colorado, as of about 6:08 a.m. Mountain Time on Thursday, Dec. 10. Carried stories keep their original ids. The Fed photo shows Chair Kevin Warsh at Wednesday’s news conference. The hemp photo is from Monday at a plant in Arvada. The Waymo photo shows a vehicle on a Denver street and does not show the snow that paused rides. The Eisenkot photo is from the Knesset, the Riyadh photo shows Wednesday’s damage to Kingdom Tower, and the Durango flood photo is from Nov. 4. The funding talks, the unemployment-system attacks, the Supreme Court arguments and the Medicaid survey have no photo.",
+  "publishedAt": "2026-12-10T06:08:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-06-eisenkot-deadline",
+      "headline": "Knesset vote today could end Netanyahu’s tenure and install Eisenkot",
+      "summary": "The Knesset is set to open a confidence vote at 5:30 p.m. local time Thursday, 8:30 a.m. Mountain Time, on the minority government Gadi Eisenkot says he has formed. A Wednesday deal with the ultra-Orthodox United Torah Judaism party gives his bloc 54 of 120 seats, still short of a majority, while Benjamin Netanyahu’s bloc is at 46. The vote needs only more yes votes than no votes. The Times of Israel reported that Eisenkot is still expected to prevail even if several lawmakers in his camp vote no or abstain, with Arab-majority parties either supporting him or sitting out. A Yashar resignation takes effect early Thursday afternoon, and the replacement is expected to back the coalition. If the vote passes, Eisenkot would be sworn in immediately. The deadline to form a government is Monday.",
+      "sourceName": "The Times of Israel",
+      "sourceUrl": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/",
+      "category": "World",
+      "image": {
+        "file": "2026-12-06-eisenkot-deadline.webp",
+        "alt": "Gadi Eisenkot, gray-haired in a dark suit and tie, looks down inside a wood-paneled hall with a menorah emblem behind him",
+        "caption": "Gadi Eisenkot at the Knesset in Jerusalem.",
+        "credit": "Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-07-funding-deadline-iran",
+      "headline": "House stopgap passes as the Senate fight over Iran funding heads toward Friday",
+      "summary": "Congress moved closer Thursday to a partial shutdown at midnight Friday, which would be the fourth since President Trump returned to office. The House on Wednesday passed a stopgap to fund agencies through March 19. Senate Democrats then blocked a broader Republican package that would also carry a farm bill and the defense policy bill. Majority Leader John Thune said he would try again and that time is running out. Democrats are still demanding limits on money for offensive strikes in the Iran war. Both bills would mostly continue current spending, with extra money for Navy shipbuilding and military cyber programs. The Senate version would add $12.5 billion for the Federal Aviation Administration after last month’s national ground stop.",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.investing.com/news/economy-news/a-divided-us-congress-lurches-toward-a-weekend-government-shutdown-5078807",
+      "category": "National"
+    },
+    {
+      "id": "2026-12-10-fed-rate-hike",
+      "headline": "Fed raises rates a quarter point and pencils in more hikes for 2027",
+      "summary": "The Federal Reserve on Wednesday raised its benchmark rate by a quarter point, to a range of 4% to 4.25%, on a 12-0 vote. It was the second increase this year. Officials’ projections put the median rate at 4.6% at the end of 2027, which is two more quarter-point hikes, and the committee was one participant short of signaling a third. Chair Kevin Warsh said economic activity is expanding at a strong pace, inflation remains elevated, and he does not believe the inflation situation is deteriorating. He said high prices erode people’s sense of well-being. The increase came as President Trump has pressed the Fed to cut rates.",
+      "sourceName": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+      "category": "Markets",
+      "publishedAt": "2026-12-09T15:53:00-07:00",
+      "image": {
+        "file": "2026-12-10-fed-rate-hike.webp",
+        "alt": "Kevin Warsh in a dark suit and blue patterned tie gestures with one hand at a Federal Reserve podium, with two American flags behind him",
+        "caption": "Federal Reserve Chair Kevin Warsh at a news conference in Washington on Dec. 9, 2026.",
+        "credit": "Getty Images, via CNBC."
+      }
+    },
+    {
+      "id": "2026-12-10-unemployment-cyberattacks",
+      "headline": "AI attacks hit unemployment systems in at least 17 states",
+      "summary": "Attacks using artificial intelligence have hit unemployment systems in at least 17 states since Friday, and at least seven states have taken their claims portals offline, a state official told the Associated Press. The official said states have seen spikes in claims filed in the names of dead people and an unusual number of changes to claimants’ email addresses and bank details. The Labor Department was told in a Wednesday meeting with states, and a criminal investigation is underway. Maryland said it took its system down after a cybersecurity incident. Wisconsin said it took its portal offline to protect claimants’ information and is still processing claims. It was not clear Thursday morning who was behind the attacks or whether they were coordinated.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
+      "category": "National"
+    },
+    {
+      "id": "2026-12-09-scotus-third-country",
+      "headline": "Supreme Court splits over third-country deportations and does not rule",
+      "summary": "The Supreme Court spent nearly two hours Wednesday on whether the government may deport people to countries not listed in their removal orders, and it issued no decision. Justice Neil Gorsuch called the case sprawling. Under guidance still in effect because of a September stay, officers must give someone 24 hours to say they fear torture when the destination country has not given assurances against it. Justice Brett Kavanaugh asked why that window is not 72 hours. Justice Amy Coney Barrett said jurisdictional limits stand between the court and the due-process questions. The Associated Press reported that the court seemed unlikely to stop the removals.",
+      "sourceName": "SCOTUSblog",
+      "sourceUrl": "https://www.scotusblog.com/2026/12/supreme-court-appears-split-over-trump-administrations-policy-for-deportation-of-immigrants-to-t/",
+      "category": "National",
+      "publishedAt": "2026-12-09T12:00:00-07:00"
+    },
+    {
+      "id": "2026-12-10-medicaid-budget-survey",
+      "headline": "States expect Medicaid costs to keep rising as enrollment falls",
+      "summary": "State Medicaid directors expect spending to keep climbing next year even as fewer people are enrolled, KFF’s annual survey found. Total spending grew 9.5% in state fiscal 2026 while enrollment fell 4.4%. Directors project 8.2% spending growth in fiscal 2027 and a further 1.7% drop in enrollment. About half of the states that answered said a Medicaid shortfall in fiscal 2027 was a 50-50 chance, likely or almost certain. Forty-eight states, counting the District of Columbia, responded. Most states are due to start work requirements and more frequent eligibility checks in January 2027. Those enrollment projections were collected before a November announcement that states may delay work rules for up to six months.",
+      "sourceName": "KFF",
+      "sourceUrl": "https://www.kff.org/medicaid/medicaid-enrollment-spending-growth-fy-2026-2027/",
+      "category": "National",
+      "publishedAt": "2026-12-10T00:00:00-07:00"
+    },
+    {
+      "id": "2026-12-09-riyadh-kingdom-tower",
+      "headline": "Repairs begin on Riyadh’s Kingdom Tower after a strike injured 13",
+      "summary": "Repair work on Riyadh’s Kingdom Tower was due to start Thursday after a Houthi projectile damaged the skyscraper early Wednesday and injured 13 people. Prince Alwaleed bin Talal, whose company owns the tower, ordered the repairs. Saudi Civil Defence said seven of the injured were Saudi citizens and six were foreign residents. A Saudi-led coalition said air defenses intercepted ballistic missiles aimed at the capital. The BBC reported it was not clear whether the building was struck directly or hit by debris. It was the second Riyadh landmark hit in less than a week, after a Sunday strike on the Al Faisaliah Tower that the coalition said caused limited damage and no injuries.",
+      "sourceName": "BBC",
+      "sourceUrl": "https://www.bbc.com/news/articles/cr782q4gv2glo",
+      "category": "World",
+      "image": {
+        "file": "2026-12-09-riyadh-kingdom-tower.webp",
+        "alt": "A blue glass skyscraper facade with a dark hole and missing panels, beside an unfinished concrete building and a yellow crane",
+        "caption": "damage to the glass facade of Kingdom Tower in Riyadh on Dec. 9, 2026.",
+        "credit": "Reuters."
+      }
+    },
+    {
+      "id": "2026-12-10-hemp-thc-limit",
+      "headline": "Colorado hemp makers face a federal THC cap that takes effect Friday",
+      "summary": "A federal limit that takes effect Friday would make most intoxicating hemp products illegal, and Colorado manufacturers say they have already cut production. The rule caps hemp products at 0.4 milligrams of total THC. The U.S. Hemp Roundtable estimates that would cover about 95% of products now sold. Sean Lafferty of Arvada’s EVG Extracts told CPR the company has lost about half its revenue this year, about $15 million. Colorado still allows some low-dose hemp items in ordinary stores, and state agencies said Dec. 2 that the federal change does not rewrite state rules. Attorney Juliana Todeschi told CPR a state-legal product could be treated as marijuana under federal law, affecting banking, insurance and store licenses. Congress has delayed the change once and is still debating it.",
+      "sourceName": "Colorado Public Radio",
+      "sourceUrl": "https://www.cpr.org/2026/12/10/hemp-thc-ban-colorado-businesses/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-10T04:00:00-07:00",
+      "image": {
+        "file": "2026-12-10-hemp-thc-limit.webp",
+        "alt": "Orange gummies fill the metal trays of a round packaging machine while a worker in a hairnet and blue coat stands in the background",
+        "caption": "CBD gummies move through a packaging machine at EVG Extracts in Arvada on Dec. 7, 2026.",
+        "credit": "Kevin J. Beaty/CPR News."
+      }
+    },
+    {
+      "id": "2026-12-10-waymo-denver-snow",
+      "headline": "Waymo paused Denver rides for four days after a light snow",
+      "summary": "Waymo paused driverless rides in Denver for about four days after storms left roughly three inches of snow, 9NEWS reported. The cars disappeared from the app Friday and returned Tuesday morning. The City of Denver and the Colorado Department of Transportation said they did not order the pause and had no contact with the company last week. Waymo said it shrinks or stops service when the forecast or the roads go beyond conditions it has validated, and that this is its first winter carrying riders in Denver. The company said its vehicles have winter tires and that it keeps testing in snow with specialists at the wheel. It did not say which conditions are cleared or what triggered this pause.",
+      "sourceName": "9NEWS",
+      "sourceUrl": "https://www.9news.com/article/news/community/transportation/waymo-paused-denver-rides-snow/73-638f4753-8df4-4050-83a7-082859a998c7",
+      "category": "Colorado",
+      "publishedAt": "2026-12-09T18:59:00-07:00",
+      "image": {
+        "file": "2026-12-10-waymo-denver-snow.webp",
+        "alt": "A white Waymo robotaxi with a roof sensor sits at the curb of a residential street at dusk, with bare trees and a stop sign behind it",
+        "caption": "a Waymo vehicle on a Denver street. The photo does not show the snow that led the company to pause rides.",
+        "credit": "9NEWS."
+      }
+    },
+    {
+      "id": "2026-12-08-southwest-flood-aid",
+      "headline": "Southwestern Colorado flood victims face winter without FEMA home aid",
+      "summary": "Residents of La Plata and Archuleta counties are still displaced after late-October floods that hit more than 400 homes in southwestern Colorado, leaving more than 270 uninhabitable. Many had no flood insurance. The Trump administration approved public-infrastructure aid after the first storm in Archuleta and Rio Grande counties, then denied the state’s full disaster request for the second flood, which sought help for private and public property in six counties. That leaves La Plata County without FEMA recovery money. Gov. Jared Polis is still deciding whether to appeal. In Durango, emergency housing help is expiring, and some mobile-home residents have returned to parks still ringed by mud.",
+      "sourceName": "The Colorado Sun",
+      "sourceUrl": "https://coloradosun.com/2026/12/08/southwestern-colorado-flood-insurance-federal-aid/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-08T04:00:00-07:00",
+      "image": {
+        "file": "2026-12-08-southwest-flood-aid.webp",
+        "alt": "Aerial view of mobile homes surrounded by brown floodwater and mud beside a red dirt road",
+        "caption": "flooding around Trimble, north of Durango, on Nov. 4, 2026.",
+        "credit": "Mitch Tobin, The Water Desk, via The Colorado Sun."
+      }
+    }
+  ]
+}
