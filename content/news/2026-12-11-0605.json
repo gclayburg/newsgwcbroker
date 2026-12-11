@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-11",
+  "title": "Morning Briefing — December 11, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Friday morning.",
+  "intro": "Four national stories, two from abroad and four from Colorado, as of about 6:05 a.m. Mountain Time on Friday, Dec. 11. Carried stories keep their original ids. The Capitol photo is from Wednesday. The market photo shows a dealing room in Seoul on Thursday, when U.S. stocks fell. The vape-shop photo is a file photo from Nov. 19, 2024. The Eisenkot photo is from the Knesset, and the hemp photo is from Monday at a plant in Arvada. The House vote, the Gulf of Aden incident, the cyberattacks, the sports-measure order and the Medicaid recommendations have no photo.",
+  "publishedAt": "2026-12-11T06:05:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-06-eisenkot-deadline",
+      "headline": "Eisenkot is sworn in as Israel’s prime minister after a 58-50 vote",
+      "summary": "Gadi Eisenkot, a retired general, became Israel’s prime minister Thursday after the Knesset approved his government 58 to 50, with about a dozen lawmakers abstaining or absent. The vote sent Benjamin Netanyahu into opposition and ended the most nationalist government in Israeli history. Eisenkot won with support from Arab lawmakers outside his coalition and from ultra-Orthodox lawmakers who had backed Netanyahu, and he fell short of a majority among Jewish-led parties. He told a noisy parliament he would heal wounds at home and abroad. He takes office with Israel still divided, still in several conflicts, and more isolated over the wars that followed the Hamas attack of Oct. 7, 2023.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/israel-eisenkot-government-knesset-vote-netanyahu-8058feabbbbea403437d9d1872545ffa",
+      "category": "World",
+      "image": {
+        "file": "2026-12-06-eisenkot-deadline.webp",
+        "alt": "Gadi Eisenkot, gray-haired in a dark suit and tie, looks down inside a wood-paneled hall with a menorah emblem behind him",
+        "caption": "Gadi Eisenkot at the Knesset in Jerusalem.",
+        "credit": "Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-07-funding-deadline-iran",
+      "headline": "Senate is set to take up a House stopgap before a midnight shutdown",
+      "summary": "The Senate on Friday is poised to pass a House bill to keep the government open past a midnight deadline, which would head off a fourth partial shutdown since President Trump returned to office. Majority Leader John Thune set aside a larger package that paired funding with a farm bill, a surveillance renewal and more money for weapons. The House bill, passed Wednesday, funds most agencies through March 19. Leaders in both parties are urging a yes vote. Some conservative House members oppose a delay in requiring states to share food-aid costs unless they hold down error rates. Democrats had pressed for limits on money for offensive strikes in the Iran war, and this stopgap does not resolve that.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/live/trump-congress-politics-news-updates-12-11-2026",
+      "category": "National",
+      "image": {
+        "file": "2026-12-07-funding-deadline-iran.webp",
+        "alt": "The white dome of the U.S. Capitol rises against a cloudy sky, with trees and a traffic light in the foreground",
+        "caption": "the U.S. Capitol in Washington on Dec. 9, 2026.",
+        "credit": "Allison Robbert/Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-11-house-iran-war-powers",
+      "headline": "House votes again to limit the Iran war, 213-208",
+      "summary": "The House on Thursday passed a war-powers resolution directing President Trump to remove U.S. forces from hostilities against Iran unless Congress authorizes the war. The vote was 213 to 208, the fourth such House vote since U.S. and Israeli strikes on Iran began in February. Reps. Thomas Massie, a Kentucky Republican, and Ro Khanna, a California Democrat, led it. Republicans Warren Davidson of Ohio, Brian Fitzpatrick of Pennsylvania and Nancy Mace of South Carolina joined Massie and the Democrats. The White House said the resolution would strip the president of Article II authority and put U.S. forces at risk. As a concurrent resolution it would not go to Trump for a signature. It heads to the Senate, which rejected the last House version in November.",
+      "sourceName": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/",
+      "category": "National",
+      "publishedAt": "2026-12-10T16:20:00-07:00"
+    },
+    {
+      "id": "2026-12-11-stocks-selloff",
+      "headline": "Stocks sink about 3% after the Fed signals more rate hikes",
+      "summary": "U.S. stocks had their worst day in nearly three weeks on Thursday, a day after the Federal Reserve raised its benchmark rate by a quarter point and projected two more increases in 2027. The S&P 500 fell 2.9%, or 211.50 points, to 7,046.57, leaving it 9.9% below its record. The Dow Jones Industrial Average dropped 1,586.58 points, or 3.1%, to 49,148.59, and the Nasdaq composite slid 3% to 23,334.34. A report showed consumer prices in November were 3.7% higher than a year earlier. Nearly 95% of S&P 500 stocks fell. Nvidia dropped 5.5%. Broadcom rose 2% after its AI-chip revenue jumped. President Trump again criticized the Fed and said the United States should have the world’s lowest interest rates.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://www.nwaonline.com/news/2026/dec/11/wall-street-tumbles-after-fed-rate-hike/",
+      "category": "Markets",
+      "publishedAt": "2026-12-11T05:30:00-07:00",
+      "image": {
+        "file": "2026-12-11-stocks-selloff.webp",
+        "alt": "A woman wearing a headset sits at a bank of monitors beneath a curved Hana Bank board showing red stock prices",
+        "caption": "a currency trader at Hana Bank in Seoul on Dec. 10, 2026, the day U.S. stocks fell.",
+        "credit": "Ahn Young-joon/Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-11-gulf-aden-tanker",
+      "headline": "A tanker is shot at in the Gulf of Aden as Sanaa reports deadly strikes",
+      "summary": "A tanker in the Gulf of Aden came under fire Friday from a small boat that approached it, a British military monitor said. The gulf links the Red Sea to the Arabian Sea and is a main route for commercial shipping. The Associated Press also reported that Yemen’s Iran-backed Houthi rebels said airstrikes on the rebel-held capital, Sanaa, killed eight people and wounded 21. World leaders were sending congratulations to Israel’s new prime minister, Gadi Eisenkot, on the same morning.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/mideast-december-11-2026-f03f37209ff8d72b30ebb10b2fc0210a",
+      "category": "World",
+      "publishedAt": "2026-12-11T05:34:00-07:00"
+    },
+    {
+      "id": "2026-12-10-unemployment-cyberattacks",
+      "headline": "States start restoring unemployment sites after AI-linked attacks",
+      "summary": "Cyberattacks that officials believe used artificial intelligence have hit unemployment systems and, in some states, payroll systems. A federal investigation is underway. The Associated Press said it is not yet clear how many people are affected, where the attacks came from, or whether they are connected. Missouri said Thursday it took its unemployment system offline after suspicious activity, then restored it, and processed claims for just over 10,000 people this week. People without an account can still file by phone or email. New Jersey said personal information for 112 people was compromised, that no bank data was exposed, and that online adjudication was restored Wednesday while other benefit systems were still coming back.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c",
+      "category": "National",
+      "publishedAt": "2026-12-10T17:54:00-07:00"
+    },
+    {
+      "id": "2026-12-11-prop-134-block",
+      "headline": "Judge blocks Colorado’s voter-approved transgender sports measure",
+      "summary": "Boulder County District Judge Dea Lindsey on Thursday temporarily barred Colorado from carrying out Proposition 134, which voters passed in November with about 52% and which is set to take effect Jan. 1. It would designate school and college teams male, female or coed and limit students to teams matching sex defined by the biological reproductive system. Four students, including three transgender girls, sued Wednesday. The order bars excluding a student from a team consistent with gender identity, or requiring disclosure of sex assigned at birth, anatomy or medical history. A further hearing is not yet set. Protect Kids Colorado’s Erin Lee said sex can be taken from a birth certificate. Lawyer Paula Greisen said schools also may not hold compliance meetings while the order stands.",
+      "sourceName": "Colorado Public Radio",
+      "sourceUrl": "https://www.cpr.org/2026/12/10/judge-blocks-proposition-134-transgender-sports-law/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-10T15:48:00-07:00"
+    },
+    {
+      "id": "2026-12-10-hemp-thc-limit",
+      "headline": "A federal hemp THC cap takes effect, and Colorado rules do not change",
+      "summary": "A federal limit that took effect at midnight Friday treats most intoxicating hemp products as outside the definition of hemp. Finished products may contain no more than 0.4 milligrams of total THC per container. The U.S. Hemp Roundtable has estimated that covers about 95% of products now sold. Congress delayed the change once, and no further delay passed. Colorado still allows some low-dose hemp items in ordinary stores, and state agencies said Dec. 2 that the federal change does not rewrite state rules. A product that is legal under state law can still be treated as a controlled substance federally, which can affect banking, shipping and insurance. Sean Lafferty of Arvada’s EVG Extracts told CPR the company has already lost about half its revenue this year, about $15 million.",
+      "sourceName": "Colorado Public Radio",
+      "sourceUrl": "https://www.cpr.org/2026/12/10/hemp-thc-ban-colorado-businesses/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-11T00:00:00-07:00",
+      "image": {
+        "file": "2026-12-10-hemp-thc-limit.webp",
+        "alt": "Orange gummies fill the metal trays of a round packaging machine while a worker in a hairnet and blue coat stands in the background",
+        "caption": "CBD gummies move through a packaging machine at EVG Extracts in Arvada on Dec. 7, 2026.",
+        "credit": "Kevin J. Beaty/CPR News."
+      }
+    },
+    {
+      "id": "2026-12-11-medicaid-recommendations",
+      "headline": "Legislators offer 60 Medicaid ideas as Colorado’s share of the cost doubles",
+      "summary": "The Colorado Commission on Medicaid, 10 legislators chaired by Sen. Judy Amabile of Boulder, released 60 recommendations and is due to give its final report to the legislature and the governor on Friday. The draft says Medicaid is about one-third of the state’s General Fund. The General Fund appropriation for the Department of Health Care Policy and Financing roughly doubled from $2.6 billion in fiscal 2021 to $5.3 billion in fiscal 2026. Amabile and Rep. Brown said Medicaid could cost about $1 billion more in fiscal 2027-28 than was budgeted for 2026-27. The commission said the report is not a plan to balance next year’s budget. Most ideas had no cost estimate when members voted.",
+      "sourceName": "9NEWS",
+      "sourceUrl": "https://www.9news.com/article/news/local/colorado-lawmakers-propose-medicaid-changes-as-costs-doubles/73-9607fb13-827e-4e86-9709-0aeb26ffaaa5",
+      "category": "Colorado",
+      "publishedAt": "2026-12-11T04:00:00-07:00"
+    },
+    {
+      "id": "2026-12-11-flavored-nicotine-ban",
+      "headline": "Thornton senator drafts a statewide ban on flavored nicotine",
+      "summary": "State Sen. Kyle Mullica, a Thornton Democrat who will be Senate president pro tem, said he is drafting a bill for the 2027 session to ban sales of flavored nicotine and tobacco products. He cited a statewide survey in which 90% of high school students who reported vaping said they used flavors. Similar bills died in committee in 2022 and 2024. Gov. Jared Polis, whose term ends in January, opposed a statewide ban and said cities should decide. Gov.-elect Phil Weiser signaled interest during last year’s Denver flavor-ban campaign, which voters approved by more than 2 to 1. Philip Morris, which opened a $1.2 billion plant in Aurora in July and makes Zyn pouches, said a ban would push buyers to illicit markets. Vape retailers are backing a different bill aimed at underage sales.",
+      "sourceName": "The Colorado Sun",
+      "sourceUrl": "https://coloradosun.com/2026/12/11/state-senator-proposes-ban-on-flavored-tobacco-and-nicotine-products/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-11T04:00:00-07:00",
+      "image": {
+        "file": "2026-12-11-flavored-nicotine-ban.webp",
+        "alt": "Rows of colorful Geek Bar Pulse vape boxes line glass shelves, with pink, orange and purple boxes in front",
+        "caption": "file photo of vape products at Myxed Up on East Colfax Avenue in Denver on Nov. 19, 2024.",
+        "credit": "Kevin J. Beaty, Denverite, via Colorado Capitol News Alliance."
+      }
+    }
+  ]
+}
