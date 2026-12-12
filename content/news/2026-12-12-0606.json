@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-12",
+  "title": "Morning Briefing — December 12, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Saturday morning.",
+  "intro": "Three national stories, three from abroad and four from Colorado, as of about 6:06 a.m. Mountain Time on Saturday, Dec. 12. Carried stories keep their original ids. The Capitol photo is from Wednesday. The market photo shows a dealing room in Seoul on Thursday, when U.S. stocks fell. The Zelenskyy photo is from his office during Friday’s call. The mountain photo is from Genesee Park on Dec. 8. The Polis photo is from his Nov. 2 budget announcement. The vaccine photo is a file photo from Lubbock, Texas, on March 1, 2025. The Serbia blast, the Yemen strike, the cyberattacks and the Aurora land sale have no photo.",
+  "publishedAt": "2026-12-12T06:06:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-07-funding-deadline-iran",
+      "headline": "Senate passes a stopgap and leaves the bill for Trump to sign",
+      "summary": "The Senate on Friday night passed a House bill to keep most federal agencies funded through March 19, voting 82 to 14 about three hours before money was set to run out at midnight. The measure also funds Congress, military construction and veterans’ health care for the full year. It went to President Trump, who said Friday he wanted the Senate focused on keeping the government open. Early Saturday reports still described the bill as awaiting his signature. A lapse is not the same as a shutdown if he signs on Saturday, and many federal offices are already closed for the weekend. The bill drops a larger package that would have included a defense bill, a farm bill and limits on money for the Iran war. Democrats are due to take both chambers in January.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/shutdown-senate-house-spending-trump-government-f9c60caef79b0dda325e992fea08aa74",
+      "category": "National",
+      "publishedAt": "2026-12-11T21:00:00-07:00",
+      "image": {
+        "file": "2026-12-07-funding-deadline-iran.webp",
+        "alt": "The white dome of the U.S. Capitol rises against a cloudy sky, with trees and a traffic light in the foreground",
+        "caption": "the U.S. Capitol in Washington on Dec. 9, 2026.",
+        "credit": "Allison Robbert/Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-12-serbia-explosives-blast",
+      "headline": "Blasts level a Serbian explosives plant, killing 7 and injuring about 1,300",
+      "summary": "Explosions early Saturday leveled the Prva Iskra explosives factory in Barič, about 15 miles southwest of Belgrade, killing at least seven people, including a firefighter, and injuring about 1,300, police said. The first blast was reported around 3:30 a.m. The factory’s general manager, Stanoje Biočanin, said it appeared to start in a store of explosives and then set off a chain of blasts. Officials said the cause was not clear and that sabotage had not been ruled out. A local official said almost no house in the town was undamaged. The plant makes high explosives. The European Union said it was ready to help.",
+      "sourceName": "The Guardian",
+      "sourceUrl": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+      "category": "World",
+      "publishedAt": "2026-12-12T01:30:00-07:00"
+    },
+    {
+      "id": "2026-12-12-ukraine-holiday-ceasefire",
+      "headline": "Zelenskyy again asks Trump to visit as holiday ceasefires are set",
+      "summary": "Ukrainian President Volodymyr Zelenskyy said Saturday he had again invited President Trump to Ukraine so Trump could see and hear what Ukrainians think. The invitation followed a call of about 50 minutes on Friday, after Trump said Vladimir Putin had agreed to ceasefires from Dec. 31 to Jan. 2 and from Jan. 6 to Jan. 8, and to an exchange of 1,702 prisoners from each side. A Christmas pause from Dec. 24 to Dec. 26 was still being discussed and was not set. Zelenskyy said Ukraine would support the pauses and hoped fighting would not resume afterward. Envoys Steve Witkoff and Jared Kushner and Secretary of State Marco Rubio joined the call.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/russia-ukraine-war-trump-putin-zelenskyy-d7ecc72e5c3a384ca8af2275cf22151d",
+      "category": "World",
+      "publishedAt": "2026-12-12T02:00:00-07:00",
+      "image": {
+        "file": "2026-12-12-ukraine-holiday-ceasefire.webp",
+        "alt": "Volodymyr Zelenskyy, in a black shirt, sits at a wooden desk and looks at a laptop bearing a Ukrainian flag sticker",
+        "caption": "President Volodymyr Zelenskyy during a call with U.S. officials on Dec. 11, 2026.",
+        "credit": "Volodymyr Zelensky/Telegram, via the Kyiv Independent."
+      }
+    },
+    {
+      "id": "2026-12-12-saada-prison-strike",
+      "headline": "Death toll rises to 41 in a strike on a Houthi-run prison in Saada",
+      "summary": "At least 41 people were killed in Friday’s strike on a Houthi-run prison in Saada, a rebel stronghold in northern Yemen, Houthi health authorities said Saturday. That was up from 32. They said the strike hit a Security and Intelligence Authority prison, wounded more than two dozen people and left rescuers searching the rubble. The Houthis blamed Saudi Arabia. Those claims have not been independently verified. Separately, the Associated Press said a tanker in the Strait of Hormuz was hit by an unknown projectile and that its crew was safe.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/mideast-december-12-2026-605b5a05d0d54e8ab7e312193ff87972",
+      "category": "World",
+      "publishedAt": "2026-12-12T03:00:00-07:00"
+    },
+    {
+      "id": "2026-12-11-stocks-selloff",
+      "headline": "Stocks steady after Thursday’s drop, with the S&P 500 up about 0.3%",
+      "summary": "U.S. stocks firmed on Friday after their worst day in nearly three weeks, helped by easier oil prices and steadier shares tied to artificial-intelligence data centers. The S&P 500 rose about 0.3% after falling 2.9% on Thursday, when it closed at 7,046.57, about 10% below its record. Thursday’s sell-off followed the Federal Reserve’s quarter-point rate increase and a projection of two more hikes in 2027. The Dow and the Nasdaq had also fallen about 3% that day. Markets are closed Saturday.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-33be69a04075b597a0b49321d8698ea1",
+      "category": "Markets",
+      "publishedAt": "2026-12-11T16:00:00-07:00",
+      "image": {
+        "file": "2026-12-11-stocks-selloff.webp",
+        "alt": "A woman wearing a headset sits at a bank of monitors beneath a curved Hana Bank board showing red stock prices",
+        "caption": "a currency trader at Hana Bank in Seoul on Dec. 10, 2026, the day U.S. stocks fell.",
+        "credit": "Ahn Young-joon/Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-10-unemployment-cyberattacks",
+      "headline": "Maryland declares an emergency as states keep unemployment sites offline",
+      "summary": "Maryland Gov. Wes Moore on Friday declared a state of emergency over cyberattacks that officials believe used artificial intelligence, the first governor to do so. The state’s unemployment portal, BEACON, is offline, with no estimate for when it will return, and it is not taking new claims online. Claimants can call a claims agent on weekdays. The Associated Press said attacks have hit unemployment or payment systems in more than a dozen states and set off a federal investigation. Missouri has restored its unemployment site. New Jersey said personal information for 112 people was exposed and that no bank data was taken.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-f1b7a062c2e6266ad4f1fb999c92f292",
+      "category": "National",
+      "publishedAt": "2026-12-11T12:00:00-07:00"
+    },
+    {
+      "id": "2026-12-12-weekend-mountain-snow",
+      "headline": "Mountain snow and a sharp cooldown threaten weekend travel",
+      "summary": "Another round of snow is expected in the Colorado mountains this weekend, and forecasters say travel could be difficult. The Denver Post said up to 5 inches is possible around Aspen, Vail and Winter Park. The National Weather Service in Pueblo said light snow would spread along the southern Interstate 25 corridor and the Wet and Sangre de Cristo mountains Saturday night into Sunday morning, with about 1 to 3 inches and slick roads. The Gazette said highs in Colorado Springs on Saturday would be in the 30s and that Sunday morning could drop into the single digits in places. The State Patrol urged drivers to slow down and leave more room.",
+      "sourceName": "The Denver Post",
+      "sourceUrl": "https://www.denverpost.com/2026/12/11/colorado-snow-mountains-road-conditions/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-11T06:59:00-07:00",
+      "image": {
+        "file": "2026-12-12-weekend-mountain-snow.webp",
+        "alt": "Snow-covered peaks rise above darker forested ridges under a blue sky, with patchy snow on the nearer hills",
+        "caption": "snow on Front Range mountains, seen from Genesee Park in Golden on Dec. 8, 2026.",
+        "credit": "Hyoung Chang/The Denver Post."
+      }
+    },
+    {
+      "id": "2026-12-12-amazon-aurora-land",
+      "headline": "Amazon buys Aurora land in the slice left out of the data-center pause",
+      "summary": "Amazon Data Services bought land near East 56th Avenue and Hayesmount Road, east of Denver International Airport, in the part of Aurora excluded from the city’s pause on new data centers, 9NEWS reported. County records list the price at $78.65 million on a deed recorded Dec. 7. Amazon said it is exploring a data center there and has not filed an application. The moratorium covers most of Aurora but not this area north of Interstate 70. Councilmember Amy Wiles said that was the pause the council had the votes to pass, and that the site sits under a flight path. The council is scheduled to take a final vote Dec. 21 on rules for centers that would use more than 30 megawatts.",
+      "sourceName": "9NEWS",
+      "sourceUrl": "https://www.9news.com/article/money/business/amazon-buys-land-possible-data-center-aurora/73-d0653b07-2b6c-407f-8505-cbccd8a93032",
+      "category": "Colorado",
+      "publishedAt": "2026-12-11T18:45:00-07:00"
+    },
+    {
+      "id": "2026-12-12-polis-board-seats",
+      "headline": "Polis places close aides on state boards as he prepares to leave office",
+      "summary": "Outgoing Gov. Jared Polis has appointed several current and former close aides to state boards and commissions before he leaves office in January, The Denver Post reported. Some of the seats require confirmation by the state Senate. Gov.-elect Phil Weiser will be able to review appointments that need the Senate’s approval after lawmakers return. The Post said the placements are among the last board seats Polis will fill.",
+      "sourceName": "The Denver Post",
+      "sourceUrl": "https://www.denverpost.com/2026/12/12/jared-polis-appointments-aides-state-boards/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-12T04:00:00-07:00",
+      "image": {
+        "file": "2026-12-12-polis-board-seats.webp",
+        "alt": "Gov. Jared Polis, in a dark suit and patterned tie, speaks at a podium bearing the Colorado seal, with a U.S. flag behind him",
+        "caption": "file photo of Gov. Jared Polis presenting his budget proposal at the Colorado Capitol in Denver on Nov. 2, 2026.",
+        "credit": "RJ Sangosti/The Denver Post."
+      }
+    },
+    {
+      "id": "2026-12-12-measles-infant-dose",
+      "headline": "Colorado urges an early measles shot for some babies before holiday travel",
+      "summary": "Colorado’s health department and pediatricians are urging parents who will travel with infants over the holidays to consider an early measles shot. The American Academy of Pediatrics said Wednesday that babies 6 months and older who live in outbreak areas should get an extra early dose of the measles, mumps and rubella vaccine for partial protection. The usual first dose is at 12 to 15 months, and the second is between ages 4 and 6. The academy also said parents of babies from 6 months to 1 year who will take long trips by plane, train or bus should ask a pediatrician about that dose. It had previously reserved the advice for international travel.",
+      "sourceName": "The Denver Post",
+      "sourceUrl": "https://www.denverpost.com/2026/12/11/colorado-measles-vaccine-holiday-travel-babies/",
+      "category": "Colorado",
+      "publishedAt": "2026-12-11T04:00:00-07:00",
+      "image": {
+        "file": "2026-12-12-measles-infant-dose.webp",
+        "alt": "A clinician in blue gloves gives a shot to a baby in a blue shirt, held on the lap of a man in a gray T-shirt and cap",
+        "caption": "file photo of a 14-month-old receiving an MMR vaccine at a clinic in Lubbock, Texas, on March 1, 2025.",
+        "credit": "Jan Sonnenmair/Getty Images, via The Denver Post."
+      }
+    }
+  ]
+}
