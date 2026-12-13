@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-13",
+  "title": "Morning Briefing — December 13, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Sunday morning.",
+  "intro": "Five stories from abroad, three national and two from Colorado, as of about 6:07 a.m. Mountain Time on Sunday, Dec. 13. Carried stories keep their original ids. The Serbia photo is an aerial view of the plant after Saturday’s blasts. The Capitol photo is from Wednesday. The Milwaukee photo is from Friday. The Belgium photo is an undated portrait. The Canada photo is from Saturday’s news conference. The Tel Aviv protests, the Yemen strike, the cyberattacks, the river talks and the scooter fine have no photo.",
+  "publishedAt": "2026-12-13T06:07:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-12-serbia-explosives-blast",
+      "headline": "Serbia mourns as the explosives-plant toll rises to 13",
+      "summary": "Serbia began three days of national mourning on Sunday after explosions at the Prva Iskra plant in Barič, southwest of Belgrade, killed 13 people and injured almost 1,800. Rescuers found two more bodies in houses, up from 11. Interior ministry official Dragan Miković said smaller detonations were still occurring but that the situation was under control. The blast registered as a magnitude 2.8 earthquake and leveled the factory and the center of the town. Acting Prime Minister Djuro Macut set mourning through Tuesday. The caretaker government has not ruled out sabotage, and the organized-crime prosecutor’s office has taken over the investigation. Acting President Aleksandar Čupić asked people not to speculate about the cause.",
+      "sourceName": "The Guardian",
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
+      "category": "World",
+      "publishedAt": "2026-12-13T05:44:00-07:00",
+      "image": {
+        "file": "2026-12-12-serbia-explosives-blast.webp",
+        "alt": "An aerial view of a flattened industrial site beside a river, with one damaged white building standing in a field of rubble and smoke",
+        "caption": "the ruins of the Prva Iskra explosives plant in Barič, Serbia, after Saturday’s blasts.",
+        "credit": "Djordje Kostic/AFP/Getty Images."
+      }
+    },
+    {
+      "id": "2026-12-07-funding-deadline-iran",
+      "headline": "Trump signs a stopgap that funds most agencies through March 19",
+      "summary": "President Trump on Saturday signed a bill that averted a shutdown and funds most federal agencies through March 19, with a full year of money for veterans’ health care, military construction and Congress. The Senate passed it 82 to 14 on Friday night, hours before a midnight deadline. Trump told reporters, “There’ll be no shutdown,” as he left for the Army-Navy game. Democrats had blocked a broader package, including a defense bill, while seeking limits on money for offensive operations in the Iran war. The next deadline comes after Democrats take both chambers in January. Sen. Rick Scott delayed Friday’s vote over a daylight-saving-time bill, then relented after Trump said the Senate should stay focused on keeping the government open.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/trump-government-shutdown-funding-march-deadline-f13c82f6a5b1f25e14dc8a0cf4792a03",
+      "category": "National",
+      "publishedAt": "2026-12-12T14:00:00-07:00",
+      "image": {
+        "file": "2026-12-07-funding-deadline-iran.webp",
+        "alt": "The white dome of the U.S. Capitol rises against a cloudy sky, with trees and a traffic light in the foreground",
+        "caption": "the U.S. Capitol in Washington on Dec. 9, 2026.",
+        "credit": "Allison Robbert/Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-13-milwaukee-mosque-shooting",
+      "headline": "Milwaukee mosque leaders say a volunteer guard saved lives",
+      "summary": "Leaders of Milwaukee’s Islamic Dawah Center on Saturday praised David Alston, 21, a volunteer security guard killed Friday when a 19-year-old man opened fire in the parking lot during afternoon prayers. Police called it a targeted attack on the Muslim community. The gunman wore ballistic armor marked with a swastika and carried several weapons. Another volunteer guard shot him, and he later died. Antonio McGee, 40, was wounded, returned for Saturday prayers, and said he had known Alston since Alston was 12. Former director Will Perry said Alston turned toward the shooter and that Perry tried to give him CPR. Community leaders asked officials to treat the attack as terrorism. Alston, known as Dawud, had taken Perry’s security post that day.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/mosque-milwaukee-gunman-attack-killing-cair-3eafc6c93d83aa463b01d92f7d2e2edf",
+      "category": "National",
+      "publishedAt": "2026-12-12T12:00:00-07:00",
+      "image": {
+        "file": "2026-12-13-milwaukee-mosque-shooting.webp",
+        "alt": "Police tape stretches across a street in front of the Milwaukee Islamic Dawah Center, with a black forensics van and police cars outside",
+        "caption": "police tape and a forensics van outside the Milwaukee Islamic Dawah Center on Friday.",
+        "credit": "Jeffrey Phelps/Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-13-tel-aviv-eisenkot-protests",
+      "headline": "Police release most protesters who blocked a Tel Aviv highway",
+      "summary": "Israeli police said Sunday they had released 30 right-wing protesters who blocked Tel Aviv’s Ayalon Highway on Saturday night against Prime Minister Gadi Eisenkot’s new government. Two remained in custody and were due in court. Five officers were injured. The Associated Press said protesters lit fires, set off fireworks and shouted anti-Arab slogans. A larger rally nearby supported the government. Interior Security Minister Yair Golan said calls of “Death to the Arabs” and threats against elected officials were a red line. Benjamin Netanyahu, now opposition leader, wrote that the protest was “just getting started.” Eisenkot’s minority government needs support from Arab-led parties. A state inquiry into the security failures of Oct. 7, 2023, is expected within days.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/houthis-iran-6fdedcb3fc6103b5af10481cda63fd8b",
+      "category": "World",
+      "publishedAt": "2026-12-13T04:00:00-07:00"
+    },
+    {
+      "id": "2026-12-12-saada-prison-strike",
+      "headline": "Houthi officials say a prison strike in Saada killed at least 57",
+      "summary": "The death toll from Friday’s strike on a Houthi-run prison in northern Yemen rose to at least 57, Houthi health authorities said Saturday, up from an earlier report of 32. Health Ministry spokesperson Anees al-Asbahi said rescuers were still searching for survivors. The Houthis blamed Saudi Arabia and called it one of the deadliest strikes since fighting with the kingdom flared in July. The Associated Press said it could not independently verify the claims and that Saudi authorities did not answer a request for comment. The Houthis also said a later strike on a government complex and a school in Bayda province killed at least four people and wounded 12.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/mideast-december-12-2026-605b5a05d0d54e8ab7e312193ff87972",
+      "category": "World",
+      "publishedAt": "2026-12-12T16:00:00-07:00"
+    },
+    {
+      "id": "2026-12-13-belgium-pm-resigns",
+      "headline": "Belgium’s king accepts De Wever’s resignation over the budget",
+      "summary": "King Philippe on Saturday accepted the resignation of Prime Minister Bart De Wever after months of failed budget talks and asked the five-party government to handle day-to-day affairs. De Wever, a Flemish conservative, had sought about 10 billion euros in savings. The socialist Vooruit party refused to endorse the cuts and wanted higher taxes on the wealthy and fewer reductions to pensions and health care. The king had turned down an earlier resignation in November. De Wever said the crisis was serious and that the rise in public debt had become untenable. Belgium may try to form a new coalition or call elections. The country went 541 days without an elected government in 2010 and 2011.",
+      "sourceName": "BBC News",
+      "sourceUrl": "https://www.bbc.com/news/articles/c9772g3v4ng6o",
+      "category": "World",
+      "publishedAt": "2026-12-12T12:00:00-07:00",
+      "image": {
+        "file": "2026-12-13-belgium-pm-resigns.webp",
+        "alt": "A close-up of Bart De Wever, a man with round glasses, a dark suit and a light blue tie, against a blue background",
+        "caption": "Belgian Prime Minister Bart De Wever.",
+        "credit": "EPA, via BBC News."
+      }
+    },
+    {
+      "id": "2026-12-13-canada-india-trade",
+      "headline": "Canada and India say a deal would cut most bilateral tariffs",
+      "summary": "Prime Ministers Mark Carney and Narendra Modi said Saturday they had finished negotiations on a trade agreement that would reduce or eliminate tariffs on 95 percent of goods and services traded between Canada and India. The pact, called a Comprehensive Economic Partnership Agreement, still has to be finalized and signed. Modi said it should help the countries reach 70 billion Canadian dollars in trade by 2030. They also announced a joint security task force and an agreement to exchange classified information. The trip is Modi’s first official visit to Canada since 2015. Talks had frozen after Canada alleged that Indian agents were linked to the 2023 killing of a Sikh separatist there, an allegation India denied.",
+      "sourceName": "BBC News",
+      "sourceUrl": "https://www.bbc.com/news/articles/cqp9deerlrgdo",
+      "category": "World",
+      "publishedAt": "2026-12-12T18:00:00-07:00",
+      "image": {
+        "file": "2026-12-13-canada-india-trade.webp",
+        "alt": "Narendra Modi, in a white shawl, and Mark Carney, in a dark suit, smile and shake hands between Canadian and Indian flags",
+        "caption": "Prime Ministers Narendra Modi and Mark Carney at a joint news conference on Saturday.",
+        "credit": "Getty Images, via BBC News."
+      }
+    },
+    {
+      "id": "2026-12-10-unemployment-cyberattacks",
+      "headline": "Social Security cuts state links as unemployment sites stay down",
+      "summary": "The Social Security Administration has temporarily cut links with state unemployment systems so cyberattacks on state networks this month cannot reach its records, a spokesperson said Saturday. It is looking for ways to restore access for states that were not hit or are confirmed secure. Michele Evermore, a former Labor Department official, said the step is most likely to slow checks on new claims, lately about 192,000 a week, and less likely to stop continuing payments. As of Saturday afternoon, unemployment sites were still offline in Kansas, Maryland, Missouri and Texas. New Jersey and Wisconsin were back. Maryland Gov. Wes Moore on Friday became the first governor to declare an emergency over the attacks.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/cybersecurity-attacks-states-social-security-unemployment-90ae60c2ee614593815484c1bacf6930",
+      "category": "National",
+      "publishedAt": "2026-12-12T15:00:00-07:00"
+    },
+    {
+      "id": "2026-12-13-colorado-river-litigation",
+      "headline": "Mitchell says a Colorado River lawsuit cannot create more water",
+      "summary": "Colorado River Commissioner Rebecca Mitchell told the Upper Colorado River Commission in Las Vegas on Wednesday that litigation “cannot create more water” and risks deepening divisions among the basin states. She said Upper Basin use has averaged 4.4 million acre-feet a year during the drought, while Lower Basin use, counting evaporation and tributaries, has averaged about 11 million. She rejected the idea that the Upper Basin is responsible for the drawdown of Lakes Powell and Mead, which were nearly full in 2000. A shortage upstream is real, she said, when water is not available at a headgate. Mitchell said Colorado still wants a negotiated agreement rather than years in court. She spoke during the Colorado River Water Users Association conference.",
+      "sourceName": "The Desert Review",
+      "sourceUrl": "https://www.thedesertreview.com/news/colorado-commissioner-challenges-lower-basin-water-use-amid-river-litigation/article_464d3bef-cf64-4786-906d-aaba60de7b10.html",
+      "category": "Colorado",
+      "publishedAt": "2026-12-11T08:00:00-07:00"
+    },
+    {
+      "id": "2026-12-13-denver-scooter-fine",
+      "headline": "Denver’s first scooter sidewalk fine is $150, and one citation",
+      "summary": "Denver has issued a single $150 fine to Veo, its shared scooter operator, for a sidewalk ride on Nov. 18, Westword reported Saturday. Mayor Mike Johnston’s office said the fine led Veo to add slow zones and called that the point, rather than a stack of penalties. City Council banned sidewalk riding in 2019. Veo replaced Lime and Bird in May and said sidewalk-detection technology would stop the problem. At a Denver Streets Partnership forum on Thursday, executive director Jill Locantore said enforcement without safer places to ride would push people into traffic. Councilman Chris Hinds said he has not heard a proposal to change the ban, and that constituents feel unsafe when scooters pass them downtown.",
+      "sourceName": "Westword",
+      "sourceUrl": "https://www.westword.com/news/denver-slowly-starting-enforcement-sidewalk-riding-ban-40973284/",
+      "category": "Local",
+      "publishedAt": "2026-12-12T07:42:00-07:00"
+    }
+  ]
+}
