@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "title": "Morning Briefing — December 14, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Monday morning.",
+  "intro": "Five stories from abroad, two national and three from Colorado, as of about 6:05 a.m. Mountain Time on Monday, Dec. 14. Carried stories keep their original ids. The Gansu photo is from Monday morning. The G20 photo is from Sunday night at the Doral resort. The Israel photo is from Saturday’s rally in Tel Aviv. The Bondi photo is from Monday’s anniversary. The Serbia photo is an aerial view after Saturday’s blasts. The solar photo is a file image from August 2024. The Kuwait strike, the cost-of-living poll, the Denver convention bid and the Colorado State coaching hire have no photo.",
+  "publishedAt": "2026-12-14T06:05:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-14-gansu-earthquake",
+      "headline": "Earthquake in northwest China kills at least 62 as rescuers work in the snow",
+      "summary": "A shallow earthquake struck rural Huining County in Gansu province at 5:13 a.m. local time Monday, collapsing stone houses and killing at least 62 people, Chinese state media said. Sixty of the deaths were in Gansu and two in neighboring Ningxia. Rescuers were searching for 41 people believed to be under rubble as snow covered the area and temperatures sat below freezing. State media put the magnitude at 5.8; the U.S. Geological Survey measured 5.4. Xinhua said more than 900 rescuers, 202 vehicles and 26 dogs were sent. President Xi Jinping, who is in Florida for the G20, ordered an all-out rescue and told officials to keep survivors warm. More than 6,300 houses in Gansu were damaged or destroyed.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/china-earthquake-gansu-17c515ea2df9f7b137cbeb358d00471f",
+      "category": "World",
+      "publishedAt": "2026-12-14T04:30:00-07:00",
+      "image": {
+        "file": "2026-12-14-gansu-earthquake.webp",
+        "alt": "Police officers carry an injured person on a stretcher through a snowy village of damaged stone houses",
+        "caption": "police officers move an injured resident in Pingtouchuan, Huining County, Gansu, on Monday.",
+        "credit": "Public Security Department of Gansu Province/Xinhua, via Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-14-g20-miami",
+      "headline": "Leaders open Trump’s Florida G20 with Putin on video and Zelenskyy uninvited",
+      "summary": "World leaders gathered Monday at Trump National Doral near Miami for talks on artificial intelligence, trade and the war in Ukraine. A dinner at Mar-a-Lago follows, with about 70 miles of highway closed for motorcades. Vladimir Putin will join by video, his first G20 appearance since 2019; Sergey Lavrov leads Russia’s delegation in person. President Trump barred South Africa’s Cyril Ramaphosa and did not invite Ukraine’s Volodymyr Zelenskyy. Saudi Crown Prince Mohammed bin Salman is skipping the meeting amid the conflict with the Houthis. British Prime Minister Andy Burnham said he would call out Russia’s invasion if Putin dialed in. Xi Jinping is attending, and the White House said a trade deal with Vietnam would be signed Monday.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/g20-summit-trump-russia-ukraine-ai-trade-57633b4da949fe97cfe275ca7741b48d",
+      "category": "National",
+      "publishedAt": "2026-12-14T05:00:00-07:00",
+      "image": {
+        "file": "2026-12-14-g20-miami.webp",
+        "alt": "A blue G20 Miami 2026 banner hangs between columns at a resort entrance, with a red carpet and a cat crossing the driveway at night",
+        "caption": "the entrance to Trump National Doral Miami on Sunday night, ahead of the G20.",
+        "credit": "Julia Demaree Nikhinson/Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-14-kuwait-drone-strike",
+      "headline": "Iran claims a drone strike on a Kuwaiti base used by U.S. forces",
+      "summary": "Kuwait came under drone attack early Monday, and Iran’s Revolutionary Guard said it hit Ali Al Salem Air Base, which U.S. forces use. State media quoted the Guard as saying the target was a radio center for American drones it accused of supporting oil smuggling, in answer to a U.S. strike late Sunday on a tower on Hengam Island. Kuwait’s army said air defenses were intercepting the drones. The Foreign Ministry condemned the attack as a violation of sovereignty. Neither Kuwait nor the United States had confirmed damage, and the account of the Hengam strike was not independently verified. It was the first claimed Iranian strike on Kuwait since a deadly drone attack last month that Kuwait and Italy blamed on Iran and that Tehran denied.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/mideast-wars-kuwait-iran-houthis-503f63be3b61d5ce0845a099ab278d81",
+      "category": "World",
+      "publishedAt": "2026-12-14T03:30:00-07:00"
+    },
+    {
+      "id": "2026-12-14-israel-oct7-inquiry",
+      "headline": "Israel’s cabinet votes for a state inquiry into the Oct. 7 failures",
+      "summary": "Prime Minister Gadi Eisenkot’s cabinet on Monday unanimously approved a state commission of inquiry into the security failures around the Hamas-led attack of Oct. 7, 2023, the government’s most significant act since taking office. About 1,200 people were killed and 251 were taken hostage. Benjamin Netanyahu, now opposition leader, refused to open such an inquiry while the country was at war. Eisenkot, who lost a son in the Gaza war and was military chief of staff from 2015 to 2019, said the cabinet was taking responsibility for the past. The commission is to examine political and security decisions in the decade before the attack and the conduct of the war that followed. State commissions can compel testimony, so both Netanyahu and Eisenkot are expected to be called.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/israel-eisenkot-gaza-inquiry-netanyahu-hamas-679d844b65bd7cd4eee5a5364dcd658c",
+      "category": "World",
+      "publishedAt": "2026-12-14T03:10:00-07:00",
+      "image": {
+        "file": "2026-12-14-israel-oct7-inquiry.webp",
+        "alt": "A crowd at night waves large Israeli flags in a city square, with a lit stage and banner behind them",
+        "caption": "a rally supporting Prime Minister Gadi Eisenkot’s government at Hostages Square in Tel Aviv on Saturday.",
+        "credit": "Mahmoud Illean/Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-12-serbia-explosives-blast",
+      "headline": "Serbia raises security at defense sites as the blast toll reaches 14",
+      "summary": "Serbia increased security at military and defense-industry sites after explosions at the Prva Iskra plant in Barič killed 14 people and injured more than 1,700, acting President Aleksandar Čupić said Sunday. He said agencies told him the situation was stable. Investigators still cannot enter the factory because smaller detonations continue, and authorities have not ruled out sabotage. The Saturday blasts leveled the plant, damaged hundreds of homes and registered as a magnitude 2.8 earthquake. About 6,000 residents remain displaced, and three days of national mourning run through Tuesday. One of the dead is believed to be an Indonesian worker.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/serbia-blast-factory-baric-investigation-russia-39ab602ec724daa5d71201a8e8742f84",
+      "category": "World",
+      "publishedAt": "2026-12-13T18:00:00-07:00",
+      "image": {
+        "file": "2026-12-12-serbia-explosives-blast.webp",
+        "alt": "An aerial view of a flattened industrial site beside a river, with one damaged white building standing in a field of rubble and smoke",
+        "caption": "the ruins of the Prva Iskra explosives plant in Barič, Serbia, after Saturday’s blasts.",
+        "credit": "Djordje Kostic/AFP/Getty Images."
+      }
+    },
+    {
+      "id": "2026-12-14-bondi-anniversary",
+      "headline": "Sydney marks a year since the Bondi Beach Hanukkah attack",
+      "summary": "Surf lifesavers raised their oars at Bondi Beach on Monday, and the Australian flag flew at half-staff, on the first anniversary of a shooting at a Jewish Hanukkah gathering that killed 16 people. Fifteen died that night, and an elderly victim died in November from her wounds. Authorities say a father and son inspired by the Islamic State carried out Australia’s deadliest mass shooting in three decades. One alleged gunman was killed by police; the other faces 78 charges, including murder and a terrorist act. Prime Minister Anthony Albanese, in Florida for the G20, said a year had not lessened the pain. A remembrance service was held at Sydney’s Great Synagogue.",
+      "sourceName": "NBC News",
+      "sourceUrl": "https://www.nbcnews.com/world/asia/australia-marks-first-bondi-attack-anniversary-fear-trauma-linger-jews-rcna614466",
+      "category": "World",
+      "publishedAt": "2026-12-14T02:47:00-07:00",
+      "image": {
+        "file": "2026-12-14-bondi-anniversary.webp",
+        "alt": "Surf lifesavers in yellow and red uniforms embrace a man using crutches outside a white building",
+        "caption": "lifeguards embrace Gefen Bitton, who was critically injured stopping the Bondi Beach attack, in Sydney on Monday.",
+        "credit": "Lisa Maree Williams/Getty Images."
+      }
+    },
+    {
+      "id": "2026-12-14-cost-of-living-poll",
+      "headline": "Two-thirds of Americans want Washington to focus on prices in 2027",
+      "summary": "About 66% of U.S. adults want the federal government to prioritize lowering costs in 2027, up from 57% a year earlier, a new poll from The Associated Press-NORC Center for Public Affairs Research finds. Respondents could name up to five priorities in their own words. Mentions of prices — household finances, housing, food, gas and health care — now far outrank foreign policy and immigration. When people were shown a list of possible tasks for Congress, 85% said lowering the cost of living should be among the highest, and 72% said ending the war with Iran. The November survey of 1,106 adults, taken Nov. 20–23, has a margin of sampling error of plus or minus 4.3 percentage points. Democrats won last month’s midterms while campaigning on the cost of living.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/new-year-congress-cost-living-prices-democrats-dd005da8be564dcf83e0e0e09de5276e",
+      "category": "National",
+      "publishedAt": "2026-12-14T05:20:00-07:00"
+    },
+    {
+      "id": "2026-12-14-denver-dnc-2032",
+      "headline": "Democrats name Denver the sole finalist for the 2032 convention",
+      "summary": "The Democratic National Committee on Sunday chose Philadelphia for the 2028 convention and named Denver the sole finalist for 2032, a selection it said it would make official in the coming months. Mayor Mike Johnston’s office celebrated as if the city had already won, and Gov.-elect Phil Weiser did the same. Johnston said $40 million the City Council had pledged from downtown redevelopment funds for a 2028 bid will go back to the Downtown Denver Development Authority. He said construction around Ball Arena made 2028 hard to stage at the scale Denver wants. The 2028 convention is set for Aug. 7–10. Denver last hosted the gathering in 2008, when Barack Obama accepted the nomination. Philadelphia, Denver and Boston had been the finalists for 2028.",
+      "sourceName": "The Colorado Sun",
+      "sourceUrl": "https://coloradosun.com/2026/12/13/2028-dnc-denver-loses-to-philadelphia/",
+      "category": "Local",
+      "publishedAt": "2026-12-13T16:28:00-07:00"
+    },
+    {
+      "id": "2026-12-14-colorado-springs-solar",
+      "headline": "Solar trade group sues Colorado Springs over new rooftop fees",
+      "summary": "The Colorado Solar and Storage Association has sued Colorado Springs Utilities, arguing that higher rooftop-solar charges violate a state rule that rates cannot depend on a home’s energy source. The utility plans to start the rates on April 1 for households that earn credits when their panels produce more power than they use. It has said the average net-metered bill would rise about $38 a month and that solar customers shift grid costs onto everyone else. New customers would pay $1 a day plus the standard rate, or a fee tied to peak use. Existing customers keep current rates for five years. The suit, filed Dec. 1, says the change will stretch the payback on systems that cost more than $40,000. The City Council approved the rates in September. The utility declined to comment on the case.",
+      "sourceName": "The Colorado Sun",
+      "sourceUrl": "https://coloradosun.com/2026/12/14/colorado-springs-lawsuit-electric-rates-solar-panels/",
+      "category": "Local",
+      "publishedAt": "2026-12-14T04:08:00-07:00",
+      "image": {
+        "file": "2026-12-14-colorado-springs-solar.webp",
+        "alt": "Rows of houses with dark rooftop solar panels sit below a dry hillside",
+        "caption": "file photo of rooftop solar panels in August 2024.",
+        "credit": "Andy Colwell, Special to The Colorado Sun."
+      }
+    },
+    {
+      "id": "2026-12-14-csu-vigen-hire",
+      "headline": "Colorado State hires Montana State’s Brent Vigen to coach the Rams",
+      "summary": "Colorado State on Sunday named Brent Vigen its 26th head football coach. Vigen is 74-13 in six seasons at Montana State, won the 2025 FCS national title and has reached the playoffs every year. He will keep coaching the Bobcats through the rest of this postseason, including Saturday’s semifinal against Stephen F. Austin, and will be introduced in Fort Collins on Monday. He replaces Jim Mora, whom the university fired for cause on Dec. 1 after a 3-9 season, saying Mora had intimidated employees and interfered with medical care for players. Mora has denied the allegations and sued. Interim athletic director Brett Anderson called Vigen a proven winner who puts student-athletes first. Montana State said a search for his successor is underway.",
+      "sourceName": "Colorado State Athletics",
+      "sourceUrl": "https://csurams.com/news/2026/12/13/rams-turn-to-vigen-to-lead-football-program",
+      "category": "Sports",
+      "publishedAt": "2026-12-13T15:24:00-07:00"
+    }
+  ]
+}
