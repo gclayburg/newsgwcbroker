@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-15",
+  "title": "Morning Briefing — December 15, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Tuesday morning.",
+  "intro": "Five stories from abroad and Washington, three from the courts and two from Colorado, as of about 6:06 a.m. Mountain Time on Tuesday, Dec. 15. Carried stories keep their original ids. The G20 photo shows Vladimir Putin at the Valdai residence during Monday’s video address. The India photo is from Monday’s signing at Doral. The Gansu photo is from Monday morning. The Supreme Court photo is a file image from Sept. 25. The Denver photo is José Gutiérrez on Dec. 6. The airport collision, the FEMA ruling, the California death-penalty vote and the Broncos subsidy have no photo.",
+  "publishedAt": "2026-12-15T06:06:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-14-g20-miami",
+      "headline": "Putin tells the G20 Russia is open to peace as European leaders demand he end the war",
+      "summary": "Vladimir Putin told the Group of 20 by video on Monday that Moscow is open to a peaceful settlement with Ukraine, then faced European leaders who said he alone could end the nearly five-year war. He spoke from the Valdai residence; Ukraine was not invited to the summit at Trump National Doral. The Kremlin said he listened for about half an hour after his remarks and was visible only while speaking. Britain’s Andy Burnham, Germany’s Friedrich Merz, Italy’s Giorgia Meloni and European Commission President Ursula von der Leyen condemned the invasion. Spokesman Dmitry Peskov called the criticism a refusal to understand Russia. The summit continues Tuesday, when President Trump is due to meet Xi Jinping.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/russia-ukraine-putin-trump-burnham-meloni-7887afdd446ab3b3e822771690e91e5d",
+      "category": "World",
+      "publishedAt": "2026-12-14T18:00:00-07:00",
+      "image": {
+        "file": "2026-12-14-g20-miami-2.webp",
+        "alt": "Vladimir Putin sits at a desk holding a pen, with Russian flags behind him",
+        "caption": "the Russian president at the Valdai residence during his video address to the G20 on Monday.",
+        "credit": "Mikhail Metzel/Sputnik, Kremlin Pool Photo, via Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-14-gansu-earthquake",
+      "headline": "Rescuers wrap up the search after northwest China’s earthquake kills 62",
+      "summary": "Search crews in Gansu largely finished two rounds of searches after Monday’s earthquake killed 62 people, 60 in Gansu and two in neighboring Ningxia, officials said Monday night. State media said 142 injured people in Gansu had been admitted to hospitals, 12 of them in critical condition. Baiyin officials said 7,525 people from 2,180 households had been moved to shelter, including 22 temporary sites. Fire crews reported rescuing 73 people and evacuating 455 in some of the hardest-hit villages. More than 9,000 houses in the province were damaged. Chinese authorities put the quake at magnitude 5.8; the U.S. Geological Survey measured 5.4. Snow and temperatures below freezing are still complicating relief.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/china-earthquake-gansu-17c515ea2df9f7b137cbeb358d00471f",
+      "category": "World",
+      "publishedAt": "2026-12-14T20:00:00-07:00",
+      "image": {
+        "file": "2026-12-14-gansu-earthquake.webp",
+        "alt": "Police officers carry an injured person on a stretcher through a snowy village of damaged stone houses",
+        "caption": "police officers move an injured resident in Pingtouchuan, Huining County, Gansu, on Monday.",
+        "credit": "Public Security Department of Gansu Province/Xinhua, via Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-15-india-us-trade",
+      "headline": "U.S. and India sign an interim trade deal at the G20, with tariff rates still unstated",
+      "summary": "Indian Commerce Minister Piyush Goyal and U.S. Trade Representative Jamieson Greer signed an interim trade agreement Monday at the G20 in Doral, with President Trump and Prime Minister Narendra Modi standing behind them. A joint statement said the two sides had reached a substantial conclusion after nearly two years of talks, and that each country must still complete internal steps before the deal is signed in final form and takes effect. Neither side disclosed a tariff rate at the ceremony. Goyal said India made no compromise on dairy, poultry, cereals, meat or genetically modified foods. A February framework called for India to buy $500 billion in American goods over five years and for some Indian exports, including generic drugs, to face zero U.S. tariffs.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/india-us-interim-trade-deal-tariffs-trump-modi-3a551a6e7372d857076c2a4fe44fa081",
+      "category": "Markets",
+      "publishedAt": "2026-12-15T02:00:00-07:00",
+      "image": {
+        "file": "2026-12-15-india-us-trade.webp",
+        "alt": "Two officials exchange documents at a table marked India and United States while Narendra Modi and Donald Trump stand behind them",
+        "caption": "the signing of a U.S.-India trade agreement at the G20 in Doral on Monday, with Narendra Modi and President Trump standing behind the ministers.",
+        "credit": "Julia Demaree Nikhinson/Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-15-ukraine-overnight-strikes",
+      "headline": "Russian strikes kill 5 and injure 46 across eastern Ukraine",
+      "summary": "Russian attacks killed five people and injured 46 across Ukraine over the past day, regional officials said. In Dnipropetrovsk Oblast, drone strikes on the city of Dnipro killed three and injured 15, including a hit on an electric locomotive that killed a 56-year-old woman. A drone strike on a house in the Nikopol district killed another woman. In Sumy Oblast, a strike killed a man and left his 13-year-old daughter hospitalized with burns. Zaporizhzhia authorities reported 13 people injured, including a child. Ukraine’s Air Force said Russia launched 131 drones overnight, 102 of them jet-powered, and that air defenses had shot down 113 by 7:30 a.m. local time.",
+      "sourceName": "Kyiv Independent",
+      "sourceUrl": "https://kyivindependent.com/russian-attacks-kill-5-injure-46-across-ukraine-over-past-day-as-russian-forces-launch-deadly-strike-on-railway-infrastructure-in-dnipro/",
+      "category": "World",
+      "publishedAt": "2026-12-15T04:00:00-07:00"
+    },
+    {
+      "id": "2026-12-15-jfk-planes-clip",
+      "headline": "Two planes clip tails on the ground at JFK, injuring three",
+      "summary": "The tails of an El Al jet and an Endeavor Air plane, a Delta subsidiary, struck each other at about 12:10 a.m. Tuesday on a terminal ramp at John F. Kennedy International Airport. The planes were carrying 310 passengers, the New York City Fire Department said. Three people suffered non-life-threatening injuries and declined medical attention. The Port Authority of New York and New Jersey said passengers were taken off both aircraft and bused back to the terminal, and that the airport was operating normally. El Al said its flight to Tel Aviv was canceled after the plane made contact while being towed for departure.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/jfk-airport-planes-collide-new-york-d8b5a120990f054a3068c2cf3c04264b",
+      "category": "National",
+      "publishedAt": "2026-12-15T03:30:00-07:00"
+    },
+    {
+      "id": "2026-12-15-fema-immigration-grants",
+      "headline": "Judge orders FEMA to drop immigration rules on emergency grants",
+      "summary": "A federal judge in Rhode Island on Monday ordered the Trump administration to remove immigration-enforcement conditions it had placed on counterterrorism and emergency-preparedness grants, about a year after the same court rejected a nearly identical attempt. District Judge Mary S. McElroy granted summary judgment to 25 states and the District of Columbia. She called the case another example of the executive branch tying federal money to compliance with the administration’s policy preferences. The conditions included sharing immigration information, honoring detainers, giving agents access to people in custody and not publicizing enforcement operations. The court told the government to issue new funding notices.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/fema-dhs-immigration-trump-lawsuit-eb6c244a9947c40b9a34cacda0e185a1",
+      "category": "National",
+      "publishedAt": "2026-12-14T16:11:00-07:00"
+    },
+    {
+      "id": "2026-12-15-newsom-death-commutations",
+      "headline": "California high court is one vote short on Newsom’s death-row commutations",
+      "summary": "Three of five California Supreme Court justices voted Monday to recommend that Gov. Gavin Newsom be allowed to commute every death sentence, one short of the four votes the state constitution requires for people with more than one felony. Chief Justice Patricia Guerrero said the vote is not final and gave the governor until noon Friday to file more briefing. Newsom asked last month to change all 548 death sentences to life without parole. The court must sign off on 382 of those cases because the prisoners have at least two felony convictions. Justice Kelli Evans recused herself, and one seat is vacant. Newsom’s office said a majority of the justices who heard the case sided with him.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/california-newsom-death-penalty-commutations-55872e87eb8d265cf111a37351d066e9",
+      "category": "National",
+      "publishedAt": "2026-12-14T21:00:00-07:00"
+    },
+    {
+      "id": "2026-12-15-ten-commandments-schools",
+      "headline": "Supreme Court leaves Ten Commandments classroom laws in place in Texas and Louisiana",
+      "summary": "The Supreme Court on Monday declined to hear challenges to laws in Texas and Louisiana that require a copy of the Ten Commandments in public-school classrooms. The orders leave in place rulings by the U.S. Court of Appeals for the 5th Circuit and do not set a nationwide rule. Families argued the displays violate the First Amendment. The full 5th Circuit upheld the Texas law 9-8, saying the court’s 1980 decision striking down a similar Kentucky law no longer controls because it rested on a church-state test the justices have since abandoned. The appeals court had allowed Louisiana’s law to take effect after finding one challenge was filed too soon.",
+      "sourceName": "SCOTUSblog",
+      "sourceUrl": "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
+      "category": "National",
+      "publishedAt": "2026-12-14T10:17:00-07:00",
+      "image": {
+        "file": "2026-12-15-ten-commandments-schools.webp",
+        "alt": "The columned facade of the U.S. Supreme Court, with a dark bronze lamp sculpture in the foreground",
+        "caption": "file photo of the U.S. Supreme Court in Washington on Sept. 25, 2026.",
+        "credit": "Mariam Zuhaib/Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-15-broncos-burnham-tif",
+      "headline": "Council member says Broncos will seek up to $575 million in city financing",
+      "summary": "Denver Councilmember Shontel Lewis said Monday that the Broncos are preparing to ask for as much as $575 million in tax-increment financing for public infrastructure around a new stadium at Burnham Yard. A formal proposal has not been filed and could change. The Denver Urban Renewal Authority said reimbursement would cover costs such as roads, parks and cleanup, paid over 25 years from future taxes at the site. The team and Mayor Mike Johnston’s office said none of that money would go to the stadium itself. Lewis said the briefings included no affordable housing. The authority is expected to vote Thursday on whether the financing tool can be used at the site.",
+      "sourceName": "9NEWS",
+      "sourceUrl": "https://www.9news.com/article/news/politics/broncos-575-million-city-stadium-development/73-49b58c67-245b-44aa-afb1-0b8187220b49",
+      "category": "Local",
+      "publishedAt": "2026-12-14T21:45:00-07:00"
+    },
+    {
+      "id": "2026-12-15-colorado-ice-lawsuits",
+      "headline": "Vetoed bill letting Coloradans sue immigration agents is set to return",
+      "summary": "State Sen. Mike Weissman, D-Aurora, said he will reintroduce a bill giving Coloradans a way to sue federal immigration officers in state court over alleged constitutional violations. Lawmakers passed Senate Bill 5 this year, and Gov. Jared Polis vetoed it as too narrowly aimed at immigration agents. Weissman pointed to José Gutiérrez, a U.S. citizen born in Denver, who said ICE agents hit his car on Dec. 3, pulled him out and handcuffed him while looking for someone else with the same name and birth date. Democrats hold supermajorities in both chambers. Gov.-elect Phil Weiser supported the bill last session and would back a law holding agents accountable for rights violations, his office said.",
+      "sourceName": "The Colorado Sun",
+      "sourceUrl": "https://coloradosun.com/2026/12/15/vetoed-bill-coloradans-sue-ice-weissman-jose-gutierrez/",
+      "category": "Local",
+      "publishedAt": "2026-12-15T04:05:00-07:00",
+      "image": {
+        "file": "2026-12-15-colorado-ice-lawsuits.webp",
+        "alt": "A man sits in the driver's seat of a dark car dusted with snow, looking out the open window",
+        "caption": "a portrait of José Gutiérrez in his car in Denver on Dec. 6.",
+        "credit": "Cheney Orr, The Colorado Sun via Report for America."
+      }
+    }
+  ]
+}
