@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-16",
+  "title": "Morning Briefing — December 16, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Wednesday morning.",
+  "intro": "Four stories from the G20, the war and Congress, three from the courts and federal agencies, one from northwest China and two from Colorado, as of about 6:06 a.m. Mountain Time on Wednesday, Dec. 16. Carried stories keep their original ids. The Doral photo is President Trump greeting Xi Jinping before Tuesday night’s dinner. The Belarus photo, posted by President Zelenskyy, shows Ukrainian prisoners on a bus after Tuesday’s exchange. The Ukraine photo is a rescuer in Kropyvnytskyi overnight. The Gansu photo is from Monday morning. The Cherry Creek photo is Lora de la Cruz in a Boulder Valley classroom, from her LinkedIn account. The Comey hearing, the Supreme Court order, the college sports vote, the foster-care bill and the Denver water vote have no photo.",
+  "publishedAt": "2026-12-16T06:06:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-16-trump-xi-chips",
+      "headline": "Beijing says Trump told Xi the U.S. is willing to export more chips",
+      "summary": "President Trump and Chinese President Xi Jinping met for about two and a half hours over dinner Tuesday night at Trump National Doral, their fourth meeting this year, after the Group of 20 summit. Beijing’s foreign ministry said Trump told Xi the United States is willing to export more computing chips to China and that the two sides agreed to work together on chips. The ministry also said Trump restated that U.S. policy on Taiwan has not changed. Before the dinner, Trump told reporters that if China adopts guardrails on artificial intelligence, the United States would too, and that if China does not, Washington would not. A January 10 deadline to extend a U.S.-China trade truce was still unresolved in accounts available early Wednesday. Congress remains skeptical of wider chip exports.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/g20-trump-xi-china-chips-lutnick-6a3237aa5d5662e831e13795d972e7eb",
+      "category": "World",
+      "publishedAt": "2026-12-16T04:30:00-07:00",
+      "image": {
+        "file": "2026-12-16-trump-xi-chips.webp",
+        "alt": "Donald Trump rests a hand on Xi Jinping’s arm as the two men face each other on a red carpet",
+        "caption": "President Trump greeting Xi Jinping before their dinner at Trump National Doral on Tuesday.",
+        "credit": "Julia Demaree Nikhinson/Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-16-belarus-prisoner-swap",
+      "headline": "Witkoff and Kushner arrive in Belarus for the war’s largest prisoner swap",
+      "summary": "U.S. envoys Steve Witkoff and Jared Kushner arrived in Belarus on Wednesday for the second day of the largest prisoner exchange since Russia’s full-scale invasion of Ukraine. Reuters reported ambulances and buses moving people at the snowy Novaya Guta crossing, with the envoys meeting both sides nearby. On Tuesday each side released 500 people, President Zelenskyy and the Russian Defense Ministry said. Zelenskyy said some of those freed had been held since 2022, including people who are seriously ill or badly wounded. President Trump has said the full exchange, mediated by the United States and the United Arab Emirates, would cover 3,404 prisoners, 1,702 from each side. Moscow’s human rights commissioner said final totals would be given when the two days were finished.",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/world/europe/us-envoys-arrive-belarus-second-day-major-prisoner-swap-2026-12-16/",
+      "category": "World",
+      "publishedAt": "2026-12-16T05:00:00-07:00",
+      "image": {
+        "file": "2026-12-16-belarus-prisoner-swap.webp",
+        "alt": "Men seated in a bus at night raise their fists toward the camera",
+        "caption": "Ukrainian prisoners on a bus after Tuesday’s exchange, in a photo posted by President Zelenskyy.",
+        "credit": "Ukrainian Presidential Office, via CBS News."
+      }
+    },
+    {
+      "id": "2026-12-16-ukraine-overnight-strikes",
+      "headline": "Russian attacks kill 15 across Ukraine, including a family of three",
+      "summary": "Russian attacks killed 15 people and injured at least 58, including eight children, across Ukraine over the past day, local officials said. In Kropyvnytskyi an overnight strike killed three members of one family, including a child, regional governor Andrii Raikovych said. In Kyiv a ballistic-missile attack on Monday killed at least seven people and injured 20, including four children, Mayor Vitalii Klitschko said. Ukraine’s Air Force said Russia launched 140 drones overnight, 75 of them jet-powered, plus Iskander-M or S-400 ballistic missiles. By 8 a.m. local time air defenses had shot down or suppressed 116 drones. None of the ballistic missiles were intercepted. The Energy Ministry said some customers in seven regions were without power.",
+      "sourceName": "Kyiv Independent",
+      "sourceUrl": "https://kyivindependent.com/russian-attacks-kill-15-injure-58-across-ukraine-over-past-day-as-entire-family-killed-in-kirovohrad-oblast-strike/",
+      "category": "World",
+      "publishedAt": "2026-12-16T04:29:00-07:00",
+      "image": {
+        "file": "2026-12-16-ukraine-overnight-strikes.webp",
+        "alt": "A firefighter in a red helmet crouches beside rubble and a hose at night",
+        "caption": "a rescuer at a fire in Kropyvnytskyi after a Russian strike that killed three members of a family overnight.",
+        "credit": "State Emergency Service of Ukraine, via Kyiv Independent."
+      }
+    },
+    {
+      "id": "2026-12-16-comey-grand-jury",
+      "headline": "Grand jury refused to indict Comey, and prosecutors waited days to say so",
+      "summary": "A federal grand jury in Washington declined last Friday to indict former FBI Director James Comey, a prosecutor told a judge Tuesday, after the Justice Department spent days not telling the court or Comey’s lawyers. Magistrate Judge Zia Faruqui pressed prosecutor Dustin Farahnak over the delay. Farahnak said the grand jury finished late Friday, that he thought notice could wait until it met again, and that the court’s electronic filing system was down over the weekend. Faruqui said phones and email were working. On Monday, U.S. District Judge Trevor McFadden dismissed a related charging document, ruling that filing it did not stop the statute of limitations. The case concerned an alleged 2016 leak. The department said the investigation continues.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/comey-classified-leak-grand-jury-4d77f2752e6671d060b981d46d3df118",
+      "category": "National",
+      "publishedAt": "2026-12-15T16:30:00-07:00"
+    },
+    {
+      "id": "2026-12-16-scotus-washington-wrestler",
+      "headline": "Supreme Court declines to intervene in a Washington wrestler’s sports case",
+      "summary": "The Supreme Court on Tuesday refused an emergency request from a Washington high school wrestler who wanted to skip matches against transgender athletes without the absence counting as a forfeit. The unsigned order gave no explanation. Justices Samuel Alito and Clarence Thomas dissented. Alito wrote that the student had a strong Title IX claim and faced irreparable harm. In November, Washington voters approved an initiative limiting participation in girls’ sports by sex assigned at birth. A state court has blocked that measure from taking effect while a separate lawsuit proceeds. The high court has previously held that bans on transgender athletes in girls’ sports can be constitutional. It has not yet ruled on policies that allow them to compete.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/transgender-sports-supreme-court-2a95e9d9c6237d94d32f08de68b00ae8",
+      "category": "National",
+      "publishedAt": "2026-12-15T18:00:00-07:00"
+    },
+    {
+      "id": "2026-12-16-college-sports-bill",
+      "headline": "House passes a college sports bill that caps international athletes at 20%",
+      "summary": "The House late Tuesday passed a revised Protect College Sports Act, 218-205, with some Democrats joining Republicans. The version adds a cap of 20% international athletes on each varsity roster, starting with the 2029-30 school year, and limits on coaches’ contract buyouts. Teams with fewer than 10 athletes could have one international player. The Senate passed an earlier draft 77-22 in September, with President Trump’s support, so the House changes have to go back to the Senate. Majority Leader John Thune has said he does not see a path without a unanimous-consent agreement, which he considers unlikely. A House attempt to advance the Senate text failed last week.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/college-sports-international-cap-congress-20e3ee484d0ce86b483244d8fc14ca28",
+      "category": "National",
+      "publishedAt": "2026-12-15T21:00:00-07:00"
+    },
+    {
+      "id": "2026-12-16-foster-care-bill",
+      "headline": "Senate sends Melania Trump’s foster-care bill to the president",
+      "summary": "The Senate on Monday cleared the Fostering the Future Act by unanimous consent, sending to President Trump a bill the House passed in May. First lady Melania Trump had urged senators to pass it. The measure raises the maximum annual education and training voucher for eligible young people who have been in foster care from $5,000 to $12,000, still limited by the cost of attendance, and broadens it to apprenticeships and some short-term training. It also lets states use federal Chafee transition funds for housing costs such as a security deposit, a utility connection or moving expenses for certain youth who receive federal rental assistance. Most of the changes would take effect one year after the bill becomes law.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/melania-trump-foster-care-legislation-congress-fd4090d7a184c32daa77f78d33eac113",
+      "category": "National",
+      "publishedAt": "2026-12-15T12:00:00-07:00"
+    },
+    {
+      "id": "2026-12-14-gansu-earthquake",
+      "headline": "Snow covers emptied villages as Gansu marks 62 dead from Monday’s quake",
+      "summary": "Snow fell Tuesday on Liujiacha, one of the hardest-hit villages in Huining County, where collapsed brick and adobe walls and fallen metal roofs marked a settlement the Associated Press described as deserted except for rescue workers reviewing the damage. The quake has displaced more than 7,000 people. Officials said Monday night that searches were largely finished after the earthquake killed 62 people, 60 in Gansu and two in neighboring Ningxia. State media said 142 injured people in Gansu had been hospitalized, 12 of them in critical condition, and that 7,525 people had been moved to shelter. Chinese authorities put the quake at magnitude 5.8. The U.S. Geological Survey measured 5.4. Temperatures remain below freezing.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/china-earthquake-gansu-huining-21c63b7b68ca0f2603ff6ba3c92d1c45",
+      "category": "World",
+      "publishedAt": "2026-12-15T14:00:00-07:00",
+      "image": {
+        "file": "2026-12-14-gansu-earthquake.webp",
+        "alt": "Police officers carry an injured person on a stretcher through a snowy village of damaged stone houses",
+        "caption": "police officers move an injured resident in Pingtouchuan, Huining County, Gansu, on Monday.",
+        "credit": "Public Security Department of Gansu Province/Xinhua, via Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-16-denver-water-plan",
+      "headline": "Denver writes water supply into its growth plan as the drought holds",
+      "summary": "The Denver City Council voted unanimously Monday to add water planning to Comprehensive Plan 2040, folding in the 2021 One Water Plan under a 2024 state law that tells cities to match growth to the water they can supply. Denver Water told planners its existing collection and treatment capacity can cover development expected through 2040. The state now projects about 813,000 Denver residents by 2040, roughly 80,000 fewer than an earlier forecast. The utility declared a Stage 1 drought in March after snowpack peaked near 58% of normal. Reservoirs were about 67% full in October, when the system is often near 90%, and a lawn-watering ban began Oct. 1. Average monthly bills for a single-family Denver customer are set to rise from $56.97 to $60.21 on Jan. 1.",
+      "sourceName": "Colorado Politics",
+      "sourceUrl": "https://www.coloradopolitics.com/2026/12/14/denver-adds-water-planning-to-growth-strategy-amid-drought/",
+      "category": "Local",
+      "publishedAt": "2026-12-15T10:10:00-07:00"
+    },
+    {
+      "id": "2026-12-16-cherry-creek-superintendent",
+      "headline": "Cherry Creek names Lora de la Cruz sole finalist for superintendent",
+      "summary": "The Cherry Creek school board on Monday unanimously named Lora de la Cruz the sole finalist for superintendent and told its lawyers to negotiate a contract for her to start next year. She is interim deputy superintendent of Denver Public Schools and previously was deputy superintendent in Boulder Valley and superintendent in Lake Oswego, Oregon. She holds a doctorate from the University of Colorado Denver. The district said a national search drew 38 candidates from 19 states after more than 1,600 people weighed in. The board has not hired her yet. Interim Superintendent Jennifer Perry has led the fourth-largest district in Colorado since Christopher Smith resigned in January amid allegations of a toxic workplace. His wife, Brenda Smith, the human resources chief, was later fired.",
+      "sourceName": "Sentinel Colorado",
+      "sourceUrl": "https://sentinelcolorado.com/metro/cherry-creek-schools-chooses-latina-lora-de-la-cruz-to-lead-district-after-major-controversy/",
+      "category": "Local",
+      "publishedAt": "2026-12-14T22:00:00-07:00",
+      "image": {
+        "file": "2026-12-16-cherry-creek-superintendent.webp",
+        "alt": "Lora de la Cruz takes a selfie in a classroom where adults sit at tables",
+        "caption": "Lora de la Cruz in a Boulder Valley classroom, in a photo from her LinkedIn account.",
+        "credit": "Lora de la Cruz, via Sentinel Colorado."
+      }
+    }
+  ]
+}
