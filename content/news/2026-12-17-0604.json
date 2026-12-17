@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-17",
+  "title": "Morning Briefing — December 17, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Thursday morning.",
+  "intro": "Four stories from Washington, Manila, Belarus and Ukraine, three on Israel, China and Cuba, and three from Colorado, as of about 6:04 a.m. Mountain Time on Thursday, Dec. 17. Carried stories keep their original ids. The Epstein photo is from a Dec. 2 news conference outside the Capitol. The Philippines photo is a file picture of Vice President Sara Duterte at her trial on Dec. 4. The Belarus photo, posted by President Zelenskyy, shows Ukrainian prisoners after Tuesday’s exchange. The Ukraine photo is a burning house in Kharkiv Oblast overnight. The Doral photo is President Trump greeting Xi Jinping before Tuesday night’s dinner. The Denver photo is Edgar Silvestre with his son outside La Lotería on Wednesday. The Israel, Cuba, Nuggets and Westminster stories have no photo.",
+  "publishedAt": "2026-12-17T06:04:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-17-trump-epstein-veto",
+      "headline": "Trump vetoes a second Epstein files bill as the House prepares an override",
+      "summary": "President Trump late Wednesday vetoed a bill meant to force the Justice Department to release more records on Jeffrey Epstein, less than an hour before it would have become law without his signature. It is the third veto of his second term. Overriding him takes a two-thirds vote in each chamber. The bill previously had at least that support in the House and the Senate, and the House is due to vote on an override Thursday. In a message read on the House floor just after 11:30 p.m. Eastern, Trump said the department had already released every permissible document and called the investigation old news. He called the bill patently unconstitutional and said it would harm victims and witnesses. It would let survivors, state attorneys and lawmakers sue over withheld records.",
+      "sourceName": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+      "category": "National",
+      "publishedAt": "2026-12-16T21:30:00-07:00",
+      "image": {
+        "file": "2026-12-17-trump-epstein-veto.webp",
+        "alt": "Rep. Thomas Massie speaks at a Capitol podium under a sign reading Epstein Files Transparency Act II",
+        "caption": "Rep. Thomas Massie at a Dec. 2 news conference outside the Capitol on the Epstein Files Transparency Act II.",
+        "credit": "Finn Gomez/Getty Images, via NPR."
+      }
+    },
+    {
+      "id": "2026-12-17-duterte-impeachment",
+      "headline": "Philippine Senate removes Vice President Sara Duterte over unexplained wealth",
+      "summary": "The Philippine Senate, sitting as an impeachment court, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth, removed her from office and barred her from public office for life. The Associated Press said the verdict undercuts her standing as a front-runner to succeed President Ferdinand Marcos Jr., her 2022 running mate before their alliance collapsed. Marcos said in a video that the constitution had prevailed and that he would nominate a replacement soon. The court voted 15-4 with one abstention, one more than the 14 votes required after four senators were ruled unable to take part. Prosecutors had alleged more than 817 million pesos, about $12.7 million, in wealth she did not report. Duterte has denied wrongdoing. She was not in the chamber for the verdict.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/philippines-vice-president-sara-duterte-impeachment-3e24aae8219f869dcdb1104a45ee12f8",
+      "category": "World",
+      "publishedAt": "2026-12-17T03:22:00-07:00",
+      "image": {
+        "file": "2026-12-17-duterte-impeachment.webp",
+        "alt": "Sara Duterte speaks into microphones while seated at a wooden desk in a dark blue dress",
+        "caption": "file photo of Vice President Sara Duterte answering questions at her impeachment trial in Pasay City on Dec. 4, 2026.",
+        "credit": "Aaron Favila/Associated Press, via NPR."
+      }
+    },
+    {
+      "id": "2026-12-16-belarus-prisoner-swap",
+      "headline": "Ukraine and Russia finish a two-day swap of 2,004 prisoners in Belarus",
+      "summary": "Russia and Ukraine exchanged 502 prisoners on each side Wednesday, the second day of their largest swap since the full-scale invasion, the BBC reported. With Tuesday’s releases, the two-day total is 2,004. U.S. envoys Steve Witkoff and Jared Kushner were in Belarus for the exchange. Witkoff called it a pretty amazing day. Kushner called it a great breakthrough and said 3,404 people were still the overall target, which has not been reached. Russia’s state news agency Tass said a further 700 service members from each side would be swapped by the end of the year. The envoys also met Ukrainian negotiators and Russia’s ambassador to Belarus, Boris Gryzlov, at the border. Witkoff and Kushner then crossed briefly into Ukraine with some of the freed prisoners.",
+      "sourceName": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+      "category": "World",
+      "publishedAt": "2026-12-16T12:00:00-07:00",
+      "image": {
+        "file": "2026-12-16-belarus-prisoner-swap.webp",
+        "alt": "Men seated in a bus at night raise their fists toward the camera",
+        "caption": "Ukrainian prisoners on a bus after Tuesday’s exchange, in a photo posted by President Zelenskyy.",
+        "credit": "Ukrainian Presidential Office, via CBS News."
+      }
+    },
+    {
+      "id": "2026-12-17-ukraine-overnight-strikes",
+      "headline": "Russian attacks kill 12 across Ukraine, four of them in the Zaporizhzhia region",
+      "summary": "Russian attacks killed 12 people, including a child, and injured at least 73 others, including four children, across Ukraine over the past day, local officials said. In Zaporizhzhia Oblast, 748 drone and artillery strikes hit 47 settlements, killing four people, including a child, and injuring 34, including two children. In Kharkiv Oblast, strikes killed four and injured 25, including a 4-month-old and a 17-year-old in the regional capital, Governor Oleh Syniehubov said. A drone strike in Poltava Oblast killed two people. One person was killed in Donetsk Oblast and one in Kherson Oblast. Overnight Russia launched 152 drones, 90 of them jet-powered. By 8:30 a.m. local time, air defenses had downed or suppressed 105. Seven oblasts were still without power Thursday morning.",
+      "sourceName": "Kyiv Independent",
+      "sourceUrl": "https://kyivindependent.com/russian-attacks-kill-12-injure-73-across-ukraine-over-past-day-as-moscow-continues-targeting-energy-sector/",
+      "category": "World",
+      "publishedAt": "2026-12-17T04:59:00-07:00",
+      "image": {
+        "file": "2026-12-17-ukraine-overnight-strikes.webp",
+        "alt": "A two-story house burns at night in snow, with a fire truck and a van nearby",
+        "caption": "a house on fire in Kharkiv Oblast after a Russian strike overnight.",
+        "credit": "Kharkiv Oblast Military Administration, via Kyiv Independent."
+      }
+    },
+    {
+      "id": "2026-12-17-israel-eisenkot-reversals",
+      "headline": "Eisenkot’s new government starts undoing Netanyahu policies",
+      "summary": "A week after taking office, Prime Minister Gadi Eisenkot’s government has reversed some of former Prime Minister Benjamin Netanyahu’s most divisive policies, hoping to narrow Israel’s internal splits and ease its isolation after three years of war, the Associated Press reported. Eisenkot has launched a state inquiry into the security and policy failures around the Oct. 7, 2023, Hamas-led attack, a step Netanyahu refused while the country was at war. The new government has also largely undone Netanyahu’s judicial overhaul, which had drawn mass protests on the eve of that assault.",
+      "sourceName": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/israel-eisenkot-netanyahu-gaza-settlers-diplomacy-f252edbf75358e1b7fb1c3653579abd6",
+      "category": "World",
+      "publishedAt": "2026-12-16T12:00:00-07:00"
+    },
+    {
+      "id": "2026-12-16-trump-xi-chips",
+      "headline": "Beijing says it will work with Washington to extend the trade truce",
+      "summary": "China’s Commerce Ministry said Thursday that Beijing and Washington will work to extend a bilateral trade truce that expires Jan. 10, after President Trump signaled he was willing to do so. Kyodo News reported that it was still unclear whether Trump and President Xi Jinping formally agreed to an extension, or to a new end date, at Tuesday night’s dinner at Trump National Doral. That meeting, their fourth this year, followed the Group of 20 summit in Miami. Beijing’s foreign ministry has said Trump told Xi the United States is willing to export more computing chips to China and that the two sides agreed to work together on chips. Before the dinner, Trump told reporters that if China adopts guardrails on artificial intelligence, the United States would too.",
+      "sourceName": "Kyodo News",
+      "sourceUrl": "https://english.kyodonews.net/articles/-/94806",
+      "category": "World",
+      "publishedAt": "2026-12-17T04:00:00-07:00",
+      "image": {
+        "file": "2026-12-16-trump-xi-chips.webp",
+        "alt": "Donald Trump rests a hand on Xi Jinping’s arm as the two men face each other on a red carpet",
+        "caption": "President Trump greeting Xi Jinping before their dinner at Trump National Doral on Tuesday.",
+        "credit": "Julia Demaree Nikhinson/Associated Press."
+      }
+    },
+    {
+      "id": "2026-12-17-cuba-prisoner-pardons",
+      "headline": "Cuba pardons 709 prisoners before Christmas as U.S. pressure builds",
+      "summary": "Cuba has issued presidential pardons for 709 people ahead of Christmas, state media said late Tuesday, and rights groups began recording releases on Wednesday, including people they described as political prisoners. The government said it had told Pope Leo XIV of the decision. By Wednesday, the group Ciudadania y Libertad said at least 17 political prisoners had been freed. Deputy Foreign Minister Carlos Fernandez de Cossio said the releases were a gesture to the pope and had no connection to the United States. The pardons come as the Trump administration has tightened sanctions, largely cut off oil supplies and, in recent months, threatened military action. Some of those freed had been jailed after the July 11, 2021, protests. It is Cuba’s third round of pardons this year.",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://theprint.in/world/cuba-pardons-709-prisoners-before-christmas-as-us-pressure-rises/3128854/",
+      "category": "World",
+      "publishedAt": "2026-12-16T13:30:00-07:00"
+    },
+    {
+      "id": "2026-12-17-nuggets-gordon-trade",
+      "headline": "Nuggets trade Aaron Gordon to the Clippers and drop under the second apron",
+      "summary": "The Denver Nuggets traded Aaron Gordon and Zeke Nnaji to the Los Angeles Clippers on Wednesday night, along with a 2031 first-round pick via Cleveland and a 2032 second-round pick via Sacramento. Denver receives Rui Hachimura, Derrick Jones Jr. and Kris Dunn, the team said. ESPN’s Bobby Marks said the deal drops the Nuggets out of the NBA’s second apron, the only team that had been in it, and cuts their luxury-tax bill from about $75.3 million to $29 million. Gordon, 31, was a starter on the 2023 championship team. He is averaging 10.0 points this season, his fewest since 2015-16. Because the trade was finished before midnight Eastern, the players can be included in other deals before the Feb. 11 deadline.",
+      "sourceName": "ESPN",
+      "sourceUrl": "https://www.espn.com/nba/story/_/id/50805584/sources-nuggets-trading-gordon-clippers-three-players",
+      "category": "Sports",
+      "publishedAt": "2026-12-16T22:32:00-07:00"
+    },
+    {
+      "id": "2026-12-17-la-loteria-release",
+      "headline": "Judge orders ICE to release La Lotería owner Edgar Silvestre",
+      "summary": "Edgar Silvestre, chef and owner of La Lotería on South Broadway, was released from immigration detention Wednesday morning, 14 days after federal agents arrested him in a McDonald’s parking lot, Denverite reported. U.S. District Judge Nina Y. Wang found he was not arrested under a valid warrant after the government did not contest his lawyers’ account. His attorney, Hans Meyer, said agents broke his car window and that ICE missed a 24-hour release deadline. Silvestre, who said he has been sober for 13 years, told supporters the fight is only beginning. His removal case is unresolved, and Meyer said ICE could try to rearrest him. Mayor Mike Johnston and Sen. Julie Gonzales joined a press conference outside the restaurant.",
+      "sourceName": "Denverite",
+      "sourceUrl": "https://denverite.com/2026/12/16/edgar-silvestre-la-loteria-ice-release/",
+      "category": "Local",
+      "publishedAt": "2026-12-16T15:35:00-07:00",
+      "image": {
+        "file": "2026-12-17-la-loteria-release.webp",
+        "alt": "A man in a black hoodie embraces a boy in a light blue shirt outside a restaurant",
+        "caption": "Edgar Silvestre embracing his son, Edgar Jr., outside La Lotería on South Broadway on Wednesday.",
+        "credit": "McKenzie Lange/CPR News, via Denverite."
+      }
+    },
+    {
+      "id": "2026-12-17-westminster-data-centers",
+      "headline": "Westminster bars data centers from using city water",
+      "summary": "The Westminster City Council on Monday unanimously gave final approval to an ordinance that bars data centers from using Westy Water, the city’s utility, the Denver Gazette reported. The ban took effect immediately and covers customers in Federal Heights, Shaw Heights and parts of unincorporated Adams and Jefferson counties, not only sites inside Westminster. The city already treats data centers as prohibited under its zoning. Mayor Claire Carmelia called Standley Lake, the city’s drinking-water source, a finite resource the council has to protect during the drought. Councilmember Obi Ezeadi said the city cannot build more water. Denver and Jefferson County have separate moratoriums on new data-center construction. Jefferson County’s runs until March.",
+      "sourceName": "Denver Gazette",
+      "sourceUrl": "https://www.denvergazette.com/2026/12/15/westminster-bans-data-centers-from-using-city-water/",
+      "category": "Local",
+      "publishedAt": "2026-12-15T16:44:00-07:00"
+    }
+  ]
+}
