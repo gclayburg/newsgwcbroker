@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-18",
+  "title": "Morning Briefing — December 18, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Friday morning.",
+  "intro": "Four stories from Congress, the Strait of Hormuz, Ukraine and the Golan, three on the Census, chips and Crimea, and three from Colorado, as of about 6:06 a.m. Mountain Time on Friday, Dec. 18. Carried stories keep their original ids. The Epstein photo is from a Dec. 2 news conference outside the Capitol. The Ukraine photo is a house on fire in Izium overnight. The Waymo photo is from Aug. 18 near Alamo Placita Park. The Hormuz, peacekeeper, Census, Lutnick, Crimea, Burnham Yard and Nevada crash stories have no photo.",
+  "publishedAt": "2026-12-18T06:06:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-17-trump-epstein-veto",
+      "headline": "Congress overrides Trump and the Epstein records bill becomes law",
+      "summary": "The House and Senate on Thursday overrode President Trump’s veto of a bill meant to force the Justice Department to release more Jeffrey Epstein records, the first veto override of his second term. The House voted 415-5 and the Senate 98-1. Every no vote was Republican, including Sen. Tommy Tuberville of Alabama. The law lets survivors, state prosecutors and members of Congress sue if records are withheld. Within hours, survivors filed two lawsuits seeking the remaining files. Incoming House Oversight Chair Robert Garcia told Attorney General Todd Blanche the law requires a response to a new document request by Dec. 24. Trump called the bill unconstitutional and said he would veto it again if it were resubmitted. Blanche has said the new law will be litigated.",
+      "sourceName": "NBC News",
+      "sourceUrl": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136",
+      "category": "National",
+      "publishedAt": "2026-12-17T18:25:00-07:00",
+      "image": {
+        "file": "2026-12-17-trump-epstein-veto.webp",
+        "alt": "Rep. Thomas Massie speaks at a Capitol podium under a sign reading Epstein Files Transparency Act II",
+        "caption": "Rep. Thomas Massie at a Dec. 2 news conference outside the Capitol on the Epstein Files Transparency Act II.",
+        "credit": "Finn Gomez/Getty Images, via NPR."
+      }
+    },
+    {
+      "id": "2026-12-18-hormuz-tanker-mines",
+      "headline": "Iran says tankers hit mines in Hormuz as shipping attacks multiply",
+      "summary": "Iran’s Revolutionary Guards said Thursday that two oil tankers exploded and caught fire east of the Strait of Hormuz after striking naval mines during a ship-to-ship crude transfer. The Guards said the ships had switched off their identification systems and were using unauthorized routes under cover of U.S. military aircraft. Iran’s navy said another tanker caught fire after hitting a mine. Reuters could not verify the accounts. Maritime security sources told Reuters that Iran hit at least eight oil tankers across the Middle East in 24 hours, the most in a day since the war began in February. Tehran says ships need Iranian military permission to transit. U.S. Central Command said Sunday that primary routes through the strait were cleared of mines earlier this year and remain clear.",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/3fec1b0a85a0/world/iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-2026-12-17/",
+      "category": "World",
+      "publishedAt": "2026-12-17T11:34:00-07:00"
+    },
+    {
+      "id": "2026-12-18-ukraine-overnight-strikes",
+      "headline": "Russian strikes kill five across Ukraine, with 20 hurt in Zaporizhzhia",
+      "summary": "Russian attacks killed five people and injured at least 46, including three children, across Ukraine over the past day. In Zaporizhzhia Oblast, strikes wounded 20 people, including two children, and a second blast on Wednesday injured five rescue workers. Officials said Russian forces hit 57 settlements there 801 times. Overnight Russia launched 192 drones, 131 of them jet-powered. By 7:30 a.m. local time, air defenses had downed or suppressed 153. Donetsk Oblast reported two dead and nine injured. One man was killed in Dnipropetrovsk Oblast, and overnight strikes wounded five more people there. Kherson Oblast reported six injured, including a child. An 86-year-old man was killed in Kharkiv Oblast, and a 77-year-old woman was killed in Sumy Oblast.",
+      "sourceName": "Kyiv Independent",
+      "sourceUrl": "https://kyivindependent.com/russian-attacks-kill-5-injure-at-least-46-across-ukraine-over-past-day-as-zaporizhzhia-oblast-reports-20-wounded-including-children/",
+      "category": "World",
+      "publishedAt": "2026-12-18T03:38:00-07:00",
+      "image": {
+        "file": "2026-12-18-ukraine-overnight-strikes.webp",
+        "alt": "Flames pour from the roof and windows of a two-story house at night behind a metal fence",
+        "caption": "a house on fire in Izium, Kharkiv Oblast, after a Russian strike overnight.",
+        "credit": "Kharkiv Oblast Military Administration, via Kyiv Independent."
+      }
+    },
+    {
+      "id": "2026-12-18-un-peacekeepers-syria",
+      "headline": "U.N. renews the Golan mission after an Israeli shell kills four peacekeepers",
+      "summary": "The Security Council on Thursday unanimously extended the U.N. force that watches the Israel-Syria ceasefire through June 30. A day earlier an Israeli artillery shell killed four Nepali peacekeepers and wounded 11 at a post on the 1974 disengagement line near Mount Hermon. Israel said a reserve battery fired a shell that missed its target, and that it has stopped artillery and mortar fire in the area while it investigates. Prime Minister Gadi Eisenkot ordered an inquiry. Army Radio reported the shell landed more than 1,400 meters off target. Syria said it holds Israel responsible. Nepal demanded an independent investigation and said its foreign minister would visit the area.",
+      "sourceName": "United Nations",
+      "sourceUrl": "https://press.un.org/en/2026/sc16545.doc.htm",
+      "category": "World",
+      "publishedAt": "2026-12-17T12:00:00-07:00"
+    },
+    {
+      "id": "2026-12-18-census-population",
+      "headline": "U.S. population growth falls to 0.15% as migration turns negative",
+      "summary": "The Census Bureau said Thursday the United States added 507,881 people in the year ending July 1, a 0.15% increase, to 342.3 million. Net international migration was a loss of 28,344 people, the first time in 72 years that more people left the country than arrived, the bureau said. Births outnumbered deaths by 536,225, the only source of national growth. Seventeen states and the District of Columbia lost population, the most since 1945. Colorado still grew, by 8,694 people, to 6,015,054, about 0.14%, down from a gain of 23,976 the year before. The state added residents only because births exceeded deaths by 20,743, which more than offset a net migration loss of 12,256, including 8,209 more people moving to other states than arriving from them.",
+      "sourceName": "U.S. Census Bureau",
+      "sourceUrl": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+      "category": "National",
+      "publishedAt": "2026-12-17T08:00:00-07:00"
+    },
+    {
+      "id": "2026-12-18-lutnick-nvidia-hearing",
+      "headline": "Lutnick blames colleagues as senators press him on Nvidia chip exports",
+      "summary": "Commerce Secretary Howard Lutnick spent Thursday before the Senate Banking Committee answering bipartisan questions about Nvidia chips and Megaspeed, a Singapore firm investigators suspect diverted chips to China. He said Nvidia put Megaspeed on a no-sale list early in 2025, so further government action was unnecessary. Sen. Mike Rounds said a company list is not the government’s blacklist, which came only late in 2026. Lutnick said Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer, not Commerce, held up that step. He told senators he expected a federal indictment of Alice Huang, a figure in the case, very soon. Attorney General Todd Blanche said he had not authorized that statement. Nvidia shares rose about 12%.",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/3fec1b0a85a0/legal/government/senators-press-commerce-secretary-over-nvidia-chip-smuggling-2026-12-17/",
+      "category": "National",
+      "publishedAt": "2026-12-17T11:13:00-07:00"
+    },
+    {
+      "id": "2026-12-18-crimean-bridge",
+      "headline": "Crimea rail traffic stops for hours after a reported strike on the bridge",
+      "summary": "Ukraine’s military has not commented, but the Moscow-installed head of occupied Crimea said the Kerch Strait bridge was hit again overnight and that traffic was suspended. Russia’s Transport Ministry said rail service resumed about 12:40 p.m. local time and that no one was injured, at least five hours after the stoppage was announced. A Crimean channel, citing residents, reported strikes on the last remaining railway arch. The Kyiv Independent could not immediately verify the damage. Road traffic has been stopped since a November strike collapsed part of the bridge. Passenger trains had resumed on a single track. Commuter service between Kerch and Taman was also suspended. Russia said it downed Ukrainian drones over Crimea and the Black Sea.",
+      "sourceName": "Kyiv Independent",
+      "sourceUrl": "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/",
+      "category": "World",
+      "publishedAt": "2026-12-18T02:00:00-07:00"
+    },
+    {
+      "id": "2026-12-15-broncos-burnham-tif",
+      "headline": "Denver renewal board advances a Burnham Yard plan that could unlock stadium subsidies",
+      "summary": "The Denver Urban Renewal Authority board on Thursday advanced a redevelopment plan for Burnham Yard, an early step toward tax-increment financing for public work around a new Broncos stadium. Executive director Kenneth Ho said the site is blighted and that eligible costs include streets, parks, cleanup and public art. The stadium itself would still be privately funded, the city and the team say. A recent City Council briefing put possible public-infrastructure subsidies at up to $575 million. Councilmember Shontel Lewis said residents were told tax dollars would not go to the project. The mayor’s office said the city still intends to collect taxes at the site much as it does at Empower Field. The plan needs a mid-February public hearing and then a council vote. No subsidy amount is final.",
+      "sourceName": "Denver7",
+      "sourceUrl": "https://www.denver7.com/news/local-news/broncos-one-step-closer-to-millions-in-denver-tax-subsidies-as-burnham-yard-stadium-plan-advances",
+      "category": "Local",
+      "publishedAt": "2026-12-17T16:00:00-07:00"
+    },
+    {
+      "id": "2026-12-18-waymo-rules",
+      "headline": "Colorado lawmakers draft rules for ticketing driverless cars",
+      "summary": "State Rep. Chad Clifford, an Arapahoe County Democrat, wants a clear way to ticket a driverless car when no one is at the wheel. Waymo now runs more than 100 robotaxis in Denver and plans to add more. In September one drove through a pedestrian-only farmers market as vendors set up, and days later another tried to enter a construction zone near Sloan’s Lake. Waymo said it reviews each incident to improve how its cars handle closures. Clifford also wants riders who use wheelchairs to be able to find and board a car without a driver. Rep. Jenny Willford of Adams County said autonomous vehicles are still missing from the state’s rideshare safety rules, and that she is drafting a bill to cover them.",
+      "sourceName": "The Colorado Sun",
+      "sourceUrl": "https://coloradosun.com/2026/12/18/colorado-lawmakers-want-new-rules-for-waymo-and-other-driverless-cars/",
+      "category": "Local",
+      "publishedAt": "2026-12-18T03:00:00-07:00",
+      "image": {
+        "file": "2026-12-18-waymo-rules.webp",
+        "alt": "A light blue Waymo minivan with a roof sensor parked on a tree-lined street",
+        "caption": "file photo of a Waymo vehicle parked near Alamo Placita Park in Denver on Aug. 18, 2026.",
+        "credit": "Kevin Mohatt, special to The Colorado Sun."
+      }
+    },
+    {
+      "id": "2026-12-18-cu-nevada-crash",
+      "headline": "Patrol says a wrong-way crash killed three CU Boulder students in Nevada",
+      "summary": "Nevada Highway Patrol said Thursday that a Ford Expedition heading east on U.S. 50 near Fallon crossed the center line last Friday and hit a pickup carrying four University of Colorado Boulder students headed home to California. The pickup overturned and caught fire. Aubrey Salud, Alexa Musser and Sara Martin died at the scene. A fourth woman in their truck was hospitalized. The Expedition’s driver, Raudel Covarrubias, 48, his wife Judy, 49, and their daughter, of Eureka, Nevada, also died. Two other children in that vehicle were hurt. The patrol said it has not determined why the Expedition left its lane. CU Boulder said campus offices are supporting the students’ families.",
+      "sourceName": "Nevada Appeal",
+      "sourceUrl": "https://www.nevadaappeal.com/news/2026/dec/17/nevada-highway-patrol-issues-report-on-6-fatality-crash-in-churchill-county/",
+      "category": "Local",
+      "publishedAt": "2026-12-17T12:00:00-07:00"
+    }
+  ]
+}
