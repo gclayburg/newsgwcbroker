@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-19",
+  "title": "Morning Briefing — December 19, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Saturday morning.",
+  "intro": "Four national stories on the Mangione sentence, Trump’s South Korea summit, Epstein lawsuits and Israel arms sales, three from Ukraine, Hormuz and Japan, and three from Colorado, as of about 6:04 a.m. Mountain Time on Saturday, Dec. 19. Carried stories keep their original ids. The Mangione photo is from a Dec. 10 state-court appearance. The Epstein photo is from a Dec. 2 news conference outside the Capitol. The Hormuz photo is from Dec. 2. The Blue Mesa photo is from Oct. 8. The Peña photo is from a Dec. 16 interview. The Israel arms, Denver schools and some other stories have no photo.",
+  "publishedAt": "2026-12-19T06:04:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-19-mangione-sentenced",
+      "headline": "Mangione gets 35 years in federal prison for killing UnitedHealthcare CEO",
+      "summary": "A federal judge in Manhattan on Friday sentenced Luigi Mangione to 35 years and five months in prison for stalking and killing UnitedHealthcare CEO Brian Thompson on a Midtown sidewalk on Dec. 4, 2024. Judge Margaret Garnett went above federal guidelines but rejected the life term prosecutors sought. Mangione, 28, pleaded guilty in August. He apologized in court and said he was not a hero. Thompson’s family said it was deeply disappointed and looked to a state murder trial set for Feb. 9. Garnett called the killing an assassination for political or ideological reasons and said that cannot be tolerated.",
+      "sourceName": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
+      "category": "National",
+      "publishedAt": "2026-12-18T14:37:00-07:00",
+      "image": {
+        "file": "2026-12-19-mangione-sentenced.webp",
+        "alt": "Luigi Mangione in a dark suit jacket and light shirt stands in a courtroom with officers behind him",
+        "caption": "file photo of Luigi Mangione in state court in New York on Dec. 10, 2026.",
+        "credit": "Steven Hirsch/Pool New York Post, via AP, via NPR."
+      }
+    },
+    {
+      "id": "2026-12-19-trump-korea-troops",
+      "headline": "Trump threatens to pull U.S. troops from South Korea unless Seoul cuts the trade gap",
+      "summary": "President Trump told South Korean President Lee Jae Myung at Mar-a-Lago on Friday that U.S. troops could leave unless Seoul reaches a deal on trade and the cost of the American military presence. He cited a $90 billion U.S. trade deficit and said Washington provides “free military.” About 28,500 U.S. troops are stationed in South Korea. Lee said his country is raising defense spending toward 3.5% of GDP. Seoul’s national security adviser said the two sides agreed to keep consulting and that no concrete measures were announced. Trump also said he expects to meet North Korean leader Kim Jong Un sometime next year, their first meeting since 2019.",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/3fec1b0a85a0/world/asia-pacific/trump-threatens-pull-troops-south-korea-unless-seoul-pays-more-2026-12-18/",
+      "category": "National",
+      "publishedAt": "2026-12-18T16:52:00-07:00",
+      "image": {
+        "file": "2026-12-19-trump-korea-troops.webp",
+        "alt": "President Trump and South Korean President Lee Jae Myung sit at a table between U.S. and South Korean flags",
+        "caption": "president Trump meeting with South Korean President Lee Jae Myung at Mar-a-Lago in Palm Beach, Fla., on Dec. 18, 2026.",
+        "credit": "Julia Demaree Nikhinson/Associated Press, via the Los Angeles Times."
+      }
+    },
+    {
+      "id": "2026-12-17-trump-epstein-veto",
+      "headline": "Epstein survivors and Oklahoma sue as the Justice Department readies a court fight",
+      "summary": "The fight over Jeffrey Epstein records moved to court after Congress overrode President Trump’s veto on Thursday. Survivor Lara Blume McGee sued in Washington, and three other women filed a class action in New York. Oklahoma Attorney General Gentner Drummond sued the Justice Department in Tulsa on Friday, saying redactions block the state from checking an FBI tip about an alleged assault and a 2000 death in Kiefer. California Attorney General Rob Bonta demanded files with a nexus to his state. Attorney General Todd Blanche has called the new law unconstitutional and said parts of it will be litigated. Incoming House Oversight Chair Robert Garcia has given the department until Dec. 24 to answer a new records request.",
+      "sourceName": "CBS News",
+      "sourceUrl": "https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits/",
+      "category": "National",
+      "publishedAt": "2026-12-18T13:48:00-07:00",
+      "image": {
+        "file": "2026-12-17-trump-epstein-veto.webp",
+        "alt": "Rep. Thomas Massie speaks at a Capitol podium under a sign reading Epstein Files Transparency Act II",
+        "caption": "Rep. Thomas Massie at a Dec. 2 news conference outside the Capitol on the Epstein Files Transparency Act II.",
+        "credit": "Finn Gomez/Getty Images, via NPR."
+      }
+    },
+    {
+      "id": "2026-12-18-hormuz-tanker-mines",
+      "headline": "Iran hits at least eight tankers in a day as Gulf shipping attacks widen",
+      "summary": "Maritime security sources told Reuters that Iran hit at least eight oil tankers across the Middle East in 24 hours, the most in a single day since the war began in February. Six of the ships were carrying crude. Drone strikes hit two tankers near Iraq’s Basra port, and at least two more were damaged off Fujairah during ship-to-ship transfers. UKMTO said another tanker was hit by a projectile while crossing the Strait of Hormuz. Iran has claimed some ships struck mines; U.S. Central Command says primary routes were cleared earlier this year. Separately, Djibouti said a tanker caught fire in the Gulf of Aden, with seven people missing. Security sources said the Houthis may have been involved.",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/3fec1b0a85a0/world/iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-2026-12-17/",
+      "category": "World",
+      "publishedAt": "2026-12-17T11:34:00-07:00",
+      "image": {
+        "file": "2026-12-18-hormuz-tanker-mines.webp",
+        "alt": "Two cargo ships on open water with a plume of dark smoke rising from a vessel on the horizon",
+        "caption": "file photo of smoke rising from a vessel in the Strait of Hormuz, seen from Musandam, Oman, on Dec. 2, 2026.",
+        "credit": "Stringer/Reuters, via gCaptain."
+      }
+    },
+    {
+      "id": "2026-12-19-ukraine-overnight-strikes",
+      "headline": "Russian strikes kill eight across Ukraine, including four in Donetsk",
+      "summary": "Russian attacks killed eight people and injured at least 42, including four children, across Ukraine over the past day. Overnight Russia launched three ballistic missiles and 155 drones. Ukraine’s Air Force said 126 drones were downed or jammed and 14 locations were hit. Donetsk Oblast reported four dead and 15 injured, including deaths in Kramatorsk, Sloviansk and Prelesne. A 65-year-old man was killed and seven people were injured in Cherkasy Oblast. Two people were killed in Sumy Oblast by a glide bomb. Zaporizhzhia Oblast reported one dead and three injured, including a five-year-old girl. Officials also reported casualties in Dnipropetrovsk, Kharkiv, Zhytomyr and Kherson.",
+      "sourceName": "Kyiv Independent",
+      "sourceUrl": "https://kyivindependent.com/russian-attacks-kill-8-injure-at-least-39-across-ukraine-over-past-day-as-russia-deploys-attack-helicopter-against-civilians/",
+      "category": "World",
+      "publishedAt": "2026-12-19T03:06:00-07:00",
+      "image": {
+        "file": "2026-12-19-ukraine-overnight-strikes.webp",
+        "alt": "A firefighter stands before a large fire consuming wreckage at night",
+        "caption": "a firefighter at a blaze after a Russian attack on Cherkasy Oblast overnight on Dec. 19, 2026.",
+        "credit": "Cherkasy Oblast Governor Ihor Taburets / Telegram, via Kyiv Independent."
+      }
+    },
+    {
+      "id": "2026-12-19-israel-arms-sales",
+      "headline": "State Department advances about $6 billion in arms sales to Israel over Democratic holds",
+      "summary": "The State Department on Friday notified Congress of arms sales that include about $6 billion for Israel, according to documents reviewed by The New York Times. The Israel portion includes a $2.8 billion package of 40,000 two-thousand-pound bombs and 20,000 bunker-penetrating warheads, plus Boeing guided munitions and interceptor missiles. Sen. Jeanne Shaheen and Rep. Gregory Meeks had held the heavy-bomb sale since September. Shaheen called the move premature and urged a reversal. The department said it fully consulted Congress and that America’s commitment to Israel’s security is ironclad. The notices came days before Trump is scheduled to meet Israeli Prime Minister Gadi Eisenkot and as Congress prepares to leave for recess.",
+      "sourceName": "Washington Examiner",
+      "sourceUrl": "https://www.washingtonexaminer.com/policy/foreign-policy/4840422/state-department-sidesteps-congress-approval-weapons-sale-israel/",
+      "category": "National",
+      "publishedAt": "2026-12-18T21:21:00-07:00"
+    },
+    {
+      "id": "2026-12-19-japan-hokkaido-quake",
+      "headline": "Japan issues a megaquake advisory after a powerful quake off Hokkaido",
+      "summary": "A powerful offshore earthquake struck near Japan’s northern island of Hokkaido on Friday night local time. The Japan Meteorological Agency first put the magnitude at 7.2 and later at 7.4. The strongest shaking, upper 5 on Japan’s scale, was in Betsukai. There was no tsunami warning. Officials reported no deaths; local reports described a collapsed ceiling at a town hall in Nakashibetsu and damaged walls in Nemuro. The agency then issued a megaquake advisory for Hokkaido and six other prefectures, covering 182 municipalities, and said the chance of a magnitude-8 quake in the next week had risen from 0.1% to 1%. Officials said the advisory is not an evacuation order.",
+      "sourceName": "AP",
+      "sourceUrl": "https://apnews.com/article/japan-earthquake-72-hokkaido-57d880a85382001640df3bd35cbeea68",
+      "category": "World",
+      "publishedAt": "2026-12-18T08:50:00-07:00",
+      "image": {
+        "file": "2026-12-19-japan-hokkaido-quake.webp",
+        "alt": "A Japan Meteorological Agency official points to a coastal map on a briefing screen",
+        "caption": "a Japan Meteorological Agency official briefs reporters on the megaquake advisory after the Hokkaido quake.",
+        "credit": "Kyodo News, via AP, via ABC News."
+      }
+    },
+    {
+      "id": "2026-12-19-dps-closure-moratorium",
+      "headline": "Denver school board ends a four-year pause on school closures",
+      "summary": "The Denver school board voted unanimously Thursday to revoke a four-year pause on school closures that was set to run through 2030. The revised policy also drops a rule that closure decisions happen in November, before families choose schools for the next year. Superintendent Alex Marrero has said more closures are likely as enrollment falls. Denver Public Schools enrollment dropped by 1,780 students this year. The district has closed or partly closed 13 schools in three years, and 15 charter schools have closed. The new policy requires boundary reviews at least every 10 years and an impact report within a year after a closure or consolidation.",
+      "sourceName": "Chalkbeat",
+      "sourceUrl": "https://www.chalkbeat.org/colorado/2026/12/18/denver-school-board-revises-school-closure-policy-revokes-moratorium/",
+      "category": "Local",
+      "publishedAt": "2026-12-18T16:35:00-07:00"
+    },
+    {
+      "id": "2026-12-19-colorado-reservoirs",
+      "headline": "Blue Mesa and Lake Granby sit well below half full after a historic drought year",
+      "summary": "Colorado’s largest reservoirs are heading into the new year at dramatic lows. Blue Mesa Reservoir, the state’s biggest water bank, was 33% full this week, down from 49% a year ago, even after autumn floods in the southwest. Lake Granby was 42.2% full, compared with 71.1% last year. Lake Dillon, Denver Water’s largest pool, was 57% full, against a historical 90% at this time of year. Water managers said the readings are not surprising after one of Colorado’s driest years, with thin snowpack and record spring heat. Uncompahgre water users warned that starting 2027 with Blue Mesa near 30% full could become critical if snowpack is short again.",
+      "sourceName": "The Colorado Sun",
+      "sourceUrl": "https://coloradosun.com/2026/12/18/colorado-reservoir-water-levels-drought-blue-mesa-lake-granby-dillon/",
+      "category": "Local",
+      "publishedAt": "2026-12-18T04:16:00-07:00",
+      "image": {
+        "file": "2026-12-19-colorado-reservoirs.webp",
+        "alt": "A person in a blue jacket stands on a boat looking at a low reservoir shoreline and exposed rock",
+        "caption": "file photo of a Colorado Parks and Wildlife employee looking at the low shoreline of Blue Mesa Reservoir near Gunnison on Oct. 8, 2026.",
+        "credit": "Dean Krakel, special to The Colorado Sun."
+      }
+    },
+    {
+      "id": "2026-12-19-rtd-pena-ceo",
+      "headline": "RTD board picks deputy CEO Angel Peña as the agency’s next leader",
+      "summary": "The Regional Transportation District board voted 13-0 on Thursday, with two members absent, to name deputy CEO Angel Peña as the agency’s next chief executive. Peña has been deputy CEO since March 2025 and previously was a senior vice president at the engineering firm STV. He beat finalists Lesley Kandaras and Erika Mazza after a search that drew more than 150 applicants. The board and Peña will negotiate a contract, with a vote expected Jan. 5. He would succeed Debra Johnson, hired in 2020. RTD faces a $231 million budget deficit and has proposed $20 million in cuts for spring 2027.",
+      "sourceName": "Denverite",
+      "sourceUrl": "https://denverite.com/2026/12/17/rtd-new-ceo-angel-pena/",
+      "category": "Local",
+      "publishedAt": "2026-12-17T16:52:00-07:00",
+      "image": {
+        "file": "2026-12-19-rtd-pena-ceo.webp",
+        "alt": "Angel Peña speaks at a podium in front of a red backdrop repeating the RTD logo",
+        "caption": "Angel Peña speaks at a public interview for the RTD CEO job in downtown Denver on Dec. 16, 2026.",
+        "credit": "Kevin J. Beaty/Denverite."
+      }
+    }
+  ]
+}
