@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-20",
+  "title": "Morning Briefing — December 20, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Sunday morning.",
+  "intro": "Four national stories on Israel’s protests, the college sports bill, Epstein files and a Caribbean boat strike, three from Ukraine, Romania and Hormuz, and three from Colorado, as of about 6:06 a.m. Mountain Time on Sunday, Dec. 20. Carried stories keep their original ids. The Epstein photo is from a Dec. 2 news conference outside the Capitol. The Hormuz photo is from Dec. 2. The Romania photo carries a BBC News watermark. The college sports and data-center stories have no photo.",
+  "publishedAt": "2026-12-20T06:06:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-20-israel-tel-aviv-protests",
+      "headline": "Tel Aviv protest against Eisenkot turns violent as Netanyahu urges more rallies",
+      "summary": "Thousands of right-wing protesters rallied in Tel Aviv on Saturday against Prime Minister Gadi Eisenkot, in the largest demonstration since he took office. Demonstrators blocked the Ayalon Highway, lit fires and clashed with police. Police said 43 officers were injured and 45 people were arrested; Magen David Adom took 34 people to hospitals. Opposition leader Benjamin Netanyahu told the crowd by video that supporters should keep fighting until the government falls, objecting to its reliance on Arab parties. Eisenkot and Internal Security Minister Yair Golan condemned attacks on Arab citizens. Train service was suspended after protesters went onto the tracks. Eisenkot is due to meet President Trump on Tuesday.",
+      "sourceName": "AP",
+      "sourceUrl": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9",
+      "category": "World",
+      "publishedAt": "2026-12-19T17:46:00-07:00",
+      "image": {
+        "file": "2026-12-20-israel-tel-aviv-protests.webp",
+        "alt": "Protesters hold a Netanyahu banner beside a fire on a Tel Aviv street at night",
+        "caption": "right-wing protesters against Prime Minister Gadi Eisenkot’s government in Tel Aviv on Dec. 19, 2026.",
+        "credit": "Ronen Zvulun/Reuters."
+      }
+    },
+    {
+      "id": "2026-12-16-college-sports-bill",
+      "headline": "Senate gives final approval to a college sports overhaul and sends it to Trump",
+      "summary": "The Senate early Sunday approved the Protect College Sports Act 71-27, giving final passage to a national rulebook for athlete pay and transfers and sending the bill to President Trump. Sens. Ted Cruz and Maria Cantwell led the measure. It writes name, image and likeness rights into federal law, caps agent fees at 5% and adds scholarship and medical protections. House amendments added a 20% cap on international athletes on varsity rosters starting in 2029 and limits on coaches’ buyouts. The House passed the revised bill 218-205 last week. The Senate had passed an earlier version 77-22 in September.",
+      "sourceName": "AP",
+      "sourceUrl": "https://apnews.com/article/college-sports-act-senate-athlete-pay-rules-97d175c45cdc117b49c986e8622997bf",
+      "category": "National",
+      "publishedAt": "2026-12-19T23:32:00-07:00"
+    },
+    {
+      "id": "2026-12-17-trump-epstein-veto",
+      "headline": "Melania Trump calls Massie’s Epstein claims about her “baseless lies”",
+      "summary": "First lady Melania Trump on Saturday accused Rep. Thomas Massie of spreading “baseless lies” after he said on a podcast that the Epstein files contain something “really embarrassing” about her and suggested she may have worked for people connected to Jeffrey Epstein. In a rare social media post, she told Massie to quote a passage that proves his claim, correct the record and apologize. Massie sponsored the Epstein Files Transparency Act II, which became law Thursday after Congress overrode President Trump’s veto. Survivor lawsuits and Oklahoma’s suit against the Justice Department are already pending. Incoming House Oversight Chair Robert Garcia has given the department until Dec. 24 to answer a records request.",
+      "sourceName": "BBC News",
+      "sourceUrl": "https://www.bbc.com/news/articles/c6wy4y2m19vdo",
+      "category": "National",
+      "publishedAt": "2026-12-19T14:00:00-07:00",
+      "image": {
+        "file": "2026-12-17-trump-epstein-veto.webp",
+        "alt": "Rep. Thomas Massie speaks at a Capitol podium under a sign reading Epstein Files Transparency Act II",
+        "caption": "Rep. Thomas Massie at a Dec. 2 news conference outside the Capitol on the Epstein Files Transparency Act II.",
+        "credit": "Finn Gomez/Getty Images, via NPR."
+      }
+    },
+    {
+      "id": "2026-12-20-caribbean-boat-strike",
+      "headline": "U.S. strike on an alleged drug boat kills four in the Caribbean",
+      "summary": "U.S. Southern Command said Saturday it killed four people in a strike on a go-fast boat in the Caribbean that it said was trafficking drugs. The Pentagon released unclassified video and no evidence that the vessel was carrying narcotics. CBS News said it was the third such strike in three days. Three people survived a Friday strike in the eastern Pacific and were taken to Colombia, officials told CBS. Since the campaign began in September 2025, the military has launched at least 78 strikes and killed at least 260 people, according to CBS. Critics in Congress and among legal experts continue to question whether the attacks are lawful or effective.",
+      "sourceName": "CBS News",
+      "sourceUrl": "https://www.cbsnews.com/news/4-killed-u-s-strike-alleged-drug-boat-caribbean-pentagon/",
+      "category": "National",
+      "publishedAt": "2026-12-19T21:47:00-07:00",
+      "image": {
+        "file": "2026-12-20-caribbean-boat-strike.webp",
+        "alt": "A grainy overhead military video still labeled unclassified shows a boat exploding on the water",
+        "caption": "an unclassified video still of Saturday’s U.S. strike on an alleged drug boat in the Caribbean.",
+        "credit": "U.S. Southern Command, via CBS News."
+      }
+    },
+    {
+      "id": "2026-12-20-ukraine-overnight-strikes",
+      "headline": "Russian strikes kill seven in Ukraine as rail traffic stops on the Crimean Bridge",
+      "summary": "Russian attacks killed seven people and injured at least 88, including four children, across Ukraine over the past day. Overnight Russia launched 311 drones, including 125 jet-powered ones; Ukraine said 230 were downed or jammed and 12 locations were hit. Zaporizhzhia Oblast reported four dead and 65 injured, and some residents lost power. Two people were killed in Donetsk Oblast and one in Kherson. Separately, Russia’s Transport Ministry suspended rail traffic on the Crimean Bridge early Sunday after what it called a Ukrainian drone attack. The Moscow-installed head of Crimea said more than 200 drones and missiles targeted the crossing. Ukraine has not commented. It was the second reported strike on the bridge in three days.",
+      "sourceName": "Kyiv Independent",
+      "sourceUrl": "https://kyivindependent.com/russian-attacks-kill-seven-injure-at-least-88-across-ukraine-with-65-wounded-in-zaporizhzhia-oblast-alone/",
+      "category": "World",
+      "publishedAt": "2026-12-20T03:13:00-07:00",
+      "image": {
+        "file": "2026-12-20-ukraine-overnight-strikes.webp",
+        "alt": "A car burns at night as firefighters spray water on the flames",
+        "caption": "a car burning after Russian attacks on Zaporizhzhia Oblast on Dec. 20, 2026.",
+        "credit": "State Emergency Service of Zaporizhzhia Oblast, via Kyiv Independent."
+      }
+    },
+    {
+      "id": "2026-12-20-romania-black-sea-ships",
+      "headline": "Romania blames Russia after drones hit three cargo ships in its Black Sea waters",
+      "summary": "Romanian President Nicușor Dan said Saturday that Russia was responsible for drone attacks on three commercial ships in Romanian waters on Friday, citing flight paths from occupied Crimea. The Turkish captain of the tanker Oris Sofi was reported missing after the crew abandoned a fire. Later Saturday, Romanian F-16s shot down a drone that entered the country’s airspace over the Black Sea. The European Union, France and other governments condemned the attacks. NATO said it stands with Romania and did not formally assign blame. Russia denies targeting merchant shipping. The strikes are the latest in a string of attacks since October off Romania and Bulgaria.",
+      "sourceName": "BBC News",
+      "sourceUrl": "https://www.bbc.com/news/articles/ck1wrwzzd1vxo",
+      "category": "World",
+      "publishedAt": "2026-12-19T10:00:00-07:00",
+      "image": {
+        "file": "2026-12-20-romania-black-sea-ships.webp",
+        "alt": "A red cargo ship sits at sea while a fireboat sprays water onto smoke rising from the vessel",
+        "caption": "a fireboat spraying a cargo ship after a drone attack in the Black Sea.",
+        "credit": "Reuters, via BBC News."
+      }
+    },
+    {
+      "id": "2026-12-18-hormuz-tanker-mines",
+      "headline": "Iran says four tankers caught fire in Hormuz as shipping attacks continue",
+      "summary": "Iran’s Revolutionary Guard navy said Saturday that four oil tankers caught fire after explosions in the Strait of Hormuz. The Guard said two struck naval mines on what it called unauthorized routes, one north of Ghanam Island and one in the eastern strait, and that two more exploded during ship-to-ship crude transfers. It did not name the ships, flags or crews, and gave no casualty figures. Reuters, citing Iranian state media, said it could not immediately verify the report. Tehran has warned that no flag or military escort authorizes passage without its permission. U.S. Central Command has said primary routes were cleared of mines earlier this year.",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://english.alarabiya.net/News/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says",
+      "category": "World",
+      "publishedAt": "2026-12-19T11:35:00-07:00",
+      "image": {
+        "file": "2026-12-18-hormuz-tanker-mines.webp",
+        "alt": "Two cargo ships on open water with a plume of dark smoke rising from a vessel on the horizon",
+        "caption": "file photo of smoke rising from a vessel in the Strait of Hormuz, seen from Musandam, Oman, on Dec. 2, 2026.",
+        "credit": "Stringer/Reuters, via gCaptain."
+      }
+    },
+    {
+      "id": "2026-12-20-xcel-fire-weather",
+      "headline": "Xcel may cut power Monday for about 10,000 foothills customers as winds peak",
+      "summary": "Xcel Energy is preparing for a possible public safety power shutoff Monday in Boulder County and nearby parts of Jefferson County as high winds, dry air and warm temperatures raise wildfire risk. As of Saturday night the utility estimated about 10,000 customers could be affected. Winds could start as early as 5 a.m., with the greatest risk between 9 a.m. and noon, and conditions easing around 3 p.m. Gusts in the foothills could approach 80 to 90 mph. Xcel said a shutoff is still a last resort and that restoration may take longer because crews must inspect lines first. An Arctic front Monday evening is expected to bring cold and snow, with Tuesday into early Wednesday the hardest stretch for Christmas travel on I-70.",
+      "sourceName": "Denver7",
+      "sourceUrl": "https://www.denver7.com/news/local-news/xcel-energy-may-cut-power-monday-for-parts-of-boulder-jefferson-counties-as-extreme-fire-weather-threatens-region",
+      "category": "Local",
+      "publishedAt": "2026-12-19T20:00:00-07:00",
+      "image": {
+        "file": "2026-12-20-xcel-fire-weather.webp",
+        "alt": "A Colorado snow forecast map showing the heaviest totals in the mountains through Wednesday",
+        "caption": "a CBS Colorado snow forecast map for the storm expected after Monday’s wind and fire weather.",
+        "credit": "CBS News Colorado."
+      }
+    },
+    {
+      "id": "2026-12-20-colorado-springs-shooting",
+      "headline": "Police kill a rifle-carrying man near the Air Force Academy in Colorado Springs",
+      "summary": "A Colorado Springs police officer shot and killed a man armed with a rifle Saturday morning on federal land near the Air Force Academy, police said. The call came in just before 8 a.m. about a man walking along Interstate 25 near Woodmen Road. A police drone found him on Kelly Johnson Boulevard; officers said he pointed the rifle at the drone, refused to cooperate and crossed I-25 into a field. After losing sight of him, an officer found him in trees, gave commands to drop the gun and fired at least one shot. The man died at a hospital. No officers or bystanders were hurt. The El Paso County Sheriff’s Office is leading the investigation. Police said there is no known connection to the academy.",
+      "sourceName": "The Gazette",
+      "sourceUrl": "https://gazette.com/2026/12/19/officer-involved-shooting-one-dead-north-academy-blvd/",
+      "category": "Local",
+      "publishedAt": "2026-12-19T12:49:00-07:00",
+      "image": {
+        "file": "2026-12-20-colorado-springs-shooting.webp",
+        "alt": "Police vehicles and officers stand on a road near dry grass, trees and mountains",
+        "caption": "police at the scene of an officer-involved shooting near the Air Force Academy on Dec. 19, 2026.",
+        "credit": "Alexander Edwards, The Gazette."
+      }
+    },
+    {
+      "id": "2026-12-20-colorado-data-center-tariff",
+      "headline": "Colorado regulators set a higher power tariff for data centers on Xcel’s system",
+      "summary": "The Colorado Public Utilities Commission has approved the outlines of a large-load tariff meant to keep data centers and other big new users from shifting costs onto Xcel Energy’s other customers. New loads of 25 megawatts or more must sign 15-year contracts and pay for at least 80% of the electricity they reserve. Commissioners raised Xcel’s proposed demand charge to $20.78 per kilowatt-month and rejected confidential custom contracts that would skip the tariff’s protections. A working group has 90 days to settle remaining details, including how rates change over time. Xcel has estimated it will need 2 gigawatts of new capacity for data centers by 2030.",
+      "sourceName": "The Colorado Sun",
+      "sourceUrl": "https://coloradosun.com/2026/12/18/colorado-utility-commission-oks-excel-energy-tariff-on-data-centers/",
+      "category": "Local",
+      "publishedAt": "2026-12-18T04:10:00-07:00"
+    }
+  ]
+}
