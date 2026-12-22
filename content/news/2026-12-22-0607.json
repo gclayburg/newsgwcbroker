@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-22",
+  "title": "Morning Briefing — December 22, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Tuesday morning.",
+  "intro": "Four national stories on Eisenkot’s first meeting with Trump, a Christmas-week storm, a chip-export bill and a childcare proposal, two from Ukraine and Hormuz, and four from Colorado, as of about 6:07 a.m. Mountain Time on Tuesday, Dec. 22. Carried stories keep their original ids. The Israel photo is from a Dec. 20 cabinet meeting. The Capitol photo is from Dec. 19. The Hormuz photo is from Dec. 2. The Ukraine photo carries a State Emergency Service watermark. The Xcel photo is Monday’s wind map. The Aurora photo is from a Nov. 20 protest. The childcare story has no photo.",
+  "publishedAt": "2026-12-22T06:07:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-20-israel-tel-aviv-protests",
+      "headline": "Eisenkot meets Trump at Mar-a-Lago for the first time, with Iran at the top of the agenda",
+      "summary": "Israeli Prime Minister Gadi Eisenkot is due to meet President Trump at Mar-a-Lago on Tuesday at 5 p.m. Eastern, their first face-to-face talks since Eisenkot took office Dec. 10. The closed-door meeting is expected to cover Iran, Trump’s 20-point Gaza plan, the West Bank and regional diplomacy. Eisenkot said Monday that Iran is the main issue and that there will be no compromise on preventing a nuclear weapon. He has committed his government to the Gaza plan while warning that Israel will act if Hamas does not disarm. Analysts expect few major announcements from a visit lasting only a few hours.",
+      "sourceName": "ABC News",
+      "sourceUrl": "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403",
+      "category": "World",
+      "publishedAt": "2026-12-22T03:07:00-07:00",
+      "image": {
+        "file": "2026-12-20-israel-tel-aviv-protests-2.webp",
+        "alt": "Israeli Prime Minister Gadi Eisenkot speaks at a microphone with the Israeli flag behind him",
+        "caption": "the Israeli prime minister speaking during a cabinet meeting in Jerusalem on Dec. 20, 2026.",
+        "credit": "Ilia Yefimovich/Pool via Reuters, via ABC News."
+      }
+    },
+    {
+      "id": "2026-12-22-christmas-storm",
+      "headline": "Christmas-week storm snarls travel after Seattle snow and widespread power outages",
+      "summary": "A cross-country storm is disrupting holiday travel after dumping about 5 inches of snow on Seattle, backing up highways and canceling flights at Seattle-Tacoma International Airport. NBC News said nearly 200,000 customers were without power early Tuesday, most of them in Washington state. The National Weather Service said snow stretched from the Upper Mississippi Valley into the Central Plains, with another round expected in the Midwest. Transportation Secretary Sean Duffy has said Wednesday could bring a record 49,000 flights. Forecasters warned of snow, ice, thunderstorms and flooding rain as the system moves east through Christmas.",
+      "sourceName": "NBC News",
+      "sourceUrl": "https://www.nbcnews.com/weather/winter-weather/christmas-travel-snow-ice-power-cuts-weather-storms-rcna615932",
+      "category": "National",
+      "publishedAt": "2026-12-22T04:11:00-07:00",
+      "image": {
+        "file": "2026-12-22-christmas-storm-2.webp",
+        "alt": "A person shovels deep snow from a sidewalk beside a parked car",
+        "caption": "a person shoveling snow in SeaTac, Washington, on Dec. 21, 2026, after a winter storm hit the Seattle area.",
+        "credit": "David Ryder/Getty Images, via CBS News."
+      }
+    },
+    {
+      "id": "2026-12-22-chip-export-bill",
+      "headline": "House sends a China chip-export crackdown to Trump after a 331-0 vote",
+      "summary": "The House on Monday unanimously passed the Export Controls Modernization Act, 331-0, sending President Trump a bill to tighten controls on advanced AI chips after bipartisan criticism of enforcement. The Senate had passed the package unanimously early Sunday. The measure would bar Commerce licenses for the most restricted chips to companies inside China, require tracking of advanced chips shipped abroad and crack down on Chinese firms renting U.S. chips through cloud providers. The White House did not say whether Trump would sign it.",
+      "sourceName": "ABC News",
+      "sourceUrl": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+      "category": "National",
+      "publishedAt": "2026-12-21T16:18:00-07:00",
+      "image": {
+        "file": "2026-12-22-chip-export-bill.webp",
+        "alt": "The U.S. Capitol dome and an American flag against a cloudy sky",
+        "caption": "file photo of the U.S. Capitol in Washington on Dec. 19, 2026.",
+        "credit": "Tom Brenner/Getty Images, via ABC News."
+      }
+    },
+    {
+      "id": "2026-12-22-childcare-stay-home",
+      "headline": "Trump administration proposes childcare subsidies for some stay-at-home parents",
+      "summary": "The Health and Human Services Department proposed a rule Monday that would let some married couples with a stay-at-home parent collect Child Care and Development Fund subsidies, with no new funding. One spouse would have to work at least 35 hours a week, and family income could not exceed 85 percent of the state median. The program pays more than $8,000 per child on average. The proposal would also require parents to be U.S. citizens or qualified immigrants, which HHS estimated could make 3.9 percent of current recipients ineligible. States could opt in. The rule is open for public comment for 60 days.",
+      "sourceName": "CBS News",
+      "sourceUrl": "https://www.cbsnews.com/news/trump-rule-stay-at-home-parents-childcare-subsidies/",
+      "category": "National",
+      "publishedAt": "2026-12-21T13:00:00-07:00"
+    },
+    {
+      "id": "2026-12-20-ukraine-overnight-strikes",
+      "headline": "Russian attacks kill seven in Ukraine as Zaporizhzhia comes under hundreds of strikes",
+      "summary": "Russian attacks killed seven people and injured 71 across Ukraine over the past day, local authorities said. Zaporizhzhia Oblast was hit 756 times, including six missile strikes, killing one person and injuring 36, among them two children. Overnight Russia launched 154 drones, including 112 jet-powered ones; Ukraine said 114 were intercepted as of 8 a.m. local time. In Donetsk Oblast, attacks killed three people in Sloviansk, two in Bilenke and one in Yasnohirka. A strike on Zhmerynka in Vinnytsia Oblast killed a 16-year-old boy and injured 18 others.",
+      "sourceName": "Kyiv Independent",
+      "sourceUrl": "https://kyivindependent.com/russian-attacks-kill-7-injure-71-across-ukraine-over-past-day-as-russian-forces-launch-6-missile-strikes-on-zaporizhzhia-oblast/",
+      "category": "World",
+      "publishedAt": "2026-12-21T23:54:00-07:00",
+      "image": {
+        "file": "2026-12-20-ukraine-overnight-strikes-3.webp",
+        "alt": "A firefighter sprays water on burning cars after a nighttime strike",
+        "caption": "a rescue worker extinguishing a fire after a Russian attack on Zaporizhzhia, Ukraine, on the evening of Dec. 21, 2026.",
+        "credit": "Ukraine’s State Emergency Service, via Kyiv Independent."
+      }
+    },
+    {
+      "id": "2026-12-18-hormuz-tanker-mines",
+      "headline": "Two more ships catch fire in Hormuz as Iran says it will not yield to U.S. pressure",
+      "summary": "A tanker and a bulk carrier caught fire after being struck by projectiles in the Strait of Hormuz, the UK Maritime Trade Operations agency said Monday. The tanker was hit on the bow and the bulk carrier on the starboard quarter; the tanker’s fire was extinguished, and no casualties or environmental damage were reported. Iran’s Revolutionary Guard had reported more vessel strikes over the weekend. U.S. Central Command said it had redirected 174 commercial ships and disabled seven under its blockade of Iranian ports. Iranian Foreign Minister Abbas Araghchi said no one in Iran would kneel before the enemy because of the pressure.",
+      "sourceName": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant",
+      "category": "World",
+      "publishedAt": "2026-12-21T00:00:00-07:00",
+      "image": {
+        "file": "2026-12-18-hormuz-tanker-mines.webp",
+        "alt": "Two cargo ships on open water with a plume of dark smoke rising from a vessel on the horizon",
+        "caption": "file photo of smoke rising from a vessel in the Strait of Hormuz, seen from Musandam, Oman, on Dec. 2, 2026.",
+        "credit": "Stringer/Reuters, via gCaptain."
+      }
+    },
+    {
+      "id": "2026-12-22-boebert-resigns",
+      "headline": "Lauren Boebert resigns from Congress two weeks before her term ends",
+      "summary": "Rep. Lauren Boebert resigned from the House effective immediately on Monday, about two weeks before her term was due to expire. The Windsor Republican lost her November reelection bid in Colorado’s 4th District to Democrat Eileen Laubacher by just under one percentage point. Boebert said she did not want to keep drawing a congressional salary with no votes left before Jan. 3, estimating the savings at about $5,000. Her resignation came hours after the House passed Arkansas Valley Conduit legislation she had championed. Laubacher thanked her for helping with the transition and is due to be sworn in with the new Congress on Jan. 3.",
+      "sourceName": "The Denver Post",
+      "sourceUrl": "https://www.denverpost.com/2026/12/21/lauren-boebert-resigns-congress/",
+      "category": "Local",
+      "publishedAt": "2026-12-21T15:16:00-07:00",
+      "image": {
+        "file": "2026-12-22-boebert-resigns.webp",
+        "alt": "Rep. Lauren Boebert walks through a Capitol hallway holding a coffee cup and a folder",
+        "caption": "file photo of Rep. Lauren Boebert arriving for a House GOP leadership forum on Capitol Hill on Nov. 10, 2026.",
+        "credit": "Jacquelyn Martin/AP, via The Denver Post."
+      }
+    },
+    {
+      "id": "2026-12-21-colorado-christmas-weather",
+      "headline": "Snow and Arctic cold hit Colorado as mountain roads stay slick into Tuesday",
+      "summary": "A sharp cold front brought snow to Colorado’s mountains and foothills Tuesday, with Denver facing light snow, a high near 32 and its coldest lows of the winter so far. A winter weather advisory continues through Tuesday evening for 3 to 5 inches of snow and blowing snow in the high country. CDOT said Interstate 70 was snowpacked and icy overnight, with traction and chain laws in effect, and warned of ice even where roads look merely wet. Tuesday night into Wednesday is expected to bring a hard refreeze. Temperatures are forecast to rebound toward 50 degrees by Christmas Day.",
+      "sourceName": "9NEWS",
+      "sourceUrl": "https://www.9news.com/article/weather/weather-colorado/weather-impact-alert-snow-denver-colorado-forecast/73-df3252f0-70ff-49c3-9562-789d57e97d23",
+      "category": "Local",
+      "publishedAt": "2026-12-22T04:44:00-07:00",
+      "image": {
+        "file": "2026-12-21-colorado-christmas-weather.webp",
+        "alt": "A 9NEWS forecast map showing snow over Denver, Boulder and the nearby foothills",
+        "caption": "a 9NEWS Futurecast map of snow expected around Denver and the Front Range.",
+        "credit": "9NEWS Weather Impact Team."
+      }
+    },
+    {
+      "id": "2026-12-20-xcel-fire-weather",
+      "headline": "Xcel restores power after a smaller-than-planned shutoff west of Boulder",
+      "summary": "Xcel Energy restored power by 5:30 p.m. Monday to about 2,500 customers affected by a public safety power shutoff in Boulder and northern Jefferson counties. The utility had warned that about 11,800 customers might lose power, but it delayed shutoffs until severe conditions appeared in real time, so many people who prepared for an outage kept their electricity. Crews inspected lines after winds eased. Red flag warnings had covered the Front Range, with gusts of 50 to 70 mph reported. Xcel said restoration took less time than usual because the affected area was smaller than expected.",
+      "sourceName": "9NEWS",
+      "sourceUrl": "https://www.9news.com/article/weather/weather-impact/xcel-energy-public-safety-power-shutoff/73-8248c865-76f4-452e-b6a3-5af1c95aff6b",
+      "category": "Local",
+      "publishedAt": "2026-12-21T18:04:00-07:00",
+      "image": {
+        "file": "2026-12-20-xcel-fire-weather-2.webp",
+        "alt": "A Colorado wind-gust forecast map showing targeted power shutoffs possible west of Denver",
+        "caption": "a CBS Colorado map of Monday wind gusts and possible targeted power shutoffs.",
+        "credit": "CBS News Colorado."
+      }
+    },
+    {
+      "id": "2026-12-22-aurora-data-centers",
+      "headline": "Aurora requires new data centers to sit at least 750 feet from neighborhoods",
+      "summary": "The Aurora City Council on Monday approved new limits on where data centers can be built, requiring future projects to be at least 750 feet from residential neighborhoods. Companies seeking to build a large data center within a half-mile of a home will need a public hearing and a third-party noise study. The measure passed on consent after residents protested projects near homes, including a QTS construction site. The rules take effect in 30 days. Earlier drafts defined a large data center as one using more than 30 megawatts.",
+      "sourceName": "The Denver Post",
+      "sourceUrl": "https://www.denverpost.com/2026/12/21/aurora-data-center-setbacks-regulations/",
+      "category": "Local",
+      "publishedAt": "2026-12-21T19:45:00-07:00",
+      "image": {
+        "file": "2026-12-22-aurora-data-centers.webp",
+        "alt": "Protesters with a megaphone and handmade signs walk past a fenced data-center construction site",
+        "caption": "file photo of protesters walking around the QTS Aurora-Denver data center construction site on Nov. 20, 2026.",
+        "credit": "Timothy Hurst/The Denver Post."
+      }
+    }
+  ]
+}
