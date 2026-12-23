@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-23",
+  "title": "Morning Briefing — December 23, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Wednesday morning.",
+  "intro": "Four national stories on the Eisenkot-Trump meeting, a Christmas travel storm, Clint Eastwood’s death and a Red Cross headquarters sale, two from Ukraine and Gulf shipping, and four from Colorado, as of about 6:05 a.m. Mountain Time on Wednesday, Dec. 23. Carried stories keep their original ids. The Eastwood photo is from a 1970 film. The Red Cross photo is a Getty image of the headquarters. The South Platte photo is from July 2024. The Bowlen photo is from the 2016 Super Bowl parade. The Hormuz photo is from Dec. 2. The chip-bill photo shows Trump at Mar-a-Lago on Dec. 22. The Colorado weather image is a 9NEWS alert graphic.",
+  "publishedAt": "2026-12-23T06:05:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-20-israel-tel-aviv-protests",
+      "headline": "Trump and Eisenkot say there is no immediate plan for new Iran strikes",
+      "summary": "President Trump hosted Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago on Tuesday for their first face-to-face meeting since Eisenkot took office. Trump said there was no immediate plan for new military action against Iran, while warning that Washington could still decide to act if Tehran did not “virtually surrender.” He said he would back Israeli action against Hamas if the group does not disarm, that he expected Israel to return territory to Syria, and that Israel no longer needs the annual $3.8 billion in U.S. military aid. Eisenkot made brief remarks and did not take questions.",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/3fec1b0a85a0/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/",
+      "category": "World",
+      "publishedAt": "2026-12-22T16:03:00-07:00",
+      "image": {
+        "file": "2026-12-20-israel-tel-aviv-protests-3.webp",
+        "alt": "President Trump and Israeli Prime Minister Gadi Eisenkot shake hands while seated at Mar-a-Lago",
+        "caption": "President Trump and Israeli Prime Minister Gadi Eisenkot shaking hands during their meeting at Mar-a-Lago in Palm Beach, Florida, on Dec. 22, 2026.",
+        "credit": "Nathan Howard/Reuters."
+      }
+    },
+    {
+      "id": "2026-12-22-christmas-storm",
+      "headline": "Christmas storm closes Iowa interstates as tornadoes and blizzards hit travelers",
+      "summary": "A storm stretching more than 1,000 miles was disrupting Christmas travel Wednesday, with blizzard warnings in Iowa and Minnesota and tornadoes in the South. Iowa closed long stretches of I-80 and I-35, and NBC News said at least one person died in Texas after a tornado damaged homes near Evadale. About 120,000 Texas homes and businesses were without power, and more than 55,000 customers in Washington state were still out three days after Seattle-area snow. Officials expected nearly 50,000 flights Wednesday, with dozens already canceled or delayed. Forecasters warned that the New York area could see its wettest Christmas Eve on record.",
+      "sourceName": "NBC News",
+      "sourceUrl": "https://www.nbcnews.com/weather/winter-weather/winter-weather-christmas-travel-storm-snow-rain-tornados-rcna616100",
+      "category": "National",
+      "publishedAt": "2026-12-23T04:35:00-07:00",
+      "image": {
+        "file": "2026-12-22-christmas-storm.webp",
+        "alt": "A man in a plaid jacket clears snow from the windshield of a snow-covered car",
+        "caption": "lake-effect snow and subfreezing temperatures bringing icy conditions across northern Utah.",
+        "credit": "Charles-McClintock Wilson/NurPhoto via Getty Images, via NBC News."
+      }
+    },
+    {
+      "id": "2026-12-23-clint-eastwood-dies",
+      "headline": "Clint Eastwood, actor and Oscar-winning director, dies at 96",
+      "summary": "Clint Eastwood died Tuesday of natural causes at 96 on his ranch in Carmel, California, family spokesperson Susie Arons said. The former Rawhide actor became a star in Sergio Leone’s westerns, then a signature 1970s lead in Dirty Harry, and later won Oscars for directing Unforgiven and Million Dollar Baby. He also served as mayor of Carmel in the 1980s and kept making films into his 90s, including Juror No. 2 in 2024. He is survived by eight children, nine grandchildren and his sister Jeanne Bernhardt.",
+      "sourceName": "The Guardian",
+      "sourceUrl": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
+      "category": "National",
+      "publishedAt": "2026-12-22T19:07:00-07:00",
+      "image": {
+        "file": "2026-12-23-clint-eastwood-dies.webp",
+        "alt": "Clint Eastwood in a wide-brimmed hat and vest, seated outdoors in a film still",
+        "caption": "file photo of Clint Eastwood in Two Mules for Sister Sara, 1970.",
+        "credit": "The Malpaso Company/Allstar, via The Guardian."
+      }
+    },
+    {
+      "id": "2026-12-23-red-cross-library",
+      "headline": "Trump says his library foundation will buy the Red Cross headquarters for $25 million",
+      "summary": "President Trump said Tuesday that the federal government agreed to sell the historic American Red Cross headquarters near the White House to his presidential library foundation for $25 million. He said the main purpose was to add space to the White House complex, especially the West Wing. The D.C. government has assessed the property at $111.8 million, while an administration official said a third-party appraisal valued it at $17.2 million. The Red Cross said it saw no legal basis for the sale, and Democrats vowed investigations and efforts to block a deal expected to close after 90 days.",
+      "sourceName": "NBC News",
+      "sourceUrl": "https://www.nbcnews.com/politics/trump-administration/trump-administration-sell-red-cross-headquarters-presidents-library-rcna615951",
+      "category": "National",
+      "publishedAt": "2026-12-22T09:43:00-07:00",
+      "image": {
+        "file": "2026-12-23-red-cross-library.webp",
+        "alt": "The white neoclassical American Red Cross headquarters with columns, a red cross on the pediment and a lawn in front",
+        "caption": "the American Red Cross headquarters in Washington, D.C.",
+        "credit": "Getty Images, via CBS News."
+      }
+    },
+    {
+      "id": "2026-12-22-chip-export-bill",
+      "headline": "Trump won’t commit to signing the unanimous chip-export bill now on his desk",
+      "summary": "President Trump on Tuesday would not say whether he would sign the Export Controls Modernization Act, telling reporters “we’ll see” after Congress sent him the unanimously passed package. The bill would bar licenses for the most restricted AI chips to companies inside China and require tracking of advanced chips shipped abroad. Trump told The Wall Street Journal the measure could drive chip stocks down and later said it could cause a large-scale trade war. He has until the end of the year to sign or veto it.",
+      "sourceName": "ABC News",
+      "sourceUrl": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+      "category": "National",
+      "publishedAt": "2026-12-22T16:45:00-07:00",
+      "image": {
+        "file": "2026-12-22-chip-export-bill-2.webp",
+        "alt": "President Trump in a dark suit and red tie standing in front of ornate gold doors",
+        "caption": "President Trump waiting for Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago in Palm Beach, Florida, on Dec. 22, 2026.",
+        "credit": "Joe Raedle/Getty Images, via ABC News."
+      }
+    },
+    {
+      "id": "2026-12-20-ukraine-overnight-strikes",
+      "headline": "Russian missiles and drones pound Kyiv, killing two ahead of a Christmas truce",
+      "summary": "Russia launched nearly 30 ballistic missiles and more than 140 drones at Ukraine from Tuesday evening into Wednesday, with Kyiv among the main targets, President Volodymyr Zelenskyy said. Ukraine’s State Emergency Service reported two people killed and 18 injured in the capital by 7 a.m. Kyiv time; Mayor Vitali Klitschko later said at least 21 were injured after a strike near the Northern Bridge. The attack damaged homes and infrastructure, cut power, heating and water in parts of the city, and closed bridges for a time. Zelenskyy said the strikes showed “utterly senseless evil” ahead of a U.S.-brokered Christmas ceasefire set for Dec. 24-25.",
+      "sourceName": "Kyiv Independent",
+      "sourceUrl": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
+      "category": "World",
+      "publishedAt": "2026-12-23T05:28:00-07:00",
+      "image": {
+        "file": "2026-12-20-ukraine-overnight-strikes-4.webp",
+        "alt": "A burning object falls through a smoky sky above buildings and power lines",
+        "caption": "a Russian drone falling after it was intercepted over Kyiv, Ukraine, during an aerial attack on Dec. 23, 2026.",
+        "credit": "Vladyslav Musiienko/AFP via Getty Images, via Kyiv Independent."
+      }
+    },
+    {
+      "id": "2026-12-18-hormuz-tanker-mines",
+      "headline": "More tankers are hit off Iraq and the UAE as Gulf shipping attacks spread",
+      "summary": "At least four oil tankers were hit in separate attacks off Iraq and the United Arab Emirates so far this week, Reuters reported Tuesday. UK Maritime Trade Operations said an LNG tanker was struck by an unknown projectile off Khor Fakkan, starting a fire that was later extinguished, and that a cargo ship was hit nearby. Iraqi officials said the tanker MT TRIDENT 9 was attacked by a drone in Iraqi waters, and the Panama-flagged OPHELIA1 was struck in Basra port. No one immediately claimed responsibility, and Iraqi authorities said they were investigating.",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.investing.com/news/commodities-news/several-tankers-hit-off-iraq-and-uae-in-latest-gulf-escalation-5100526",
+      "category": "World",
+      "publishedAt": "2026-12-22T07:37:00-07:00",
+      "image": {
+        "file": "2026-12-18-hormuz-tanker-mines.webp",
+        "alt": "Two cargo ships on open water with a plume of dark smoke rising from a vessel on the horizon",
+        "caption": "file photo of smoke rising from a vessel in the Strait of Hormuz, seen from Musandam, Oman, on Dec. 2, 2026.",
+        "credit": "Stringer/Reuters, via gCaptain."
+      }
+    },
+    {
+      "id": "2026-12-23-south-platte-funding",
+      "headline": "Colorado lawmakers say $340 million for Denver’s South Platte project is being pulled",
+      "summary": "Colorado’s U.S. senators said Tuesday that the Trump administration is taking back $340 million earmarked for restoration and flood prevention on Denver’s South Platte River and steering the money to a reservoir project in Florida. The Denver Post reported that the move would leave about $10 million of the original $350 million for the project, which is already underway along 6.5 miles of the river and nearby gulches. Democratic senators from four states said $762 million in Army Corps water funding is being reprogrammed, most of it from Democratic-led states. Colorado’s congressional delegation on Wednesday demanded that the decision be reversed.",
+      "sourceName": "The Denver Post",
+      "sourceUrl": "https://www.denverpost.com/2026/12/22/trump-south-platte-river-funding-rescinded/",
+      "category": "Local",
+      "publishedAt": "2026-12-22T17:00:00-07:00",
+      "image": {
+        "file": "2026-12-23-south-platte-funding.webp",
+        "alt": "Downtown Denver skyline seen across the South Platte River, with grasses and trees along the bank",
+        "caption": "file photo of downtown Denver across the South Platte River on July 24, 2024.",
+        "credit": "Kathryn Scott/Special to The Denver Post."
+      }
+    },
+    {
+      "id": "2026-12-21-colorado-christmas-weather",
+      "headline": "Arctic chill brings Colorado’s coldest temperatures of the season",
+      "summary": "The 9NEWS Weather Impact Team issued an alert Wednesday as Colorado faced its coldest stretch of the season. Denver was forecast to see a high near 26 degrees, with light morning snow possible on the west and south sides of the metro and slick spots for the commute. Mountain wind chills could fall to 30 or 40 below, worst Wednesday night into Thursday morning, and Christmas Eve could bring 60 to 70 mph gusts in the high country. Temperatures are expected to rebound above 50 degrees by Christmas Day.",
+      "sourceName": "9NEWS",
+      "sourceUrl": "https://www.9news.com/article/weather/weather-impact/weather-impact-alert-colorado-coldest-temperatures-denver-forecast/73-3aa91b63-d0b7-49e4-8638-386d8b218224",
+      "category": "Local",
+      "publishedAt": "2026-12-23T04:53:00-07:00",
+      "image": {
+        "file": "2026-12-21-colorado-christmas-weather-2.webp",
+        "alt": "A 9NEWS Weather Impact Alert graphic listing light snow, the coldest temperatures this winter and mountain wind chills",
+        "caption": "a 9NEWS Weather Impact Alert graphic for Wednesday’s cold and light snow in Colorado.",
+        "credit": "9NEWS Weather Impact Team."
+      }
+    },
+    {
+      "id": "2026-12-23-annabel-bowlen",
+      "headline": "Annabel Bowlen, wife of late Broncos owner Pat Bowlen, dies at 74",
+      "summary": "Annabel Bowlen died Monday at 74 after a nearly decade-long battle with Alzheimer’s disease, her family announced Tuesday. She represented the Broncos at major events after Pat Bowlen stepped aside in 2014, including accepting the Super Bowl 50 trophy on his behalf in 2016. The family owned the team from 1984 until the 2022 sale, winning three Super Bowls in that span. The Bowlens were longtime Denver philanthropists, and Annabel had spoken publicly about Alzheimer’s after disclosing her own diagnosis in 2018.",
+      "sourceName": "CBS Colorado",
+      "sourceUrl": "https://www.cbsnews.com/colorado/news/annabel-bowlen-wife-of-late-denver-broncos-owner-pat-bowlen-dies/",
+      "category": "Local",
+      "publishedAt": "2026-12-22T14:12:00-07:00",
+      "image": {
+        "file": "2026-12-23-annabel-bowlen.webp",
+        "alt": "Annabel Bowlen holding the Super Bowl trophy during a Broncos championship celebration",
+        "caption": "file photo of Annabel Bowlen hoisting the Lombardi Trophy during the Broncos Super Bowl celebration and parade on Feb. 9, 2016.",
+        "credit": "AAron Ontiveroz/The Denver Post via Getty Images, via CBS Colorado."
+      }
+    }
+  ]
+}
