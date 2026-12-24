@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-24",
+  "title": "Morning Briefing — December 24, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Christmas Eve morning.",
+  "intro": "Three national stories on the Christmas travel storm, a U.S.-China trade-truce extension and the farm bill, three from Ukraine, Gulf shipping and the United Nations, and four from Colorado, as of about 6:07 a.m. Mountain Time on Thursday, Dec. 24. Carried stories keep their original ids. The trade-truce photo is from Sept. 23. The Hormuz photo is from Dec. 2. The South Platte photo is from July 2024. The Colorado weather image is a 9NEWS alert graphic from Wednesday. The hospital photo is from Dec. 16. The Marilee Burt photo is a file portrait.",
+  "publishedAt": "2026-12-24T06:07:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-22-christmas-storm",
+      "headline": "Christmas Eve storm cancels hundreds of flights as rain and snow hit travelers",
+      "summary": "A cross-country storm was disrupting Christmas Eve travel Thursday, with heavy rain and gusty winds along the Interstate 95 corridor and leftover snow and ice in the Midwest. CBS News said more than 55 million people were under flood alerts from northern Florida to Maine, and New Jersey declared a state of emergency. NBC News reported more than 250 U.S. flights canceled and hundreds more delayed by morning, with Boston Logan and Kennedy airports among the hardest hit. Iowa had faced blizzard conditions, and forecasters said Buffalo could see about 2 feet of lake-effect snow. Conditions were expected to improve for much of the country on Christmas Day.",
+      "sourceName": "CBS News",
+      "sourceUrl": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+      "category": "National",
+      "publishedAt": "2026-12-24T05:46:00-07:00",
+      "image": {
+        "file": "2026-12-22-christmas-storm-3.webp",
+        "alt": "A runner in a green jacket jogs along a snowy path beside a frozen lake, with a wooden bench in the foreground",
+        "caption": "a runner passing Lake of the Isles during a winter storm in Minneapolis on Dec. 23, 2026.",
+        "credit": "Ellen Schmidt/AP, via NBC News."
+      }
+    },
+    {
+      "id": "2026-12-20-ukraine-overnight-strikes",
+      "headline": "Christmas ceasefire takes hold after a deadly Russian barrage across Ukraine",
+      "summary": "A two-day Christmas ceasefire between Russia and Ukraine appeared largely to be holding Thursday, despite reports of violations, after a Russian missile and drone attack hours earlier killed 17 people and wounded dozens, The Associated Press reported. The U.S.-brokered truce began at 11:01 p.m. Wednesday Kyiv time and is due to expire at 11:01 p.m. on Christmas Day. Kyiv residents ventured out despite ongoing power outages as crews worked to restore electricity. President Volodymyr Zelenskyy has called for the pause to continue through Orthodox Christmas in January, while Russia accused Ukraine of hundreds of front-line violations.",
+      "sourceName": "AP",
+      "sourceUrl": "https://apnews.com/article/russia-ukraine-war-ceasefire-trump-e3b92129ffc2db9cc4e56f2ef914c482",
+      "category": "World",
+      "image": {
+        "file": "2026-12-20-ukraine-overnight-strikes-5.webp",
+        "alt": "A municipal worker on a lift hangs a large white anti-drone net over a decorated outdoor Christmas tree",
+        "caption": "a municipal worker hanging an anti-drone net above a Christmas tree in Zaporizhzhia, Ukraine, on Dec. 24, 2026.",
+        "credit": "RFE/RL."
+      }
+    },
+    {
+      "id": "2026-12-24-us-china-trade-truce",
+      "headline": "U.S. and China extend their trade truce by six months, to July 10",
+      "summary": "The United States and China agreed Wednesday to extend their trade truce by six months, until July 10, 2027, Treasury Secretary Scott Bessent said. The Busan Agreement had been set to expire Jan. 10. Bessent said the extension avoids unnecessary disruption while Washington works to restore critical industries. President Trump said both sides would avoid further escalation on tariffs. The announcement came as Trump weighs whether to sign a unanimously passed bill tightening export controls on advanced AI chips, which Beijing has threatened to retaliate against. China’s Commerce Ministry confirmed the extension.",
+      "sourceName": "NBC News",
+      "sourceUrl": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
+      "category": "National",
+      "publishedAt": "2026-12-23T14:03:00-07:00",
+      "image": {
+        "file": "2026-12-24-us-china-trade-truce.webp",
+        "alt": "President Trump gestures toward Chinese President Xi Jinping as they stand on a red carpet in front of a Chinese airliner",
+        "caption": "file photo of President Trump greeting Chinese President Xi Jinping at Joint Base Andrews, Maryland, on Sept. 23, 2026.",
+        "credit": "Chip Somodevilla/Getty Images, via NBC News."
+      }
+    },
+    {
+      "id": "2026-12-24-farm-bill-signed",
+      "headline": "Trump signs a five-year farm bill that expands ethanol sales and delays SNAP changes",
+      "summary": "President Trump signed a five-year farm bill Wednesday at Mar-a-Lago, the first comprehensive farm bill since 2018. The Associated Press reported that the law aims to expand corn-based ethanol in gasoline and delay changes to food-assistance payments. CBS News said the 1,370-page package is projected to cost about $1.4 trillion over a decade and reauthorizes SNAP. Trump told farmers and ranchers they had “one more reason to be joyful this Christmas season.” The previous farm bill expired in 2023 and had been continued through temporary extensions.",
+      "sourceName": "AP",
+      "sourceUrl": "https://apnews.com/article/farm-bill-trump-signing-ethanol-labeling-1334fb1bff422873274ccdbed3045bc5",
+      "category": "National",
+      "image": {
+        "file": "2026-12-24-farm-bill-signed.webp",
+        "alt": "Two green John Deere tractors parked on the lawn in front of Mar-a-Lago, with palm trees and the estate behind them",
+        "caption": "tractors on the lawn at Mar-a-Lago in Palm Beach, Florida, before President Trump signed the farm bill on Dec. 23, 2026.",
+        "credit": "Jacquelyn Martin/AP, via CBS News."
+      }
+    },
+    {
+      "id": "2026-12-18-hormuz-tanker-mines",
+      "headline": "Three more tankers are hit off Basra as Gulf shipping attacks continue",
+      "summary": "Three oil tankers were hit in drone attacks in Iraqi waters near Basra port on Wednesday, Reuters reported, citing security and port sources and Iraq’s state security information service. Officials said one tanker suffered minor damage and no casualties were reported; port sources said a third vessel caught fire. The strikes followed attacks on at least four tankers off Iraq and the United Arab Emirates on Tuesday. Port and oil-industry officials told Reuters that southern Iraqi export operations were continuing. Prime Minister Ali al-Zaidi ordered committees to investigate the attacks, including a visit to Iran.",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.arabnews.com/middle-east/three-oil-tankers-attacked-off-iraqs-basra-port-3017552",
+      "category": "World",
+      "image": {
+        "file": "2026-12-18-hormuz-tanker-mines.webp",
+        "alt": "Two cargo ships on open water with a plume of dark smoke rising from a vessel on the horizon",
+        "caption": "file photo of smoke rising from a vessel in the Strait of Hormuz, seen from Musandam, Oman, on Dec. 2, 2026.",
+        "credit": "Stringer/Reuters, via gCaptain."
+      }
+    },
+    {
+      "id": "2026-12-24-un-pollard-caretaker",
+      "headline": "U.N. names Catherine Pollard caretaker secretary-general, the first woman to lead the body",
+      "summary": "The U.N. General Assembly on Wednesday appointed Catherine Pollard as caretaker secretary-general for two months starting Jan. 1, making her the first woman to lead the organization. The Security Council had failed to agree on a successor to António Guterres, whose term ends Dec. 31, for the first time since 1961. Pollard, a Guyanese diplomat who joined the U.N. in 1989, will serve through Feb. 28 while the search continues. Under the council’s recommendation she will not be considered for the permanent post. She was approved by acclamation and sworn in immediately.",
+      "sourceName": "AP",
+      "sourceUrl": "https://apnews.com/article/un-caretaker-secretary-general-pollard-guterres-0f15911af66bf8e17f5c923582916725",
+      "category": "World",
+      "image": {
+        "file": "2026-12-24-un-pollard-caretaker.webp",
+        "alt": "Catherine Pollard in a teal dress raises her right hand while taking an oath at a podium in the U.N. General Assembly hall",
+        "caption": "Catherine Pollard taking the oath of office as caretaker secretary-general of the United Nations on Dec. 23, 2026.",
+        "credit": "Mark Garten/UN Photo, via UN News."
+      }
+    },
+    {
+      "id": "2026-12-23-south-platte-funding",
+      "headline": "Denver mayor and Colorado lawmakers fight the loss of $340 million for South Platte flood work",
+      "summary": "Denver Mayor Mike Johnston and Colorado’s Democratic congressional delegation are pressing the Trump administration to reverse a decision to pull about $340 million from the South Platte River and Tributaries Project and send it to a Florida reservoir. 9NEWS reported Wednesday evening that the money was meant to lift nearby communities out of the floodplain and restore the river in Denver and Adams counties. The city said it has already invested $32.1 million, and the first phase of Weir Gulch construction finished in October. Army Civil Works said the shift was based on project priorities, not politics. Lawmakers called the move unlawful and vowed to use every legal tool to restore the funding.",
+      "sourceName": "9NEWS",
+      "sourceUrl": "https://www.9news.com/article/news/local/local-politics/trump-administration-diverts-money-denver-flood-project-to-florida/73-d5df1fb9-0369-4cc3-8292-0dbafc9965ac",
+      "category": "Local",
+      "publishedAt": "2026-12-23T17:22:00-07:00",
+      "image": {
+        "file": "2026-12-23-south-platte-funding.webp",
+        "alt": "Downtown Denver skyline seen across the South Platte River, with grasses and trees along the bank",
+        "caption": "file photo of downtown Denver across the South Platte River on July 24, 2024.",
+        "credit": "Kathryn Scott/Special to The Denver Post."
+      }
+    },
+    {
+      "id": "2026-12-21-colorado-christmas-weather",
+      "headline": "Colorado starts Christmas Eve in bitter cold, then turns milder and windy",
+      "summary": "Colorado woke to its coldest stretch of the season on Christmas Eve, with mountain wind chills well below zero after an Arctic night. Denver7 said temperatures in the Denver area and eastern plains dropped into the single digits and teens overnight. Christmas Eve was forecast to warm into the 40s across northeast Colorado, with wind gusts up to 70 mph along the Front Range mountains and foothills. The National Weather Service in Boulder said Denver’s high Thursday would be in the lower to mid-40s. Christmas Day is expected to be milder, with highs near 50 degrees.",
+      "sourceName": "Denver7",
+      "sourceUrl": "https://www.denver7.com/weather/denver-weather/canadian-air-will-bring-subzero-wind-chills-to-denver-christmas-eve-morning",
+      "category": "Local",
+      "publishedAt": "2026-12-23T19:52:00-07:00",
+      "image": {
+        "file": "2026-12-21-colorado-christmas-weather-2.webp",
+        "alt": "A 9NEWS Weather Impact Alert graphic listing light snow, the coldest temperatures this winter and mountain wind chills",
+        "caption": "a 9NEWS Weather Impact Alert graphic for this week’s cold and light snow in Colorado.",
+        "credit": "9NEWS Weather Impact Team."
+      }
+    },
+    {
+      "id": "2026-12-24-colorado-flu-covid",
+      "headline": "Colorado hospitals fill with flu and COVID patients ahead of Christmas",
+      "summary": "Colorado hospitals are heading into Christmas with 763 people hospitalized with flu, COVID-19 or RSV this week, more than the same week last year, Colorado Public Radio reported. The state health department counted almost 500 flu patients, another 230 with COVID and more than 50 with RSV. Flu test positivity was almost 18 percent. UCHealth infectious-disease physician Michelle Barron said hospitals were bracing for a holiday surge and lining up staff and supplies. Denver Health pediatrician Josh Williams said it is not too late to get vaccinated, with much of the respiratory season still ahead.",
+      "sourceName": "CPR News",
+      "sourceUrl": "https://www.cpr.org/2026/12/23/colorado-holiday-flu-covid-hospitalizations/",
+      "category": "Local",
+      "publishedAt": "2026-12-23T17:48:00-07:00",
+      "image": {
+        "file": "2026-12-24-colorado-flu-covid.webp",
+        "alt": "Nurses and doctors in scrubs and a white coat walk a hospital corridor past a rolling computer cart",
+        "caption": "nurses and doctors working at University of Colorado Hospital on the UC Anschutz Medical Campus in Aurora on Dec. 16, 2026.",
+        "credit": "McKenzie Lange/CPR News."
+      }
+    },
+    {
+      "id": "2026-12-24-marilee-burt-arrest",
+      "headline": "Arrest made in 1970 killing of 15-year-old Marilee Burt near Littleton",
+      "summary": "Arapahoe County investigators arrested 75-year-old William Lewis on Wednesday in connection with the 1970 killing of Marilee Ruth Burt, who was 15 when she disappeared walking home from a basketball game in what is now Columbine Valley. Her body was found the next day in Deer Creek Canyon; investigators determined she had been sexually assaulted and strangled. Denver7 reported that Lewis is being held on suspicion of first-degree murder. The sheriff’s office said the case remained a priority for 56 years. A news conference with more details is scheduled for Dec. 28.",
+      "sourceName": "Denver7",
+      "sourceUrl": "https://www.denver7.com/news/local-news/man-arrested-in-1970-murder-of-15-year-old-marilee-burt-in-littleton",
+      "category": "Local",
+      "publishedAt": "2026-12-23T19:48:00-07:00",
+      "image": {
+        "file": "2026-12-24-marilee-burt-arrest.webp",
+        "alt": "A smiling teenage girl with long reddish-brown hair wearing a dark sleeveless top in a studio portrait",
+        "caption": "file photo of Marilee Ruth Burt, who was killed in 1970 near Littleton.",
+        "credit": "Arapahoe County Sheriff's Office, via Denver7."
+      }
+    }
+  ]
+}
