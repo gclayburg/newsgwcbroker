@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-25",
+  "title": "Morning Briefing — December 25, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Christmas morning.",
+  "intro": "Four national stories on the Christmas travel storm, a China chip-export bill, Cuba and Gulf shipping, two from Ukraine and Congo, and four from Colorado, as of about 6:10 a.m. Mountain Time on Friday, Dec. 25. Carried stories keep their original ids. The chip-bill photo is from the Dec. 14 G20 summit. The Cuba photo is a file image of President Trump and Secretary of State Marco Rubio. The Hormuz photo is a Reuters file image of the Basra Oil Terminal. The Colorado weather image is a Denver7 forecast graphic from Thursday. The Broncos photo is a file image from a previous meeting with Buffalo. The United flight story has no photo because available images were generic aircraft pictures.",
+  "publishedAt": "2026-12-25T06:10:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-22-christmas-storm",
+      "headline": "Christmas storm leaves flooding, outages and more canceled flights after a chaotic Eve",
+      "summary": "A cross-country storm that snarled Christmas Eve travel left flooded roads, downed trees and power outages on Christmas morning. CBS News said more than 780 U.S. flights were canceled and nearly 8,000 delayed Thursday, with nearly 300 more cancellations early Friday. Nearly 240,000 utility customers were without electricity Friday morning, mainly in the Northeast. New York City recorded its wettest Christmas Eve on record, 3.03 inches in Central Park, and flood warnings remained for rivers from New Jersey to Maine. Georgia declared an emergency after flooding, and lake-effect snow warnings continued around Buffalo.",
+      "sourceName": "CBS News",
+      "sourceUrl": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
+      "category": "National",
+      "publishedAt": "2026-12-25T05:54:00-07:00",
+      "image": {
+        "file": "2026-12-22-christmas-storm-4.webp",
+        "alt": "A silver sedan drives through deep floodwater on a city street as a person in a dark jacket watches from the foreground",
+        "caption": "a car driving through a flooded street during the winter storm in Philadelphia on Dec. 24, 2026.",
+        "credit": "Joe Lamberti/Bloomberg via Getty Images, via CBS News."
+      }
+    },
+    {
+      "id": "2026-12-20-ukraine-overnight-strikes",
+      "headline": "Christmas ceasefire holds in Ukraine as both sides trade accusations and Moscow rejects an extension",
+      "summary": "A U.S.-brokered Christmas ceasefire between Russia and Ukraine was largely holding Friday ahead of its evening expiration, despite accusations of violations and reports of civilian casualties. NBC News said Ukrainian police reported two people killed and six wounded in the Donetsk region on Christmas Eve, and a drone hit a residential building in Kherson. Zelenskyy said Russia had halted missile strikes, bombings and large-scale drone attacks, while both sides logged hundreds or thousands of alleged breaches. European leaders and Zelenskyy asked for a continuous pause through Orthodox Christmas. The Kremlin said it had received no concrete proposal to extend the truce beyond the three holiday ceasefires already agreed.",
+      "sourceName": "NBC News",
+      "sourceUrl": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
+      "category": "World",
+      "publishedAt": "2026-12-25T04:20:00-07:00",
+      "image": {
+        "file": "2026-12-20-ukraine-overnight-strikes-6.webp",
+        "alt": "A woman in a dark coat and knit hat stands in a shattered window of a damaged house, holding debris",
+        "caption": "a woman looking out from a house damaged in a Russian missile strike on Kyiv on Dec. 23, 2026.",
+        "credit": "Evgeniy Maloletka/AP, via NBC News."
+      }
+    },
+    {
+      "id": "2026-12-22-chip-export-bill",
+      "headline": "Trump says he will sign the China chip-export bill despite trade-war warnings",
+      "summary": "President Trump said Thursday he will sign the Export Controls Modernization Act, a sweeping chip-export bill Congress passed unanimously this week. He told NBC News the measure could cause lots of problems but that he would not veto it, and later said he would read it carefully before signing. The bill would bar licenses for the most advanced AI chips to companies in China while allowing sales of less advanced chips with notice to Congress. China’s Foreign Ministry called the legislation a serious departure from the recent Trump-Xi understanding and threatened countermeasures. Chip shares including ASML, Intel and AMD fell after Trump’s comments as U.S. markets closed early for Christmas.",
+      "sourceName": "NBC News",
+      "sourceUrl": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+      "category": "National",
+      "publishedAt": "2026-12-24T17:25:00-07:00",
+      "image": {
+        "file": "2026-12-22-chip-export-bill-3.webp",
+        "alt": "Chinese President Xi Jinping and President Trump sit at a G20 conference table with national flags behind them",
+        "caption": "file photo of Chinese President Xi Jinping and President Trump at the Group of 20 summit in Doral, Florida, on Dec. 14, 2026.",
+        "credit": "Oli Scarff/WPA Pool via Getty Images, via NBC News."
+      }
+    },
+    {
+      "id": "2026-12-25-trump-cuba-military",
+      "headline": "Trump says the U.S. will decide in weeks whether to take military action against Cuba",
+      "summary": "President Trump said Thursday that his administration will decide over the next couple of weeks whether military action against Cuba is necessary. In a Christmas Eve phone interview with NBC News, he said officials did not know whether Cuba was making weapons and that the island cannot have anything even potentially offensive to the United States. He later said Secretary of State Marco Rubio had been speaking with Cuban officials. Cuban President Miguel Díaz-Canel has warned of “hell on Earth” for any invader, and the U.S. military announced exercises near Guantanamo Bay this week. U.N. Secretary-General António Guterres has urged a peaceful resolution.",
+      "sourceName": "NBC News",
+      "sourceUrl": "https://www.nbcnews.com/politics/donald-trump/trump-decide-military-action-cuba-weapons-rcna616313",
+      "category": "National",
+      "publishedAt": "2026-12-24T17:25:00-07:00",
+      "image": {
+        "file": "2026-12-25-trump-cuba-military.webp",
+        "alt": "President Trump and Secretary of State Marco Rubio stand in dark suits in front of American flags and a presidential seal",
+        "caption": "file photo of President Trump and Secretary of State Marco Rubio in Washington.",
+        "credit": "Kent Nishimura/AFP via Getty Images, via NBC News."
+      }
+    },
+    {
+      "id": "2026-12-18-hormuz-tanker-mines",
+      "headline": "Iraq says tanker attacks have caused more than $700 million in damage",
+      "summary": "Iraq has suffered more than $700 million in damage from repeated attacks on oil tankers over the past few days, a government spokesperson said Thursday. Reuters reported that the spokesperson put the number of drones involved at 13. The comments followed strikes on at least four tankers off Iraq and the United Arab Emirates on Tuesday and three more in Iraqi waters south of Basra on Wednesday. Iraqi officials have said southern export operations were continuing, while warning that further attacks would hurt shipments. Separately, Iranian forces claimed Friday that more tankers had struck mines near the Strait of Hormuz.",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.arabnews.com/middle-east/iraq-says-tanker-attacks-have-caused-more-than-700-million-in-damage-3017719",
+      "category": "World",
+      "publishedAt": "2026-12-24T17:32:00-07:00",
+      "image": {
+        "file": "2026-12-18-hormuz-tanker-mines-2.webp",
+        "alt": "Oil tankers sit at a loading terminal on calm water at sunset, with a large vessel in the foreground",
+        "caption": "file photo of oil tankers loading crude at the Basra Oil Terminal in Iraqi waters off Basra.",
+        "credit": "Reuters, via Arab News."
+      }
+    },
+    {
+      "id": "2026-12-25-kinshasa-floods",
+      "headline": "Flooding in Congo’s capital Kinshasa kills at least 115 people",
+      "summary": "Days of flooding in Kinshasa, the capital of Congo, have killed at least 115 people, authorities said Thursday. The Associated Press reported that the flooding began Monday and continued through Thursday after heavy rainfall. A provincial health report said 81 of the deaths occurred between Wednesday and Thursday, with at least 5,600 households affected and 12 people missing. Governor Daniel Bumba said collapsing walls, landslides and overflowing rivers were the main causes. At least 120 people died in similar flooding in December 2022.",
+      "sourceName": "ABC News",
+      "sourceUrl": "https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823",
+      "category": "World",
+      "publishedAt": "2026-12-24T11:26:00-07:00",
+      "image": {
+        "file": "2026-12-25-kinshasa-floods-3.webp",
+        "alt": "Mud, debris and damaged houses cover a hillside neighborhood after flooding and landslides, with people standing near the wreckage",
+        "caption": "homes damaged by flooding and landslides in Kinshasa, Congo, on Dec. 24, 2026.",
+        "credit": "Samy Ntumba Shambuyi/AP, via ABC News."
+      }
+    },
+    {
+      "id": "2026-12-21-colorado-christmas-weather",
+      "headline": "Colorado warms up for Christmas Day, with light mountain snow possible tonight",
+      "summary": "Christmas Day is forecast to be milder and drier along Colorado’s Front Range after Thursday’s wind and leftover Arctic chill. Denver7 said Christmas morning would start in the middle to upper 20s with dry skies, and Denver could reach the 50s. The National Weather Service in Boulder said mountain snow showers would develop late Friday, with about 1 to 3 inches in the Front Range mountains. A few flurries were possible on the northeast plains Friday night. Avalanche forecasters rated danger considerable in parts of the high country, warning of large slab avalanches on wind-loaded slopes.",
+      "sourceName": "Denver7",
+      "sourceUrl": "https://www.denver7.com/weather/denver-weather/arctic-air-exits-on-thursday-as-warmer-weather-arrives-christmas-day",
+      "category": "Local",
+      "publishedAt": "2026-12-24T19:48:00-07:00",
+      "image": {
+        "file": "2026-12-21-colorado-christmas-weather-3.webp",
+        "alt": "A Denver7 meteorologist points to a Colorado map of Thursday high temperatures, including 43 degrees in Denver",
+        "caption": "a Denver7 forecast graphic showing Thursday high temperatures across Colorado on Dec. 24, 2026.",
+        "credit": "Denver7."
+      }
+    },
+    {
+      "id": "2026-12-23-south-platte-funding",
+      "headline": "Denver keeps fighting the diversion of $340 million for South Platte flood work",
+      "summary": "Denver officials and river advocates are still fighting a Trump administration decision to redirect about $340 million from South Platte River flood protection to a Florida reservoir. Denver7 reported Christmas Eve that The Greenway Foundation is working to restore the money, which had been meant to reduce flood risk, improve water quality and restore the river. Mayor Mike Johnston said Denver taxpayers had already invested millions and that the Florida project is years ahead of schedule. The Army Corps of Engineers told Colorado senators the funds were excess to current-year needs and were being moved to a high-priority construction project. The Denver share is part of more than $760 million being redirected from several states.",
+      "sourceName": "Denver7",
+      "sourceUrl": "https://www.denver7.com/news/local-news/denvers-340-million-in-river-flood-protection-funds-redirected-to-florida-in-federal-funding-fight",
+      "category": "Local",
+      "publishedAt": "2026-12-24T15:16:00-07:00",
+      "image": {
+        "file": "2026-12-23-south-platte-funding-2.webp",
+        "alt": "Two ducks stand on rocks in the South Platte River, with larger boulders and flowing water around them",
+        "caption": "ducks on the South Platte River in Denver during Christmas Eve coverage of the funding fight.",
+        "credit": "Denver7."
+      }
+    },
+    {
+      "id": "2026-12-25-broncos-bills-christmas",
+      "headline": "Broncos host the Bills on Christmas Day with the AFC’s top seed on the line",
+      "summary": "The Denver Broncos host the Buffalo Bills at 2:30 p.m. Mountain Time on Christmas Day at Empower Field, the franchise’s first home Christmas game. Denver is 11-3 and can take sole possession of the AFC’s top seed with a win; Buffalo is 12-2 and currently holds that spot. The Broncos will be without linebacker Alex Singleton and outside linebacker Jonathon Cooper. The teams last met in a 33-30 overtime playoff win for Denver in January. Kickoff weather is forecast to be mild, with lighter winds and highs from the 40s to the 50s.",
+      "sourceName": "Denver Broncos",
+      "sourceUrl": "https://www.denverbroncos.com/news/game-preview-bo-nix-broncos-set-for-christmas-day-clash-with-josh-allen-bills",
+      "category": "Local",
+      "publishedAt": "2026-12-24T16:15:00-07:00",
+      "image": {
+        "file": "2026-12-25-broncos-bills-christmas-2.webp",
+        "alt": "Buffalo Bills quarterback Josh Allen is hit by Denver Broncos defenders while trying to throw a pass",
+        "caption": "file photo of Buffalo Bills quarterback Josh Allen under pressure from Denver Broncos defenders.",
+        "credit": "Getty Images, via CBS Sports."
+      }
+    },
+    {
+      "id": "2026-12-25-united-dia-emergency",
+      "headline": "United flight from Boston lands safely in Denver after co-pilot is incapacitated",
+      "summary": "A United Airlines flight from Boston to Denver landed safely Wednesday night after the first officer became incapacitated mid-flight. WCVB reported that the captain told air traffic controllers he was alone in the cockpit and that a flight attendant joined the flight deck for landing after no other pilots were found on board. The co-pilot later returned to the flight deck, and Denver International Airport confirmed the landing. United said medical personnel met the aircraft to treat a crew member. The cause of the medical issue was not disclosed.",
+      "sourceName": "WCVB",
+      "sourceUrl": "https://www.wcvb.com/article/co-pilot-becomes-incapacitated-in-flight-from-boston-to-denver/74791319",
+      "category": "Local",
+      "publishedAt": "2026-12-24T15:25:00-07:00"
+    }
+  ]
+}
