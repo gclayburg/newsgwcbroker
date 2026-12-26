@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-26",
+  "title": "Morning Briefing — December 26, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Saturday morning.",
+  "intro": "Four national and world stories on Ukraine, Cuba, Finland and holiday travel, two more from the Gulf and Chad, and four from Colorado, as of about 6:04 a.m. Mountain Time on Saturday, Dec. 26. Carried stories keep their original ids. The Broncos photo is a file image from a previous meeting with Buffalo. The holiday-storm photo is from Christmas Eve flooding in Philadelphia. The Hormuz photo is a Reuters file image of the Basra Oil Terminal. The Chad photo is a file image of Chadian soldiers. The Nuggets and Colorado weather stories have no photos because available images were a graphic and a station logo.",
+  "publishedAt": "2026-12-26T06:04:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-20-ukraine-overnight-strikes",
+      "headline": "Russia hits Kyiv with missiles hours after the Christmas ceasefire expires",
+      "summary": "Russian missile and drone strikes hit Kyiv early Saturday, killing one person and wounding more than a dozen, shortly after a U.S.-brokered Christmas ceasefire expired Friday night. The BBC said ballistic missiles struck the capital within minutes of the pause ending, and Mayor Vitali Klitschko said water was cut to the entire east bank of the Dnipro River and parts of the west bank. Overnight attacks were also reported in Zaporizhzhia, Vinnytsia and near Odesa. Two more 48-hour holiday truces are scheduled for New Year and Orthodox Christmas after Moscow rejected calls to extend the first pause.",
+      "sourceName": "BBC",
+      "sourceUrl": "https://www.bbc.com/news/articles/cqlyyvv34eydo",
+      "category": "World",
+      "publishedAt": "2026-12-25T21:00:00-07:00",
+      "image": {
+        "file": "2026-12-20-ukraine-overnight-strikes-7.webp",
+        "alt": "A woman and a young child sit inside a beige tent pitched on a subway platform beside a stroller and a yellow suitcase",
+        "caption": "people sheltering in a Kyiv metro station during a missile attack early on Dec. 26, 2026.",
+        "credit": "Nikos Kanistras/Zuma Press Wire/Shutterstock, via The Guardian."
+      }
+    },
+    {
+      "id": "2026-12-25-trump-cuba-military",
+      "headline": "U.S. warship is spotted off Cuba as the FAA reroutes South Florida flights",
+      "summary": "A U.S. Navy ship was filmed off Cuba’s northern coast as Washington weighs possible military action against Havana. Al Jazeera, citing Reuters, said cruise passengers recorded the USS Hershel “Woody” Williams about 12 kilometers from Playa Covarrubias on Christmas Eve. The FAA has rerouted some South Florida-bound flights through Saturday night, citing unspecified “special operations,” without linking the orders to Cuba. President Trump said Thursday he would decide in the next couple of weeks whether military action against Cuba is necessary. Havana has vowed to resist any attempt to overturn its government.",
+      "sourceName": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
+      "category": "National",
+      "publishedAt": "2026-12-26T00:00:00-07:00",
+      "image": {
+        "file": "2026-12-25-trump-cuba-military-2.webp",
+        "alt": "A large gray U.S. Navy ship with helicopters on its deck sails on blue water under a clear sky",
+        "caption": "the USS Hershel “Woody” Williams at sea near the coast of Cuba on Dec. 24, 2026.",
+        "credit": "Scott Sanfilippo/ScottsCruises.com via Reuters, via Al Jazeera."
+      }
+    },
+    {
+      "id": "2026-12-26-finland-russian-missile",
+      "headline": "Finland says it shot down a likely Russian cruise missile and summons Moscow’s ambassador",
+      "summary": "Finnish President Alexander Stubb said Friday that an object shot down in Finland’s airspace on Wednesday was highly likely a Russian Kh-101 cruise missile carrying explosives. The Associated Press reported that Stubb saw no reason so far to believe the incident was a deliberate attack on Finland, while calling it very serious and exceptional. Foreign Minister Elina Valtonen said the ministry summoned Russia’s ambassador to demand an explanation. Finnish officials said the object flew in from Russia and was brought down over a remote forest after about 35 minutes in Finnish airspace. NATO Secretary-General Mark Rutte expressed solidarity with Helsinki.",
+      "sourceName": "AP",
+      "sourceUrl": "https://apnews.com/article/finland-russia-missile-ukraine-nato-bb36b7a2ce3ce3b6762454b486165257",
+      "category": "World",
+      "publishedAt": "2026-12-25T08:00:00-07:00",
+      "image": {
+        "file": "2026-12-26-finland-russian-missile.webp",
+        "alt": "An aerial view of a snowy forest with a bright fire and a plume of white smoke rising from the trees",
+        "caption": "an aerial view of the area near Pihtipudas in central Finland where a suspected Russian cruise missile was intercepted on Dec. 23, 2026.",
+        "credit": "Handout/Finnish Air Force via Reuters, via Al Jazeera."
+      }
+    },
+    {
+      "id": "2026-12-22-christmas-storm",
+      "headline": "Holiday storms leave tens of thousands without power as another coastal system approaches",
+      "summary": "Holiday travel remained disrupted Saturday after a Christmas Eve storm flooded parts of the East Coast and dumped lake-effect snow in western New York. NBC News said 451 U.S. flights were canceled and more than 3,500 delayed Friday, with delays and cancellations continuing Saturday. About 80,000 customers were still without power early Saturday, down from more than 200,000 Friday morning, including more than 54,000 in Maine. The National Weather Service warned that a strengthening coastal storm could bring heavy snow, flash flooding and coastal flooding to the Mid-Atlantic and Northeast later in the weekend.",
+      "sourceName": "NBC News",
+      "sourceUrl": "https://www.nbcnews.com/news/us-news/flights-canceled-thousands-power-storms-christmas-day-rcna616400",
+      "category": "National",
+      "publishedAt": "2026-12-26T04:52:00-07:00",
+      "image": {
+        "file": "2026-12-22-christmas-storm-4.webp",
+        "alt": "A silver sedan drives through deep floodwater on a city street as a person in a dark jacket watches from the foreground",
+        "caption": "file photo of a car driving through a flooded street during the winter storm in Philadelphia on Dec. 24, 2026.",
+        "credit": "Joe Lamberti/Bloomberg via Getty Images, via CBS News."
+      }
+    },
+    {
+      "id": "2026-12-18-hormuz-tanker-mines",
+      "headline": "Iran says four tankers caught fire after hitting mines near the Strait of Hormuz",
+      "summary": "Iran’s military said Saturday that four tankers caught fire after hitting mines near the Strait of Hormuz while trying to cross through channels Tehran had not authorized. Dawn, citing Reuters, reported the claim from Iranian state television and said Reuters could not immediately verify it. Iranian forces have issued similar unverified mine claims throughout December, while security sources have separately reported drone attacks on tankers off Iraq and the United Arab Emirates. The strait normally carries about a fifth of the world’s oil and liquefied natural gas.",
+      "sourceName": "Dawn",
+      "sourceUrl": "https://www.dawn.com/news/2053920/four-tankers-hit-mines-near-strait-of-hormuz-says-iran-state-media",
+      "category": "World",
+      "publishedAt": "2026-12-26T04:15:00-07:00",
+      "image": {
+        "file": "2026-12-18-hormuz-tanker-mines-2.webp",
+        "alt": "Oil tankers sit at a loading terminal on calm water at sunset, with a large vessel in the foreground",
+        "caption": "file photo of oil tankers loading crude at the Basra Oil Terminal in Iraqi waters off Basra.",
+        "credit": "Reuters, via Arab News."
+      }
+    },
+    {
+      "id": "2026-12-26-boko-haram-chad",
+      "headline": "Boko Haram attack kills 56 Chadian soldiers in the Lake Chad region",
+      "summary": "An attack by Boko Haram killed 56 Chadian soldiers and wounded 145 others, an army spokesperson said late Friday. The Associated Press reported that gunmen stormed a military patrol Thursday in the Lake Chad region near the Niger border, in one of the deadliest recent attacks on Chad’s military. The army said more than 200 Boko Haram fighters were killed, including four senior commanders. French President Emmanuel Macron condemned the attack. Chad is among the countries around Lake Chad facing cross-border raids by Nigeria-based armed groups.",
+      "sourceName": "AP",
+      "sourceUrl": "https://apnews.com/article/chad-boko-haram-soldiers-killed-7d6c29d23b1cfffc204b7e7ec250dc31",
+      "category": "World",
+      "publishedAt": "2026-12-26T03:16:00-07:00",
+      "image": {
+        "file": "2026-12-26-boko-haram-chad.webp",
+        "alt": "A close-up of a camouflage sleeve with a TCHAD patch, with other soldiers in desert camouflage standing in the background",
+        "caption": "file photo of Chadian soldiers at the Baga Sola military base in Lake Chad province.",
+        "credit": "Joris Bolomey/AFP, via Al Jazeera."
+      }
+    },
+    {
+      "id": "2026-12-25-broncos-bills-christmas",
+      "headline": "Bills rally past the Broncos 24-20 on Christmas Day and take the AFC’s top seed",
+      "summary": "The Buffalo Bills rallied for a 24-20 Christmas Day win over the Denver Broncos at Empower Field, ending Denver’s NFL-record streak of 18 consecutive one-score victories. CBS Sports, carrying the AP recap, said Josh Allen threw a 46-yard touchdown pass to DJ Moore with 1:10 remaining after Wil Lutz had given Denver a 20-17 lead. Buffalo sealed the win when Amani Hooker recovered a late fumble by Pat Bryant. The Bills improved to 13-2 and moved to the brink of the AFC’s No. 1 seed; the Broncos fell to 11-4.",
+      "sourceName": "CBS Sports",
+      "sourceUrl": "https://www.cbssports.com/nfl/news/josh-allen-rallies-bills-past-broncos-to-claim-inside-track-in-afc/",
+      "category": "Local",
+      "publishedAt": "2026-12-26T00:54:00-07:00",
+      "image": {
+        "file": "2026-12-25-broncos-bills-christmas-2.webp",
+        "alt": "Buffalo Bills quarterback Josh Allen is hit by Denver Broncos defenders while trying to throw a pass",
+        "caption": "file photo of Buffalo Bills quarterback Josh Allen under pressure from Denver Broncos defenders.",
+        "credit": "Getty Images, via CBS Sports."
+      }
+    },
+    {
+      "id": "2026-12-26-southwest-flood-aid",
+      "headline": "Trump expands disaster aid for southwestern Colorado flooding after an earlier denial",
+      "summary": "President Trump expanded a federal disaster declaration for southwestern Colorado flooding, reversing a previous denial of one of the state’s requests, Colorado Newsline reported. The amended declaration covers the full two weeks of October flooding and makes residents of Archuleta, Conejos, La Plata and Rio Grande counties eligible for FEMA individual assistance. Public assistance was also expanded to Conejos, La Plata, Mineral and Montezuma counties. Gov. Jared Polis called the decision wonderful news for flood survivors. The state has estimated about 270 homes are unlivable and $55.5 million in damage to public infrastructure.",
+      "sourceName": "Colorado Newsline",
+      "sourceUrl": "https://coloradonewsline.com/2026/12/25/trump-administration-expands-disaster-aid-flooding/",
+      "category": "Local",
+      "publishedAt": "2026-12-25T04:00:00-07:00",
+      "image": {
+        "file": "2026-12-26-southwest-flood-aid.webp",
+        "alt": "Muddy floodwater surges through downtown Pagosa Springs, covering streets and reaching buildings along the river",
+        "caption": "file photo of San Juan River flooding in downtown Pagosa Springs on Oct. 23, 2026.",
+        "credit": "Jacque Aragon, courtesy photo, via Colorado Newsline."
+      }
+    },
+    {
+      "id": "2026-12-26-nuggets-warriors-christmas",
+      "headline": "Jokić posts a triple-double as the Nuggets beat the Warriors 116-108 on Christmas",
+      "summary": "Nikola Jokić recorded his 205th career triple-double with 22 points, 14 rebounds and 14 assists as the Denver Nuggets beat the Golden State Warriors 116-108 in San Francisco on Christmas night. ESPN, carrying the AP recap, said Jamal Murray scored 27 points and Julian Strawther added 19 off the bench. Stephen Curry scored 23 for Golden State. The win was Denver’s third straight and improved the Nuggets to 17-12. Denver hosts Indiana on Sunday night.",
+      "sourceName": "ESPN",
+      "sourceUrl": "https://www.espn.com/nba/recap/_/gameId/401909101",
+      "category": "Local",
+      "publishedAt": "2026-12-26T01:15:00-07:00"
+    },
+    {
+      "id": "2026-12-21-colorado-christmas-weather",
+      "headline": "Front Range stays sunny Saturday as light mountain snow lingers into the morning",
+      "summary": "Colorado’s Front Range is forecast to be sunny and cooler Saturday, with Denver highs in the mid-40s, while leftover mountain snow showers taper off in the morning. FOX31 said the first wave of high-country snow was expected to leave only 1 to 3 inches in the central and northern mountains. Another round of snow is forecast Sunday afternoon along the I-70 corridor from Vail Pass to Loveland Pass, which could slow post-holiday travel. The National Weather Service in Boulder said slick spots and blowing snow could reduce visibility on mountain passes through Saturday morning.",
+      "sourceName": "FOX31",
+      "sourceUrl": "https://kdvr.com/weather/weather-forecast/denver-weather-front-range-sunshine-and-mountain-snow-this-weekend/",
+      "category": "Local",
+      "publishedAt": "2026-12-25T15:17:00-07:00"
+    }
+  ]
+}
