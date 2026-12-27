@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "title": "Morning Briefing — December 27, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Sunday morning.",
+  "intro": "Four national and world stories on Ukraine, Cuba, a post-Christmas nor’easter and Lebanon, two more from Iraq and the Gulf, and four from Colorado, as of about 6:09 a.m. Mountain Time on Sunday, Dec. 27. Carried stories keep their original ids. The Cuba photo is from the Dec. 24 warship sighting. The holiday-storm photo is from Christmas Eve flooding in Philadelphia. The Iraq photo is a file image from Dec. 18. The Hormuz photo is a Reuters file image of the Basra Oil Terminal. The Broncos photo is a file image from a previous meeting with Buffalo. The Colorado weather story has no photo because the available image was a forecast graphic.",
+  "publishedAt": "2026-12-27T06:09:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-20-ukraine-overnight-strikes",
+      "headline": "Russian attacks kill 10 across Ukraine as Zelenskyy warns of a massive strike before New Year",
+      "summary": "Russian attacks killed at least 10 people and injured 36 others across Ukraine over the past day, local authorities said Sunday. The Kyiv Independent reported that Russia launched 229 drones overnight, that air defenses shot down or suppressed 192 of them, and that Kyiv remained partly without running water. Energy facilities were hit in several regions, including Zaporizhzhia and Kryvyi Rih. President Volodymyr Zelenskyy said Ukrainian intelligence had information that Russia could launch a massive strike a few days before New Year, after Saturday’s missile attack on Kyiv left thousands of apartment blocks without heating. The next U.S.-brokered pause is scheduled for Dec. 31 to Jan. 2.",
+      "sourceName": "The Kyiv Independent",
+      "sourceUrl": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/",
+      "category": "World",
+      "publishedAt": "2026-12-27T03:42:00-07:00",
+      "image": {
+        "file": "2026-12-20-ukraine-overnight-strikes-8.webp",
+        "alt": "A brick house burns fiercely with flames through the roof and windows, debris piled in the yard and smoke filling the sky",
+        "caption": "a building burning after a Russian attack in Zaporizhzhia Oblast, in a photo published on Dec. 27, 2026.",
+        "credit": "Zaporizhzhia Oblast Defense Council/Telegram, via The Kyiv Independent."
+      }
+    },
+    {
+      "id": "2026-12-25-trump-cuba-military",
+      "headline": "U.S. moves 22 tanker planes to Florida as Trump weighs action against Cuba",
+      "summary": "The U.S. military repositioned at least 22 aerial-refueling tankers to Florida over the past day as President Trump weighs possible action against Cuba, AFP reported. The Times of Israel, carrying the AFP review of flight data, said the planes landed at MacDill Air Force Base in Tampa and Cecil Airport in Jacksonville, while a Navy ship remained off Cuba’s coast. Cuban President Miguel Díaz-Canel said Saturday there would be no surrender. The Pentagon declined to explain the movements. Trump said Thursday he would decide in the next couple of weeks whether military operations against Cuba were necessary.",
+      "sourceName": "The Times of Israel",
+      "sourceUrl": "https://www.timesofisrael.com/multiple-us-military-aircraft-support-ship-positioning-near-cuba-analysis-shows/",
+      "category": "National",
+      "publishedAt": "2026-12-27T06:08:00-07:00",
+      "image": {
+        "file": "2026-12-25-trump-cuba-military-2.webp",
+        "alt": "A large gray U.S. Navy ship with helicopters on its deck sails on blue water under a clear sky",
+        "caption": "file photo of the USS Hershel “Woody” Williams at sea near the coast of Cuba on Dec. 24, 2026.",
+        "credit": "Scott Sanfilippo/ScottsCruises.com via Reuters, via Al Jazeera."
+      }
+    },
+    {
+      "id": "2026-12-22-christmas-storm",
+      "headline": "Nor’easter threatens the East Coast as 62 million people face flood alerts",
+      "summary": "A powerful nor’easter is forecast to hit the East Coast from Sunday night into Monday, putting about 62 million people from the Carolinas to Maine under flood alerts as holiday travelers head home. NBC News said the storm could bring 1 to 3 inches of rain, wind gusts approaching 70 mph on the coast and 6 to 16 inches of snow in some mountains. More than 8,000 U.S. flights were delayed and more than 400 canceled as of Saturday night, and more than 54,000 utility customers were still without power. Officials in New York and New Jersey urged people to prepare for flooding on ground already soaked by the Christmas storm.",
+      "sourceName": "NBC News",
+      "sourceUrl": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486",
+      "category": "National",
+      "publishedAt": "2026-12-26T21:23:00-07:00",
+      "image": {
+        "file": "2026-12-22-christmas-storm-4.webp",
+        "alt": "A silver sedan drives through deep floodwater on a city street as a person in a dark jacket watches from the foreground",
+        "caption": "file photo of a car driving through a flooded street during the winter storm in Philadelphia on Dec. 24, 2026.",
+        "credit": "Joe Lamberti/Bloomberg via Getty Images, via CBS News."
+      }
+    },
+    {
+      "id": "2026-12-27-hezbollah-chief-killed",
+      "headline": "Israeli strike south of Beirut kills Hezbollah’s military chief of staff",
+      "summary": "Hezbollah confirmed Sunday that its military chief of staff, Mohammad Ali Sharaf, also known as Hajj Abu Issa, was killed in an Israeli strike on an apartment building in Dohet al-Hoss, south of Beirut. Al Jazeera said it was the closest Israeli attack to the Lebanese capital in months and the first on a senior Hezbollah figure since Prime Minister Gadi Eisenkot took office on Dec. 10. Israel said Abu Issa had been central to efforts to rebuild Hezbollah’s military capabilities. The group said a public funeral would be held Sunday in southern Lebanon. Israel said it was on alert for a possible response.",
+      "sourceName": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+      "category": "World",
+      "publishedAt": "2026-12-27T00:00:00-07:00",
+      "image": {
+        "file": "2026-12-27-hezbollah-chief-killed.webp",
+        "alt": "Two rescue workers in orange vests stand in a blasted hole in an apartment building at night, one shining a flashlight",
+        "caption": "emergency personnel working at an apartment after an Israeli strike in Dohet al-Hoss, south of Beirut, on Dec. 26, 2026.",
+        "credit": "Mohamed Azakir/Reuters, via Al Jazeera."
+      }
+    },
+    {
+      "id": "2026-12-27-iraq-kataib-alert",
+      "headline": "Iraq puts forces on highest alert after Kataib Hezbollah threatens the U.S. Embassy area",
+      "summary": "Iraq put its security and military forces on the highest alert Saturday after the Iran-backed militia Kataib Hezbollah told people living near the U.S. Embassy in Baghdad to move at least 250 meters away. Reuters, via Al-Monitor, said the group also threatened business partners of Prime Minister Ali al-Zaidi and accused him of arresting its members. Interior Minister Yasser al-Maliki ordered security forces deployed across the capital, and Iraq’s Counter-Terrorism Service said no party would be above the law. The warning came a day after Kataib Hezbollah said it had targeted a U.S. base in Kuwait.",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.al-monitor.com/originals/2026/12/iraq-puts-security-forces-highest-alert-after-militia-threat",
+      "category": "World",
+      "publishedAt": "2026-12-26T05:15:00-07:00",
+      "image": {
+        "file": "2026-12-27-iraq-kataib-alert.webp",
+        "alt": "An Iraqi flag flies beside a large mural of Iran’s late supreme leader as a camouflaged vehicle and an armed security officer stand in the foreground",
+        "caption": "file photo of an Iraqi security officer at the entrance to Jurf al-Sakhar, a former Kataib Hezbollah stronghold, on Dec. 18, 2026.",
+        "credit": "Hadi Mizban/AP, via Al Jazeera."
+      }
+    },
+    {
+      "id": "2026-12-18-hormuz-tanker-mines",
+      "headline": "Iran says four more tankers caught fire after hitting mines near Hormuz",
+      "summary": "Iran said Sunday that four oil tankers caught fire after striking naval mines near the Strait of Hormuz. Anadolu Agency reported that the Iranian army said two tankers hit a mine east of the strait after entering a restricted area, and that the Revolutionary Guard said two others struck mines west of the strait and north of Oman’s Umm al-Ghanam Island. Neither statement named the ships or described casualties. The claims could not be independently verified. The United States has previously rejected Iranian mine claims and said internationally recognized shipping lanes had been cleared.",
+      "sourceName": "Anadolu Agency",
+      "sourceUrl": "https://www.aa.com.tr/en/middle-east/iran-says-4-oil-tankers-hit-naval-mines-near-strait-of-hormuz/4172207",
+      "category": "World",
+      "publishedAt": "2026-12-27T00:00:00-07:00",
+      "image": {
+        "file": "2026-12-18-hormuz-tanker-mines-2.webp",
+        "alt": "Oil tankers sit at a loading terminal on calm water at sunset, with a large vessel in the foreground",
+        "caption": "file photo of oil tankers loading crude at the Basra Oil Terminal in Iraqi waters off Basra.",
+        "credit": "Reuters, via Arab News."
+      }
+    },
+    {
+      "id": "2026-12-27-denver-missing-teen",
+      "headline": "Body of missing Denver teen found in icy lake at Garfield Lake Park",
+      "summary": "Denver police are investigating after a body found Saturday in the partly frozen lake at Garfield Lake Park was identified by family as 17-year-old Marco Jesus Valdez-Arcos, who had been missing since Dec. 17. CBS Colorado said officers were called to the southwest Denver park after someone spotted a person in a red jacket in the water. Police said the medical examiner will determine the cause of death. Family members told 9NEWS that hundreds of people gathered Saturday evening for a candlelight vigil near the park. Authorities have not said how he entered the lake.",
+      "sourceName": "CBS Colorado",
+      "sourceUrl": "https://www.cbsnews.com/colorado/news/body-found-denver-garfield-lake-park/",
+      "category": "Local",
+      "publishedAt": "2026-12-26T13:32:00-07:00",
+      "image": {
+        "file": "2026-12-27-denver-missing-teen.webp",
+        "alt": "A Denver Police SUV and a white van sit behind yellow tape beside a partly frozen lake, with a white tent near the shore",
+        "caption": "police vehicles and crime-scene tape at Garfield Lake Park in southwest Denver on Dec. 26, 2026.",
+        "credit": "CBS Colorado."
+      }
+    },
+    {
+      "id": "2026-12-26-southwest-flood-aid",
+      "headline": "Expanded disaster aid for southwest Colorado flooding now covers more counties",
+      "summary": "President Trump has amended a federal disaster declaration for southwest Colorado and the San Luis Valley so it covers a second, more damaging flood that was left out of the earlier approval. CBS Colorado reported Saturday that residents of Archuleta, Conejos, La Plata and Rio Grande counties are eligible for FEMA individual assistance, and that public assistance was extended to Conejos, La Plata, Mineral and Montezuma counties. The back-to-back floods in late October and early November damaged homes, roads and infrastructure, including a washed-out stretch of Colorado Highway 151. State officials have estimated about 270 homes are unlivable and $55.5 million in damage to public infrastructure.",
+      "sourceName": "CBS Colorado",
+      "sourceUrl": "https://www.cbsnews.com/colorado/news/president-trump-amends-disaster-declaration-southwest-colorado/",
+      "category": "Local",
+      "publishedAt": "2026-12-26T19:03:00-07:00",
+      "image": {
+        "file": "2026-12-26-southwest-flood-aid.webp",
+        "alt": "Muddy floodwater surges through downtown Pagosa Springs, covering streets and reaching buildings along the river",
+        "caption": "file photo of San Juan River flooding in downtown Pagosa Springs on Oct. 23, 2026.",
+        "credit": "Jacque Aragon, courtesy photo, via Colorado Newsline."
+      }
+    },
+    {
+      "id": "2026-12-25-broncos-bills-christmas",
+      "headline": "Broncos turn to the Patriots after the Bills ended their one-score streak",
+      "summary": "The Denver Broncos are 11-4 after a 24-20 Christmas Day loss to the Buffalo Bills that ended Denver’s NFL-record streak of 18 consecutive one-score victories. ESPN said the Bills improved to 13-2 and now have a clear path to the AFC’s top seed, while Denver still needs to finish the job of claiming the AFC West and a home playoff game. Josh Allen threw a 46-yard touchdown pass to DJ Moore with 1:10 remaining, and Buffalo sealed the win on a late fumble by Pat Bryant. The Broncos visit the New England Patriots on Sunday, Jan. 3.",
+      "sourceName": "ESPN",
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50880329/broncos-bills-christmas-day-afc-top-seed",
+      "category": "Local",
+      "publishedAt": "2026-12-25T18:07:00-07:00",
+      "image": {
+        "file": "2026-12-25-broncos-bills-christmas-2.webp",
+        "alt": "Buffalo Bills quarterback Josh Allen is hit by Denver Broncos defenders while trying to throw a pass",
+        "caption": "file photo of Buffalo Bills quarterback Josh Allen under pressure from Denver Broncos defenders.",
+        "credit": "Getty Images, via CBS Sports."
+      }
+    },
+    {
+      "id": "2026-12-21-colorado-christmas-weather",
+      "headline": "Denver warms into the 50s Sunday as light mountain snow returns this afternoon",
+      "summary": "Denver is forecast to be mostly sunny and milder Sunday, with a high in the low 50s and a breezy northwest wind, while another light round of snow moves into the central and northern mountains. FOX31 said amounts will range from a dusting to a couple of inches, with post-holiday travel disrupted at times Sunday afternoon into the overnight, particularly around Vail Pass. The National Weather Service in Boulder said gusts of 45 to 55 mph could reach the lower foothills and nearby plains Sunday afternoon or evening. Dry, milder weather is expected through New Year’s, with the next mountain system possible Jan. 2-4.",
+      "sourceName": "FOX31",
+      "sourceUrl": "https://kdvr.com/weather/weather-forecast/denver-weather-light-mountain-snow-sunday-and-milder-week-ahead/",
+      "category": "Local",
+      "publishedAt": "2026-12-26T17:37:00-07:00"
+    }
+  ]
+}
