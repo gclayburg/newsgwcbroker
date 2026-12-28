@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "title": "Morning Briefing — December 28, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Monday morning.",
+  "intro": "Four national and world stories on U.S. strikes in Cuba, a nor’easter on the East Coast, a chip-export bill and Ukraine, three more from California, Bangladesh and Lebanon, and three from Colorado, as of about 6:07 a.m. Mountain Time on Monday, Dec. 28. Carried stories keep their original ids. The holiday-storm photo is from Christmas Eve flooding in Philadelphia. The chip-bill photo is from the Dec. 14 G20 summit in Doral. The Broncos photo is a file image from last season’s AFC Championship Game against New England. The Sikh temple and Denver reservoir stories have no photos because the available images were a sheriff’s vehicle and a drought graphic.",
+  "publishedAt": "2026-12-28T06:07:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-25-trump-cuba-military",
+      "headline": "U.S. airstrikes hit a Havana shipyard as Trump says Cuba’s drone program is destroyed",
+      "summary": "The United States launched airstrikes against Cuba early Monday, hitting a military facility and naval shipyard in the Port of Havana that President Trump said were used to build attack drones. CBS News, citing U.S. officials, said the operation began at 2 a.m. Eastern and struck four warehouse units from outside Cuban airspace. Trump said 32 guided bombs were dropped and that there was no return fire. Cuban President Miguel Díaz-Canel said one person was injured and called the attack unjustified. Defense Secretary Pete Hegseth said F-35 jets carried out the strikes, and U.S. officials said the operation was limited with no further attacks planned unless Cuba retaliates.",
+      "sourceName": "CBS News",
+      "sourceUrl": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+      "category": "National",
+      "publishedAt": "2026-12-28T00:17:00-07:00",
+      "image": {
+        "file": "2026-12-25-trump-cuba-military-3.webp",
+        "alt": "Smoke rises over a Cuban navy base and shipyard in Havana, with a crane, docked vessels and a building marked for the navy",
+        "caption": "smoke rising from a warehouse at a Cuban navy base in Havana on Dec. 28, 2026.",
+        "credit": "Adalberto Roque/Getty Images, via CBS News."
+      }
+    },
+    {
+      "id": "2026-12-22-christmas-storm",
+      "headline": "Nor’easter slams the East Coast, canceling flights and knocking out power",
+      "summary": "A powerful nor’easter began slamming the East Coast on Monday with heavy rain and wind, disrupting holiday travel just days after a Christmas storm soaked the same region. USA Today said more than 750 flights had been canceled by morning and that more than 213,000 homes and businesses were without power in Virginia alone. The National Weather Service said the storm was rapidly strengthening off the Mid-Atlantic coast, with 40 to 60 mph winds and 1 to 4 inches of rain possible from Washington to Boston. New Jersey declared a statewide emergency, citing saturated ground and flood risk. Forecasters said mountain snow and coastal flooding could continue into Tuesday.",
+      "sourceName": "USA Today",
+      "sourceUrl": "https://www.usatoday.com/story/news/weather/2026/12/28/noreaster-east-coast-travel-delays-weather/93393954007/",
+      "category": "National",
+      "publishedAt": "2026-12-28T05:09:00-07:00",
+      "image": {
+        "file": "2026-12-22-christmas-storm-4.webp",
+        "alt": "A silver sedan drives through deep floodwater on a city street as a person in a dark jacket watches from the foreground",
+        "caption": "file photo of a car driving through a flooded street during the winter storm in Philadelphia on Dec. 24, 2026.",
+        "credit": "Joe Lamberti/Bloomberg via Getty Images, via CBS News."
+      }
+    },
+    {
+      "id": "2026-12-22-chip-export-bill",
+      "headline": "Trump says he won’t sign the chip-export bill, but it will become law anyway",
+      "summary": "President Trump said Sunday he will not sign the Export Controls Modernization Act, a chip-export bill Congress passed unanimously, but will allow it to become law. CBS News said the measure is meant to stem the flow of advanced chips to China and other countries. Trump called the bill misguided and said it would damage relations with Beijing, reversing his Christmas Eve comment that he planned to sign it. He also wrote that Taiwan, a major chipmaker, is part of China, a statement Taiwan’s foreign ministry rejected Monday. Because the bill passed with veto-proof majorities, it is set to take effect even without his signature.",
+      "sourceName": "CBS News",
+      "sourceUrl": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/",
+      "category": "National",
+      "publishedAt": "2026-12-27T15:43:00-07:00",
+      "image": {
+        "file": "2026-12-22-chip-export-bill-3.webp",
+        "alt": "Chinese President Xi Jinping and President Trump sit at a G20 conference table with national flags behind them",
+        "caption": "file photo of Chinese President Xi Jinping and President Trump at the Group of 20 summit in Doral, Florida, on Dec. 14, 2026.",
+        "credit": "Oli Scarff/WPA Pool via Getty Images, via NBC News."
+      }
+    },
+    {
+      "id": "2026-12-20-ukraine-overnight-strikes",
+      "headline": "Russian attacks kill at least 10 across Ukraine as drones hit Kyiv overnight",
+      "summary": "Russian attacks killed at least 10 people and injured at least 66 others across Ukraine over the past day, local authorities said. The Kyiv Independent reported that Russia launched 197 drones overnight, including 155 jet-powered ones, and that air defenses shot down or suppressed 165 of them. Strikes disrupted power in seven regions, and the city of Kherson remained without electricity. In Kyiv, Russia hit residential buildings on Dec. 27, killing one person and injuring six others, including a 13-year-old boy. Overnight drone attacks also set fires in the capital, though emergency officials said those later strikes caused no casualties.",
+      "sourceName": "The Kyiv Independent",
+      "sourceUrl": "https://kyivindependent.com/russian-attacks-kill-at-least-10-injure-66-across-ukraine-over-past-day-power-outages-in-7-oblasts/",
+      "category": "World",
+      "publishedAt": "2026-12-28T03:30:00-07:00",
+      "image": {
+        "file": "2026-12-20-ukraine-overnight-strikes-9.webp",
+        "alt": "A brick house with a collapsed wall and torn-open roof, rubble piled in the yard and firefighters working on the damaged structure",
+        "caption": "the aftermath of a Russian strike on Kremenchuk, Poltava Oblast, on Dec. 27, 2026.",
+        "credit": "Poltava Oblast Governor Vitalii Diakivnych/Telegram, via The Kyiv Independent."
+      }
+    },
+    {
+      "id": "2026-12-28-sikh-temple-shooting",
+      "headline": "Six people are hospitalized after a shooting at a California Sikh temple",
+      "summary": "Six people were hospitalized Sunday after a shooting at Gurdwara Sri Guru Hargobind Sahib ji, a Sikh temple in French Camp in San Joaquin County, California. The Los Angeles Times said deputies were called shortly after 5 p.m. while a large gathering of families was inside. Sheriff’s spokesperson Heather Brent said the attack appeared targeted and isolated, with no ongoing threat to the public, and that the motive was unknown. One person was detained, but investigators said that person’s involvement was not necessarily related to the shooting. Gov. Gavin Newsom said state law enforcement was helping at the scene.",
+      "sourceName": "Los Angeles Times",
+      "sourceUrl": "https://www.latimes.com/business/story/2026-12-27/shooting-at-sikh-temple-in-california-6-hospitalized-suspect-detained",
+      "category": "National",
+      "publishedAt": "2026-12-27T19:00:00-07:00"
+    },
+    {
+      "id": "2026-12-28-sheikh-hasina-border",
+      "headline": "Bangladesh bars Sheikh Hasina at the border as clashes kill at least seven",
+      "summary": "Ousted Bangladesh Prime Minister Sheikh Hasina said Monday that authorities barred her from returning home from exile in India, two years after a student-led uprising forced her to flee. CNA, citing Reuters, said she reached the Petrapole-Benapole crossing and was turned back after Bangladeshi officials reinforced the border. Hasina faces a death sentence handed down in absentia and said she would try again. At least seven people were killed and more than 60 injured in clashes near her stronghold of Gopalganj. Her son said she was unlikely to attempt another return until Bangladesh’s government changes.",
+      "sourceName": "CNA",
+      "sourceUrl": "https://www.channelnewsasia.com/asia/bangladesh-ousted-prime-minister-hasina-reaches-india-border-6739011",
+      "category": "World",
+      "publishedAt": "2026-12-28T01:26:00-07:00",
+      "image": {
+        "file": "2026-12-28-sheikh-hasina-border.webp",
+        "alt": "Sheikh Hasina in a light green sari and glasses stands among supporters and a uniformed officer as someone adjusts her headscarf",
+        "caption": "ousted Bangladeshi Prime Minister Sheikh Hasina arriving at the Petrapole border crossing with Bangladesh on Dec. 28, 2026.",
+        "credit": "Reuters, via The Hindu."
+      }
+    },
+    {
+      "id": "2026-12-27-hezbollah-chief-killed",
+      "headline": "Israel strikes Hezbollah sites in eastern Lebanon a day after killing its military chief",
+      "summary": "Israel launched a new wave of airstrikes in eastern Lebanon on Sunday, a day after killing Hezbollah’s military chief of staff, Mohammad Ali Sharaf, also known as Abu Issa. The Independent said two strikes hit a building in Nabi Chit after Israel issued its first evacuation warning in Lebanon since early September, and that more than a dozen other strikes hit the Shaara Heights. Lebanese civil defense said two rescue workers were wounded. Thousands attended Abu Issa’s funeral in Beirut. Early Monday, explosions in Beirut’s southern suburbs were later described by Hezbollah as a factory fire, and Israel denied striking the capital overnight.",
+      "sourceName": "The Independent",
+      "sourceUrl": "https://www.independent.co.uk/news/world/middle-east/israel-strikes-lebanon-hezbollah-iran-war-b3108970.html",
+      "category": "World",
+      "publishedAt": "2026-12-27T23:07:00-07:00",
+      "image": {
+        "file": "2026-12-27-hezbollah-chief-killed-2.webp",
+        "alt": "Israeli Prime Minister Gadi Eisenkot in a dark suit stands in front of an Israeli flag backdrop with aides nearby",
+        "caption": "the Israeli prime minister at a cabinet meeting after recent strikes against Hezbollah.",
+        "credit": "Ohad Zwigenberg/Pool via Reuters, via ABC News Australia."
+      }
+    },
+    {
+      "id": "2026-12-25-broncos-bills-christmas",
+      "headline": "Broncos clinch a playoff berth after the Jets shut out the Patriots",
+      "summary": "The Denver Broncos clinched a playoff berth for a third straight season Sunday even though they did not play, after the New York Jets shut out the New England Patriots 34-0. CBS Colorado said Denver needed one of the Steelers, Browns or Patriots to lose. The Broncos are 11-4 after a 24-20 Christmas Day loss to Buffalo and still lead the AFC West. They visit the Patriots on Sunday night, then host the Los Angeles Chargers in the regular-season finale. Quarterback Bo Nix said the team needs to beat New England next week.",
+      "sourceName": "CBS Colorado",
+      "sourceUrl": "https://www.cbsnews.com/colorado/news/denver-broncos-clinch-playoffs-after-jets-beat-patriots/",
+      "category": "Local",
+      "publishedAt": "2026-12-27T16:15:00-07:00",
+      "image": {
+        "file": "2026-12-25-broncos-bills-christmas.webp",
+        "alt": "Denver Broncos quarterback Jarrett Stidham drops back to pass as Patriots and Broncos players block in front of him",
+        "caption": "file photo of Denver Broncos quarterback Jarrett Stidham passing against the New England Patriots in the AFC Championship Game in Denver on Jan. 25, 2026.",
+        "credit": "Cooper Neill/Getty Images, via CBS Colorado."
+      }
+    },
+    {
+      "id": "2026-12-27-denver-missing-teen",
+      "headline": "Denver police say the missing teen found in a lake may have been killed",
+      "summary": "Denver police said Sunday that preliminary results indicate the death of 17-year-old Marco Jesus Valdez-Arcos looks like foul play, a day after his body was found in the icy lake at Garfield Lake Park. CBS Colorado said the teen had been missing since Dec. 17 and that family members identified him after someone spotted a body in a red jacket in the water. Police also said they are investigating how the missing-person case was handled. The Denver medical examiner will determine the official cause of death. Hundreds of people gathered Saturday night for a candlelight vigil near the park.",
+      "sourceName": "CBS Colorado",
+      "sourceUrl": "https://www.cbsnews.com/colorado/news/body-found-denver-garfield-lake-park/",
+      "category": "Local",
+      "publishedAt": "2026-12-27T18:45:00-07:00",
+      "image": {
+        "file": "2026-12-27-denver-missing-teen.webp",
+        "alt": "A Denver Police SUV and a white van sit behind yellow tape beside a partly frozen lake, with a white tent near the shore",
+        "caption": "police vehicles and crime-scene tape at Garfield Lake Park in southwest Denver on Dec. 26, 2026.",
+        "credit": "CBS Colorado."
+      }
+    },
+    {
+      "id": "2026-12-28-denver-reservoirs",
+      "headline": "Denver Water reservoirs remain far below average despite recent snow",
+      "summary": "Denver Water’s reservoirs are 64% full, well below the 88% average for this time of year, even after recent snowfall, the utility said. CBS Colorado reported Sunday night that the system still has not recovered from last year’s historically low snowpack and the ongoing drought. Much of northern and central Colorado remains in drought, with some mountain areas in extreme or exceptional conditions. Denver Water said October and November water use was 18% below the five-year average. Assistant State Climatologist Peter Goble said a strong El Niño could bring more moisture this winter, especially in the San Juan Mountains.",
+      "sourceName": "CBS Colorado",
+      "sourceUrl": "https://www.cbsnews.com/colorado/news/denver-reservoirs-remain-below-average-despite-recent-snowfall/",
+      "category": "Local",
+      "publishedAt": "2026-12-27T19:47:00-07:00"
+    }
+  ]
+}
