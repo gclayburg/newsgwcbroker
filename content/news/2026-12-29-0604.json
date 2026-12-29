@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "title": "Morning Briefing — December 29, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Tuesday morning.",
+  "intro": "Four national and world stories on Cuba, a deadly nor’easter, Taiwan and Ukraine, three more from California, Bangladesh and Finland, and three from Colorado, as of about 6:04 a.m. Mountain Time on Tuesday, Dec. 29. Carried stories keep their original ids. The Cuba photo is from the Dec. 28 strikes on a Havana navy base. The chip-bill photo is from the Dec. 14 G20 summit in Doral. The Finland photo is from the Dec. 23 intercept. The Marilee Burt photo is a file portrait. The Nuggets story has no photo because the available image was a graphic.",
+  "publishedAt": "2026-12-29T06:04:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-25-trump-cuba-military",
+      "headline": "Cuba cuts ties with the U.S. after Havana strikes as the U.N. Security Council meets",
+      "summary": "Cuba severed diplomatic relations with the United States on Monday after U.S. airstrikes hit a military facility and naval shipyard in the Port of Havana. CBS News said Foreign Minister Bruno Rodríguez Parrilla ordered American diplomats to leave and suspended migrant return flights. President Trump called the operation a complete success, warned of overwhelming force if Cuba retaliates and said “we may go all the way.” Cuban President Miguel Díaz-Canel denied that Cuba has offensive weapons aimed at the United States. The U.N. Security Council scheduled an emergency meeting for Tuesday, and Britain said it could not support the strikes.",
+      "sourceName": "CBS News",
+      "sourceUrl": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+      "category": "National",
+      "publishedAt": "2026-12-29T05:10:00-07:00",
+      "image": {
+        "file": "2026-12-25-trump-cuba-military-3.webp",
+        "alt": "Smoke rises over a Cuban navy base and shipyard in Havana, with a crane, docked vessels and a building marked for the navy",
+        "caption": "smoke rising from a warehouse at a Cuban navy base in Havana on Dec. 28, 2026.",
+        "credit": "Adalberto Roque/Getty Images, via CBS News."
+      }
+    },
+    {
+      "id": "2026-12-22-christmas-storm",
+      "headline": "Nor’easter kills at least three as snow, floods and outages hit the East Coast",
+      "summary": "A powerful nor’easter killed at least three people Monday as it brought heavy snow, flooding and high winds from the Appalachians to New England. NBC News said two deaths in Virginia were tied to crashes and a man in Nanuet, New York, was killed when a tree fell on his vehicle. More than 733,000 customers were without power Monday night, and blizzard conditions dumped up to 27 inches of snow in parts of Virginia. Virginia and West Virginia declared emergencies. The storm was winding down early Tuesday, but river flooding was expected to continue, including major flooding on Rhode Island’s Pawtuxet River.",
+      "sourceName": "NBC News",
+      "sourceUrl": "https://www.nbcnews.com/weather/storms/powerful-easter-threatens-60-million-floods-high-winds-east-coast-rcna616737",
+      "category": "National",
+      "publishedAt": "2026-12-28T23:27:00-07:00",
+      "image": {
+        "file": "2026-12-22-christmas-storm-5.webp",
+        "alt": "A person in a gray vest shovels deep snow from around a snow-covered GMC SUV on a residential street",
+        "caption": "a person shoveling snow after a snowstorm in Ronceverte, West Virginia, on Dec. 28, 2026.",
+        "credit": "Sherry Hawver/HONS via AP, via The Weather Channel."
+      }
+    },
+    {
+      "id": "2026-12-22-chip-export-bill",
+      "headline": "Taiwan rejects Trump’s claim that the island is part of China",
+      "summary": "Taiwan on Tuesday rejected President Trump’s repeated suggestions that the island is part of China, calling the comments wrongful remarks that do not help semiconductor cooperation with the United States. The Associated Press said Foreign Ministry spokesperson Hsiao Kuang-wei stressed that Taiwan is committed to a symbiotic relationship with Washington. The pushback followed Trump’s decision not to sign the Export Controls Modernization Act, which he said would still become law, and his comment that almost all chips are made in “China (Taiwan!).” President Lai Ching-te said “Taiwan is Taiwan” while meeting U.S. Rep. Young Kim.",
+      "sourceName": "AP",
+      "sourceUrl": "https://apnews.com/article/taiwan-us-china-trump-remarks-ai-semiconductor-473b93072343e4cb53fab243d1a4800e",
+      "category": "National",
+      "publishedAt": "2026-12-28T21:51:00-07:00",
+      "image": {
+        "file": "2026-12-22-chip-export-bill-3.webp",
+        "alt": "Chinese President Xi Jinping and President Trump sit at a G20 conference table with national flags behind them",
+        "caption": "file photo of Chinese President Xi Jinping and President Trump at the Group of 20 summit in Doral, Florida, on Dec. 14, 2026.",
+        "credit": "Oli Scarff/WPA Pool via Getty Images, via NBC News."
+      }
+    },
+    {
+      "id": "2026-12-20-ukraine-overnight-strikes",
+      "headline": "Russian attacks kill at least eight across Ukraine as strikes hit Sumy energy sites",
+      "summary": "Russian attacks killed at least eight people and injured 25 others across Ukraine over the past day, local authorities said. The Kyiv Independent reported that a strike on energy infrastructure in Sumy Oblast killed and injured energy workers, and that Russian attacks killed three people and injured eight in the region. Overnight, Russia launched 169 drones, including 129 jet-powered ones, and air defenses shot down or suppressed 130 of them. Strikes disrupted electricity in nine regions, including Kyiv. In Kharkiv Oblast, attacks on six settlements killed three people and injured five others.",
+      "sourceName": "The Kyiv Independent",
+      "sourceUrl": "https://kyivindependent.com/russian-attacks-kill-at-least-8-injure-25-across-ukraine-over-past-day-as-strikes-hit-sumy-oblasts-energy-infrastructure/",
+      "category": "World",
+      "publishedAt": "2026-12-29T04:12:00-07:00",
+      "image": {
+        "file": "2026-12-20-ukraine-overnight-strikes-10.webp",
+        "alt": "Emergency workers in helmets and reflective uniforms dig through rubble and broken brick beside a damaged concrete wall",
+        "caption": "emergency workers clearing rubble after a Russian strike in Sumy Oblast, Ukraine, on Dec. 28, 2026.",
+        "credit": "Ukraine’s State Emergency Service/Telegram, via The Kyiv Independent."
+      }
+    },
+    {
+      "id": "2026-12-28-sikh-temple-shooting",
+      "headline": "One man dies after a shooting at a California Sikh temple; sheriff says it was not a hate crime",
+      "summary": "One of six men hospitalized after Sunday’s shooting at Gurdwara Sri Guru Hargobind Sahib Ji in French Camp, California, has died, the San Joaquin County Sheriff’s Office said. CBS Sacramento reported that detectives learned of a dispute at the temple earlier that day that had not been reported to police, and that a person detained after the shooting was released. The sheriff’s office said nothing so far indicates the attack was driven by anti-religious bias or that the Sikh community was intentionally targeted. Hundreds of people were at the temple for Shaheedi Week when gunfire broke out just after 5 p.m.",
+      "sourceName": "CBS Sacramento",
+      "sourceUrl": "https://www.cbsnews.com/sacramento/news/san-joaquin-county-sikh-temple-shooting/",
+      "category": "National",
+      "publishedAt": "2026-12-28T19:38:00-07:00",
+      "image": {
+        "file": "2026-12-28-sikh-temple-shooting.webp",
+        "alt": "Police vehicles with flashing lights sit behind yellow tape at night outside the entrance gate of a Sikh temple",
+        "caption": "the shooting investigation at Gurdwara Sri Guru Hargobind Sahib Ji in French Camp, California, on the night of Dec. 27, 2026.",
+        "credit": "CBS Sacramento."
+      }
+    },
+    {
+      "id": "2026-12-28-sheikh-hasina-border",
+      "headline": "Bangladesh accuses India of helping Sheikh Hasina’s failed bid to return home",
+      "summary": "Bangladesh on Tuesday accused Indian authorities of possibly facilitating a carefully staged border appearance by ousted Prime Minister Sheikh Hasina and renewed its demand that New Delhi extradite her. France 24, with AFP, said the foreign ministry expressed grave concern after Hasina was denied entry at the Benapole-Petrapole crossing on Monday. Hasina, who faces a death sentence in Bangladesh, vowed to try again. Dhaka said the episode strained already fraught ties. India has said the extradition request remains under legal review and that a voluntary return is separate from that process.",
+      "sourceName": "France 24",
+      "sourceUrl": "https://www.france24.com/en/asia-pacific/20261229-bangladesh-accuses-indian-authorities-of-role-in-ousted-leader-hasina-s-return-bid",
+      "category": "World",
+      "publishedAt": "2026-12-28T23:00:00-07:00",
+      "image": {
+        "file": "2026-12-28-sheikh-hasina-border.webp",
+        "alt": "Sheikh Hasina in a light green sari and glasses stands among supporters and a uniformed officer as someone adjusts her headscarf",
+        "caption": "ousted Bangladeshi Prime Minister Sheikh Hasina arriving at the Petrapole border crossing with Bangladesh on Dec. 28, 2026.",
+        "credit": "Reuters, via The Hindu."
+      }
+    },
+    {
+      "id": "2026-12-26-finland-russian-missile",
+      "headline": "Putin admits a Russian cruise missile entered Finland and calls it a technical fault",
+      "summary": "Russian President Vladimir Putin acknowledged Monday that a Russian Kh-101 cruise missile entered Finnish airspace last week, calling the Dec. 23 incursion unintentional and blaming a technical malfunction. The Associated Press said Putin spoke after a phone call with Finnish President Alexander Stubb and promised an investigation. Stubb said Putin apologized, which he called rare, and demanded a full account. Finnish jets shot down the missile over a forested area. Putin also confirmed that a Russian military plane briefly violated Finnish airspace on Dec. 25.",
+      "sourceName": "AP",
+      "sourceUrl": "https://apnews.com/article/russia-finland-putin-missile-0a3806f570d0c4b0e739ba77d751c082",
+      "category": "World",
+      "publishedAt": "2026-12-28T12:00:00-07:00",
+      "image": {
+        "file": "2026-12-26-finland-russian-missile.webp",
+        "alt": "An aerial view of a snowy forest with a bright fire and a plume of white smoke rising from the trees",
+        "caption": "an aerial view of the area near Pihtipudas in central Finland where a suspected Russian cruise missile was intercepted on Dec. 23, 2026.",
+        "credit": "Handout/Finnish Air Force via Reuters, via Al Jazeera."
+      }
+    },
+    {
+      "id": "2026-12-24-marilee-burt-arrest",
+      "headline": "Man, 75, is charged in the 1970 killing of Littleton cheerleader Marilee Burt",
+      "summary": "Prosecutors charged 75-year-old William Paul Lewis with murder and kidnapping Monday in the 1970 killing of 15-year-old Marilee Burt, a Littleton cheerleader who disappeared walking home from a basketball game. CBS Colorado said advanced DNA testing and forensic genealogy led investigators to Lewis, who was arrested last week at a Denver assisted living facility. Burt’s body was found the next day in Deer Creek Canyon; investigators determined she had been sexually assaulted and strangled. Lewis is being held on a $1 million cash-only bond. Sheriff Tyler Brown said an arrest 56 years later cannot bring Burt back but may bring some closure.",
+      "sourceName": "CBS Colorado",
+      "sourceUrl": "https://www.cbsnews.com/colorado/news/advanced-dna-testing-arrest-1970-murder-colorado-teenager/",
+      "category": "Local",
+      "publishedAt": "2026-12-28T19:33:00-07:00",
+      "image": {
+        "file": "2026-12-24-marilee-burt-arrest.webp",
+        "alt": "A smiling teenage girl with long reddish-brown hair wearing a dark sleeveless top in a studio portrait",
+        "caption": "file photo of Marilee Ruth Burt, who was killed in 1970 near Littleton.",
+        "credit": "Arapahoe County Sheriff's Office, via Denver7."
+      }
+    },
+    {
+      "id": "2026-12-27-denver-missing-teen",
+      "headline": "Denver police say there is no indication of foul play in the lake death of a missing teen",
+      "summary": "Denver police said there is no indication of foul play in the death of 17-year-old Marco Jesus Valdez-Arcos, whose body was found Saturday in the icy lake at Garfield Lake Park. CBS Colorado updated its report Monday with that finding, after police had said Sunday that preliminary results pointed away from foul play. The teen had been missing since Dec. 17. The Denver medical examiner will determine the official cause of death. Family and friends gathered Saturday night for a candlelight vigil near the park.",
+      "sourceName": "CBS Colorado",
+      "sourceUrl": "https://www.cbsnews.com/colorado/news/body-found-denver-garfield-lake-park/",
+      "category": "Local",
+      "publishedAt": "2026-12-28T13:46:00-07:00",
+      "image": {
+        "file": "2026-12-27-denver-missing-teen.webp",
+        "alt": "A Denver Police SUV and a white van sit behind yellow tape beside a partly frozen lake, with a white tent near the shore",
+        "caption": "police vehicles and crime-scene tape at Garfield Lake Park in southwest Denver on Dec. 26, 2026.",
+        "credit": "CBS Colorado."
+      }
+    },
+    {
+      "id": "2026-12-29-nuggets-timberwolves",
+      "headline": "Timberwolves beat the Nuggets 113-101 and end Denver’s four-game winning streak",
+      "summary": "The Minnesota Timberwolves beat the Denver Nuggets 113-101 on Monday night at Ball Arena, ending Denver’s four-game winning streak. ESPN, citing the Associated Press, said Jaden McDaniels scored 25 points and Rudy Gobert added 17 points and 20 rebounds. Minnesota led by 25 in the first half before the Nuggets cut the deficit to seven in the fourth quarter. Nikola Jokic scored 32 points with a season-low two assists, and Jamal Murray had 19 points and nine assists. The Nuggets waived DeMar DeRozan before the game. The teams play again Thursday in Minnesota.",
+      "sourceName": "ESPN",
+      "sourceUrl": "https://www.espn.com/nba/recap/_/gameId/401910210",
+      "category": "Local",
+      "publishedAt": "2026-12-28T23:23:00-07:00"
+    }
+  ]
+}
