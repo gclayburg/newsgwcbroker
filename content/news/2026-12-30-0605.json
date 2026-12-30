@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "title": "Morning Briefing — December 30, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Wednesday morning.",
+  "intro": "Four national and world stories on Cuba, California storms, Ukraine and the East Coast nor’easter, three more from Washington, Bangladesh and California, and three from Colorado, as of about 6:05 a.m. Mountain Time on Wednesday, Dec. 30. Carried stories keep their original ids. The Cuba photo is from Tuesday’s Shield of the Americas meeting at Mar-a-Lago. The nor’easter photo is from Dec. 28 in West Virginia. The Hasina photo is from the Dec. 28 border appearance. The Sikh temple photo is from the night of Dec. 27. The Marilee Burt photo is a file portrait. The Medicaid story has no photo because the available image was a stock graphic.",
+  "publishedAt": "2026-12-30T06:05:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-25-trump-cuba-military",
+      "headline": "Trump vows a “free Cuba” after U.N. condemnation of the Havana strikes",
+      "summary": "President Trump vowed Tuesday night to continue until there is “a free Cuba,” defending U.S. airstrikes on Havana at a Shield of the Americas meeting with Latin American allies at Mar-a-Lago. NPR said the U.N. Security Council had earlier heard condemnation from European allies as well as China and Russia, while Cuba’s president called the attack completely unjustified. Trump said Secretary of State Marco Rubio had been dispatched to deliver U.S. terms and was speaking with Cuban officials daily. Rubio said Washington does not want dominion over Cuba but wants democracy. On Wednesday, Pope Leo XIV called for urgent U.S.-Cuba talks and respect for Cuban sovereignty.",
+      "sourceName": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+      "category": "National",
+      "publishedAt": "2026-12-30T05:19:00-07:00",
+      "image": {
+        "file": "2026-12-25-trump-cuba-military-4.webp",
+        "alt": "President Trump sits at a table between El Salvador’s President Nayib Bukele and Argentina’s President Javier Milei, with national flags behind them",
+        "caption": "the Shield of the Americas meeting with President Trump, El Salvador’s President Nayib Bukele and Argentina’s President Javier Milei at Mar-a-Lago on Dec. 29, 2026.",
+        "credit": "Alex Brandon/AP, via NPR."
+      }
+    },
+    {
+      "id": "2026-12-30-california-storm",
+      "headline": "California braces for days of flooding rain and Sierra blizzard conditions",
+      "summary": "A prolonged Pacific storm began hitting California late Tuesday, with the National Weather Service warning of days of relentless rain, mountain snow and wind through New Year’s. The BBC said evacuation warnings were issued in some areas, shelters opened and sandbag stations set up, and Los Angeles Mayor Nithya Raman warned of mudslide risk in the Palisades and other burn areas. A popular Los Angeles New Year’s Eve celebration planned for Thursday was canceled, while the Rose Parade and Rose Bowl were still set to go ahead. CBS San Francisco reported flash-flood rescues in the Bay Area, including San Anselmo, where a temporary evacuation order was later lifted.",
+      "sourceName": "BBC",
+      "sourceUrl": "https://www.bbc.com/news/articles/cmeqqj05qlj4o",
+      "category": "National",
+      "image": {
+        "file": "2026-12-30-california-storm.webp",
+        "alt": "A silver sedan sits stranded in deep floodwater at a rainy intersection at night, with brake lights reflecting on the water",
+        "caption": "a car stranded in floodwater in Greenbrae, California, during the Dec. 29, 2026 storm.",
+        "credit": "Jack Bushell, via CBS News Bay Area."
+      }
+    },
+    {
+      "id": "2026-12-20-ukraine-overnight-strikes",
+      "headline": "Russian missile and drone barrage kills eight across Ukraine hours before a New Year’s ceasefire",
+      "summary": "Russian attacks killed eight people and injured at least 56 others, including three children, across Ukraine over the past day, The Kyiv Independent reported. Hours before a New Year’s ceasefire set to begin at 11:01 p.m. Kyiv time on Dec. 30, Russia launched 15 ballistic missiles, 40 cruise missiles and 350 long-range drones. Four people were injured in Kyiv, and one person was killed in the Boryspil area east of the capital. Five people were killed in the Zaporizhzhia region. Strikes cut power, heating and water in several cities, and 223 miners were trapped underground in Kryvyi Rih after mines lost electricity.",
+      "sourceName": "The Kyiv Independent",
+      "sourceUrl": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/",
+      "category": "World",
+      "publishedAt": "2026-12-30T02:56:00-07:00",
+      "image": {
+        "file": "2026-12-20-ukraine-overnight-strikes-11.webp",
+        "alt": "Firefighters in helmets spray water from a hose onto a large blaze sending flames and smoke into a cloudy sky",
+        "caption": "firefighters putting out a blaze after a Russian overnight attack on Zhytomyr Oblast, Ukraine, on Dec. 30, 2026.",
+        "credit": "Ukraine’s State Emergency Service/Telegram, via The Kyiv Independent."
+      }
+    },
+    {
+      "id": "2026-12-22-christmas-storm",
+      "headline": "Nor’easter death toll rises to at least six as East Coast flooding and outages linger",
+      "summary": "At least six people have died in incidents linked to the powerful nor’easter that hit the East Coast, NBC News reported. The deaths include four in Virginia, a West Virginia highway worker struck by a falling tree and a man killed in Nanuet, New York. Virginia and West Virginia declared emergencies after blizzard conditions dumped more than two feet of snow in places. The BBC said nearly 100,000 customers in Virginia were still without power Wednesday morning, and New York City broke a daily rainfall record in Central Park. River flooding remained a concern as the storm moved off the coast.",
+      "sourceName": "NBC News",
+      "sourceUrl": "https://www.nbcnews.com/weather/storms/powerful-easter-threatens-60-million-floods-high-winds-east-coast-rcna616737",
+      "category": "National",
+      "publishedAt": "2026-12-30T03:46:00-07:00",
+      "image": {
+        "file": "2026-12-22-christmas-storm-5.webp",
+        "alt": "A person in a gray vest shovels deep snow from around a snow-covered GMC SUV on a residential street",
+        "caption": "a person shoveling snow after a snowstorm in Ronceverte, West Virginia, on Dec. 28, 2026.",
+        "credit": "Sherry Hawver/HONS via AP, via The Weather Channel."
+      }
+    },
+    {
+      "id": "2026-12-30-truth-social-ruling",
+      "headline": "Judge says Trump likely violates the Constitution with paid early access to Truth Social posts",
+      "summary": "A federal judge said Tuesday that President Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month to receive market-moving Truth Social posts before the public. The Associated Press said Judge J. Paul Oetken cited a decades-old appeals ruling on the evils of allowing government to create a monopoly over public information. Oetken denied the administration’s motion to dismiss a lawsuit by The Intercept and the Freedom of the Press Foundation, finding likely First and Fifth Amendment violations. He did not immediately issue an injunction and ordered more briefing on its possible scope. The White House called the ruling an intrusion and said it would appeal.",
+      "sourceName": "AP",
+      "sourceUrl": "https://apnews.com/article/trump-media-lawsuit-truth-social-access-68b02853967c3d9ce7179a49639e3c48",
+      "category": "National",
+      "image": {
+        "file": "2026-12-30-truth-social-ruling.webp",
+        "alt": "President Trump sits in a leather chair holding up a printed social media post, with officials standing behind him in a formal room",
+        "caption": "file photo of President Trump holding a printed social media post.",
+        "credit": "Jonathan Ernst/Reuters, via Fox News."
+      }
+    },
+    {
+      "id": "2026-12-28-sheikh-hasina-border",
+      "headline": "Bangladesh launches a nationwide security crackdown after Sheikh Hasina’s failed return",
+      "summary": "Bangladesh launched a nationwide security operation involving the army, police, border guards and intelligence agencies after ousted Prime Minister Sheikh Hasina’s failed return from India set off deadly unrest. ThePrint, publishing a Bloomberg report, said troops were deployed in Jashore, Gopalganj, Khulna, Bagerhat and Narail. At least 17 people were killed as violence spread across 15 districts, with the highest toll near a bridge between Gopalganj and Narail. Home Minister Salahuddin Ahmed said suspects were being identified through intelligence, news coverage and photographs. Hasina, who faces a death sentence in Bangladesh, was blocked from crossing at Benapole on Monday.",
+      "sourceName": "ThePrint",
+      "sourceUrl": "https://theprint.in/world/bangladesh-launches-security-operation-after-17-killed-in-unrest-following-hasinas-attempt-to-return/3139904/",
+      "category": "World",
+      "publishedAt": "2026-12-29T23:33:00-07:00",
+      "image": {
+        "file": "2026-12-28-sheikh-hasina-border.webp",
+        "alt": "Sheikh Hasina in a light green sari and glasses stands among supporters and a uniformed officer as someone adjusts her headscarf",
+        "caption": "ousted Bangladeshi Prime Minister Sheikh Hasina arriving at the Petrapole border crossing with Bangladesh on Dec. 28, 2026.",
+        "credit": "Reuters, via The Hindu."
+      }
+    },
+    {
+      "id": "2026-12-28-sikh-temple-shooting",
+      "headline": "Man killed in California Sikh temple shooting is identified as Navdeep Randhava, 35",
+      "summary": "The San Joaquin County medical examiner identified the man killed in Sunday’s shooting at Gurdwara Sri Guru Hargobind Sahib Ji in French Camp as 35-year-old Navdeep Randhava of Tracy, CBS Sacramento reported. Five other men were injured. Detectives are looking into a dispute at the temple earlier that day that was not reported to police, and a person detained after the shooting was released. The sheriff’s office said nothing so far indicates the attack was driven by anti-religious bias or that the Sikh community was intentionally targeted. No suspects are in custody.",
+      "sourceName": "CBS Sacramento",
+      "sourceUrl": "https://www.cbsnews.com/sacramento/news/san-joaquin-county-sikh-temple-shooting/",
+      "category": "National",
+      "publishedAt": "2026-12-29T14:27:00-07:00",
+      "image": {
+        "file": "2026-12-28-sikh-temple-shooting.webp",
+        "alt": "Police vehicles with flashing lights sit behind yellow tape at night outside the entrance gate of a Sikh temple",
+        "caption": "the shooting investigation at Gurdwara Sri Guru Hargobind Sahib Ji in French Camp, California, on the night of Dec. 27, 2026.",
+        "credit": "CBS Sacramento."
+      }
+    },
+    {
+      "id": "2026-12-30-hudson-ice-hearing",
+      "headline": "ICE official testifies work continued at Hudson detention site after a judge ordered it stopped",
+      "summary": "An ICE employee testified in federal court Tuesday that work to convert the former Hudson Correctional Facility into an immigration detention center continued after a judge ordered it stopped pending an environmental study. CPR News said Monique Fabre told Judge S. Kato Crews that GEO Group connected modular buildings, remodeled an ICE office area and did electrical and plumbing work after the Dec. 2 injunction. GEO’s Ron Murtha said later heating and cooling work was maintenance needed to protect the building. Colorado’s attorney general asked the court to determine whether the order was violated. Crews said he would rule later this week.",
+      "sourceName": "CPR News",
+      "sourceUrl": "https://www.cpr.org/2026/12/29/hudson-ice-detention-center-work-continued-federal-court-testimony/",
+      "category": "Local",
+      "publishedAt": "2026-12-29T21:44:00-07:00",
+      "image": {
+        "file": "2026-12-30-hudson-ice-hearing.webp",
+        "alt": "A protester in a black beanie holds a large sign reading “YOU ARE BREAKING THE LAW” outside the Alfred A. Arraj federal courthouse in Denver",
+        "caption": "an activist holding a protest sign outside the federal courthouse in Denver before a hearing on the planned Hudson detention center on Dec. 29, 2026.",
+        "credit": "Colleen Slevin/CPR News."
+      }
+    },
+    {
+      "id": "2026-12-30-colorado-medicaid-work",
+      "headline": "Colorado Medicaid work rules start Jan. 1, with a six-month grace period on coverage loss",
+      "summary": "New federal Medicaid rules starting Jan. 1 will affect close to one in three Health First Colorado members, KGNU reported. Adults ages 19 to 64 who earn at or below 133% of the federal poverty level — about 377,000 people — will need to show they meet work requirements or qualify for an exemption, and some will face eligibility reviews every six months. Colorado received preliminary approval for a hold-harmless period from Jan. 1 through June 30, 2027, so members will not be dropped solely for failing the work rules during that window. State officials urged members to watch for letters and visit healthfirstcolorado.gov to see whether the rules apply to them.",
+      "sourceName": "KGNU",
+      "sourceUrl": "https://kgnu.org/coloradans-protest-cuba-attack-changes-coming-for-some-medicaid-members-federal-judge-will-decide-if-ice-violated-stop-work-order-in-hudson/",
+      "category": "Local"
+    },
+    {
+      "id": "2026-12-24-marilee-burt-arrest",
+      "headline": "Man, 75, is charged in the 1970 killing of Littleton cheerleader Marilee Burt",
+      "summary": "Prosecutors charged 75-year-old William Paul Lewis with murder and kidnapping Monday in the 1970 killing of 15-year-old Marilee Burt, a Littleton cheerleader who disappeared walking home from a basketball game. CBS Colorado said advanced DNA testing and forensic genealogy led investigators to Lewis, who was arrested last week at a Denver assisted living facility. Burt’s body was found the next day in Deer Creek Canyon; investigators determined she had been sexually assaulted and strangled. Lewis is being held on a $1 million cash-only bond. Sheriff Tyler Brown said an arrest 56 years later cannot bring Burt back but may bring some closure.",
+      "sourceName": "CBS Colorado",
+      "sourceUrl": "https://www.cbsnews.com/colorado/news/advanced-dna-testing-arrest-1970-murder-colorado-teenager/",
+      "category": "Local",
+      "publishedAt": "2026-12-28T19:33:00-07:00",
+      "image": {
+        "file": "2026-12-24-marilee-burt-arrest.webp",
+        "alt": "A smiling teenage girl with long reddish-brown hair wearing a dark sleeveless top in a studio portrait",
+        "caption": "file photo of Marilee Ruth Burt, who was killed in 1970 near Littleton.",
+        "credit": "Arapahoe County Sheriff's Office, via Denver7."
+      }
+    }
+  ]
+}
