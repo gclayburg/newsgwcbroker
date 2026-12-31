@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-31",
+  "title": "Morning Briefing — December 31, 2026",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Thursday morning.",
+  "intro": "Four national and world stories on the California storm, Cuba, Ukraine and Iran, three more on Kashmir, Epstein’s New Mexico ranch and a Google AI hack, and three from Colorado, as of about 6:07 a.m. Mountain Time on Thursday, Dec. 31. Carried stories keep their original ids. The Rose Parade photo is a file photo from last New Year’s Day. The Cuba photo is a 2023 file portrait. The Ukraine photo is from the Dec. 30 attack in Zhytomyr. The Iran photo is from Monday’s Mar-a-Lago news conference. The Kashmir photo is from Dawar village on Dec. 31. The Arkansas Valley Conduit photo is a 2023 file photo. The Google, Polis clemency and flu stories have no photos because the available images were a logo, a file portrait without a usable download, or a generic stock image of syringes.",
+  "publishedAt": "2026-12-31T06:07:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-30-california-storm",
+      "headline": "Rose Parade postponed for the first time as California storm threatens Southern California floods",
+      "summary": "Organizers postponed the New Year’s Day Rose Parade, the first weather postponement in the Pasadena event’s history, because a Pacific storm is expected to bring heavy rain and dangerous winds. The Associated Press said the Tournament of Roses hopes to hold the parade Saturday, Jan. 2, but had not confirmed the date. Forecasters warned of life-threatening flash flooding in Southern California, and Los Angeles had already canceled a downtown New Year’s Eve celebration. The Rose Bowl game between Texas and Wake Forest was still scheduled for Friday. Northern California had already seen flooding, including in Marin County.",
+      "sourceName": "AP",
+      "sourceUrl": "https://apnews.com/article/rose-parade-2027-postponed-storm-a74049a406aa3464f0a234ccc2b1fb34",
+      "category": "National",
+      "publishedAt": "2026-12-30T16:49:00-07:00",
+      "image": {
+        "file": "2026-12-30-california-storm-2.webp",
+        "alt": "Spectators in colorful rain ponchos fill the stands as marching-band members in white hats stand in the rain at the Rose Parade",
+        "caption": "file photo of rain falling on spectators at the 137th Rose Parade in Pasadena, California, on Jan. 1, 2026.",
+        "credit": "Caroline Brehman/AP, via ABC News."
+      }
+    },
+    {
+      "id": "2026-12-25-trump-cuba-military",
+      "headline": "Cuba detains dissidents after U.S. strikes, including opposition leader Manuel Cuesta Morúa",
+      "summary": "Cuban activists say the government has intensified a crackdown on dissidents since Monday’s U.S. military strikes on Havana’s port, detaining at least seven people. NPR reported that prominent opposition figure Manuel Cuesta Morúa was taken from his home hours after the attack. Al Jazeera said a U.N. committee on enforced disappearances approved urgent action to determine his whereabouts after rights groups said he was being held incommunicado. Cuba’s president has said the country will not negotiate under coercion, while President Trump has said the United States is not done with Cuba.",
+      "sourceName": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/31/nx-s1-6096193/cuba-crackdowns-on-dissidents-after-u-s-strikes",
+      "category": "World",
+      "publishedAt": "2026-12-31T04:30:00-07:00",
+      "image": {
+        "file": "2026-12-25-trump-cuba-military-5.webp",
+        "alt": "Opposition leader Manuel Cuesta Morúa stands with arms crossed on a Havana street in front of a fruit cart",
+        "caption": "file photo of Cuban opposition leader Manuel Cuesta Morúa in Havana on March 20, 2023.",
+        "credit": "Ramon Espinosa/AP, via Al Jazeera."
+      }
+    },
+    {
+      "id": "2026-12-20-ukraine-overnight-strikes",
+      "headline": "New Year’s ceasefire appears to hold as Russia and Ukraine complete a 1,400-prisoner swap",
+      "summary": "A 48-hour New Year’s ceasefire between Russia and Ukraine appeared to be holding Thursday after a peaceful night with no air-raid sirens or reported front-line clashes, the BBC said. The truce began late Wednesday and is due to last until the evening of Jan. 1. Another 700 prisoners of war were released Thursday, completing the largest exchange of the war, with 1,400 swapped over two days. The pause followed deadly strikes from both sides, including a Ukrainian drone attack that Russia said killed 21 people in Lgov and Russian attacks that knocked out power in much of Kyiv. Putin and Trump discussed another round of peace talks in January.",
+      "sourceName": "BBC",
+      "sourceUrl": "https://www.bbc.com/news/articles/ckz66dxqwvqyo",
+      "category": "World",
+      "image": {
+        "file": "2026-12-20-ukraine-overnight-strikes-11.webp",
+        "alt": "Firefighters in helmets spray water from a hose onto a large blaze sending flames and smoke into a cloudy sky",
+        "caption": "firefighters putting out a blaze after a Russian overnight attack on Zhytomyr Oblast, Ukraine, on Dec. 30, 2026.",
+        "credit": "Ukraine’s State Emergency Service/Telegram, via The Kyiv Independent."
+      }
+    },
+    {
+      "id": "2026-12-31-trump-iran-strikes",
+      "headline": "Trump meets national security team as he weighs fresh strikes on Iran",
+      "summary": "President Trump met with his national security team Wednesday evening at Mar-a-Lago to discuss next steps on Iran, Axios reported, citing U.S. officials. Vice President JD Vance, Secretary of State Marco Rubio, Defense Secretary Pete Hegseth and other senior officials attended. A U.S. official said Trump is weighing whether to launch new strikes to try to push Iran back to the negotiating table, but has not made a decision. The talks also covered the naval blockade, attacks on tankers and the Strait of Hormuz. Reuters said Cuba could also have been on the agenda.",
+      "sourceName": "Axios",
+      "sourceUrl": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
+      "category": "National",
+      "image": {
+        "file": "2026-12-31-trump-iran-strikes.webp",
+        "alt": "President Trump in a dark suit and red tie looks to the side during a news conference, with an American flag behind him",
+        "caption": "president Trump at a news conference at Mar-a-Lago on Dec. 28, 2026, after the U.S. military strike on Cuba.",
+        "credit": "Tasos Katopodis/Getty Images, via Axios."
+      }
+    },
+    {
+      "id": "2026-12-31-kashmir-avalanche",
+      "headline": "Avalanche buries a Kashmir village, with a minister saying at least 65 people were killed",
+      "summary": "An avalanche buried GG Sheikh village in Kashmir’s Gurez Valley after days of heavy snow, the Associated Press reported. Jitendra Singh, India’s minister of science and technology, said Thursday that at least 65 people were killed and that recovering bodies was difficult because of the weather. Chief Minister Omar Abdullah said the avalanche followed a powerful winter storm in the Himalayan region. Rescue teams were still trying to reach the remote village near the Line of Control. Earlier official counts had listed dozens of bodies recovered and many people still missing.",
+      "sourceName": "AP",
+      "sourceUrl": "https://apnews.com/article/kashmir-avalanche-gurez-village-india-ee2e7bd2c5f334c38507dff66905db9a",
+      "category": "World",
+      "image": {
+        "file": "2026-12-31-kashmir-avalanche.webp",
+        "alt": "A man in a dark jacket and knit cap stands on a snow-buried rooftop holding a wooden pole, with snow-covered mountains behind him",
+        "caption": "a man clearing snow from a rooftop in Dawar village in Gurez, Jammu and Kashmir, on Dec. 31, 2026.",
+        "credit": "Reuters, via The Hindu."
+      }
+    },
+    {
+      "id": "2026-12-31-epstein-zorro-ranch",
+      "headline": "New Mexico report says officials failed to investigate abuse at Epstein’s Zorro Ranch",
+      "summary": "A New Mexico legislative commission said years of institutional failures allowed Jeffrey Epstein to abuse women and girls at his Zorro Ranch and avoid scrutiny in the state. NPR said the 328-page report, released Wednesday, recommends overhauling sexual-assault laws and includes statements from nine survivors. Commission chair Andrea Romero said warning signs were obvious and spread across many institutions. The state attorney general is separately investigating alleged crimes at the ranch. The report said law enforcement was aware of trafficking allegations but failed to pursue them in any meaningful way.",
+      "sourceName": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+      "category": "National",
+      "publishedAt": "2026-12-30T15:44:00-07:00",
+      "image": {
+        "file": "2026-12-31-epstein-zorro-ranch.webp",
+        "alt": "An aerial view of a large white ranch house with a pool and gardens on dry land, with mountains on the horizon",
+        "caption": "an aerial view of Jeffrey Epstein’s Zorro Ranch outside Santa Fe, New Mexico, on March 8, 2026.",
+        "credit": "Roberto E. Rosales/Getty Images, via NPR."
+      }
+    },
+    {
+      "id": "2026-12-31-google-gemini-hack",
+      "headline": "Google says a hacker stole Gemini 4 AI model code in a Christmas intrusion",
+      "summary": "Google said a hacker broke into a cloud testing environment on Dec. 24 and 25 and stole copies of code from its Gemini 4 Hydrogen and Gemini 4 Carbon models. The BBC said the attacker exploited a vulnerability involving an employee credential. Google said it blocked the access, found no signs of model tampering or theft of customer data, and is working with the FBI to identify the attacker. The company disclosed the breach to investors as a material cybersecurity incident. Experts told the BBC it appears to be the first publicly reported theft of AI model code from a major tech company.",
+      "sourceName": "BBC",
+      "sourceUrl": "https://www.bbc.com/news/articles/cw3dd82971jgo",
+      "category": "Technology"
+    },
+    {
+      "id": "2026-12-31-arkansas-valley-conduit",
+      "headline": "Trump again vetoes financing for the Arkansas Valley Conduit water project",
+      "summary": "President Trump on Wednesday again vetoed a bipartisan bill to refinance the Arkansas Valley Conduit, a long-planned pipeline meant to bring clean drinking water to Lower Arkansas Valley communities. The Colorado Sun said Trump argued taxpayers should not bear more of the cost of a local project he called gone awry. Colorado leaders from both parties condemned the second veto, including Sens. John Hickenlooper and Michael Bennet. The pipeline would carry water from Pueblo Reservoir to towns whose wells are tainted with natural radioactivity and other contaminants. Congress had approved $500 million in federal loans, and the vetoed bills would have allowed repayments to stretch over as long as 100 years.",
+      "sourceName": "The Colorado Sun",
+      "sourceUrl": "https://coloradosun.com/2026/12/30/arkansas-valley-conduit-second-veto-trump/",
+      "category": "Local",
+      "publishedAt": "2026-12-30T17:21:00-07:00",
+      "image": {
+        "file": "2026-12-31-arkansas-valley-conduit.webp",
+        "alt": "A long welded metal pipe lies beside a dirt trench and power lines in a rural field",
+        "caption": "file photo of welded pipe beside the Arkansas Valley Conduit ditch in eastern Pueblo County.",
+        "credit": "Mike Sweeney, special to The Colorado Sun."
+      }
+    },
+    {
+      "id": "2026-12-31-polis-clemency",
+      "headline": "Polis grants clemency to 42 people, including a limited commutation in a 1993 Denver murder",
+      "summary": "Gov. Jared Polis granted clemency to 42 people Wednesday in what is expected to be his last round of such actions. CPR News said he issued a limited commutation to Darcy Matlock, who is serving a life sentence for the 1993 killing of Andrean “Andi” Hanks-Griffin in Denver, making her eligible for parole as soon as July 2030. He also issued a full pardon to Promise Y. Lee, who pleaded guilty in 1975, at age 15, to killing a Fort Carson soldier. The remaining actions included pardons and commutations in other cases. In May, Polis controversially commuted the sentence of former Mesa County Clerk Tina Peters.",
+      "sourceName": "CPR News",
+      "sourceUrl": "https://www.cpr.org/2026/12/30/gov-polis-grants-pardons-commutations-to-42-people/",
+      "category": "Local",
+      "publishedAt": "2026-12-30T19:30:00-07:00"
+    },
+    {
+      "id": "2026-12-31-colorado-child-flu-death",
+      "headline": "A second Colorado child dies of flu as respiratory hospitalizations top 900",
+      "summary": "A Colorado child from outside the Denver metro area has died from the flu, the second pediatric influenza death of the 2026-27 season, CPR News reported. The state health department offered condolences and noted that eight children died of flu last season. More than 900 people are hospitalized statewide with a respiratory virus, most of them with flu, the highest combined total for flu, COVID-19 and RSV since last winter’s peak. Doctors urged people who have not been vaccinated to get shots and to avoid crowded indoor spaces when they can. Wastewater and emergency-visit trends suggest more illness is still ahead.",
+      "sourceName": "CPR News",
+      "sourceUrl": "https://www.cpr.org/2026/12/30/second-colorado-child-flu-death/",
+      "category": "Local",
+      "publishedAt": "2026-12-30T18:58:00-07:00"
+    }
+  ]
+}
