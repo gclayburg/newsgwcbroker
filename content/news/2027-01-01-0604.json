@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-01",
+  "title": "Morning Briefing — January 1, 2027",
+  "subtitle": "Ten leading U.S., world and Colorado stories for New Year’s Day.",
+  "intro": "Five national and world stories on the California storm, Cuba, Ukraine, Iran and Kashmir, two more on Canadian auto tariffs and Taiwan, and three from Colorado, as of about 6:04 a.m. Mountain Time on Friday, Jan. 1. Carried stories keep their original ids. The California photo is from Thursday’s storm damage in Altadena. The Cuba photo is from Tuesday’s Shield of the Americas meeting. The Ukraine photo is from a Dec. 30 attack in Kyiv. The Iran photo shows vessels in the Strait of Hormuz. The Kashmir photo is from Friday’s rescue work. The Canada photo is from the Dec. 29 summit. The Taiwan photo is from Friday’s New Year ceremony. The Colorado laws photo is a 2025 file photo from the state Senate. The Medicaid story has no photo because the available image was a generic graphic.",
+  "publishedAt": "2027-01-01T06:04:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-30-california-storm",
+      "headline": "California faces a rare high-risk flood day as the Rose Parade is moved to Saturday",
+      "summary": "A powerful atmospheric river is bringing the heaviest rain of the week to Southern California on New Year’s Day, with ABC News reporting an extreme flood and mudslide threat from Santa Barbara to San Diego. An EF0 tornado hit Altadena on Thursday, flipping an RV and damaging homes, with no injuries reported. Organizers confirmed the Rose Parade will be held Saturday at 8 a.m. after the first weather postponement in the event’s history. The Rose Bowl game between Texas and Wake Forest is still set for Friday evening. Evacuation warnings remain in place near recent burn scars, and officials urged people to stay home during the holiday.",
+      "sourceName": "ABC News",
+      "sourceUrl": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613",
+      "category": "National",
+      "publishedAt": "2027-01-01T04:50:00-07:00",
+      "image": {
+        "file": "2026-12-30-california-storm-3.webp",
+        "alt": "A worker in a yellow safety jacket stands beside a white utility truck next to a large fallen tree blocking a wet residential street",
+        "caption": "storm damage and a fallen tree in Altadena, California, on Dec. 31, 2026.",
+        "credit": "Eugene Garcia/AP, via ABC News."
+      }
+    },
+    {
+      "id": "2026-12-25-trump-cuba-military",
+      "headline": "Trump says he expects the Castros to leave Cuba and does not rule out ground troops",
+      "summary": "President Trump said on New Year’s Eve that he expects the Castro family to leave Cuba and that “all options are open” when asked whether he could force political change without ground troops, USA Today reported. The comments came days after a U.S. strike on a Havana port facility. Trump also directed the attorney general to examine using the rarely enforced Communist Control Act of 1954 against people and groups tied to Cuba’s government. Cuba’s deputy foreign minister said serious talks with Washington are possible if the United States respects Cuban sovereignty. Anti-aircraft guns were positioned in central Havana as Cubans marked the new year.",
+      "sourceName": "USA Today",
+      "sourceUrl": "https://www.usatoday.com/story/news/politics/2027/01/01/trump-castros-leave-cuba/93445133007/",
+      "category": "National",
+      "publishedAt": "2026-12-31T23:13:00-07:00",
+      "image": {
+        "file": "2026-12-25-trump-cuba-military-6.webp",
+        "alt": "President Trump in a dark suit and red tie speaks at a table with both hands raised, with flags behind him",
+        "caption": "file photo of President Trump speaking at a Shield of the Americas meeting at Mar-a-Lago on Dec. 29, 2026.",
+        "credit": "Alex Brandon/AP, via Al Jazeera."
+      }
+    },
+    {
+      "id": "2026-12-20-ukraine-overnight-strikes",
+      "headline": "Ukraine says Russia violated the New Year’s ceasefire thousands of times, killing at least six civilians",
+      "summary": "Ukraine’s General Staff said Russian attacks killed at least six people and injured 15 others over the past day, even as a U.S.-brokered New Year’s ceasefire remained in effect, The Kyiv Independent reported. As of 8 a.m. on Jan. 1, Kyiv counted 5,726 Russian violations, including drone strikes, shelling and assaults. A 16-year-old boy was killed in Kharkiv, and three people were killed in Donetsk Oblast. U.S. European Command said no long-range strikes had been reported, though monitors noted activity along the line of contact. The truce is due to expire Friday evening.",
+      "sourceName": "The Kyiv Independent",
+      "sourceUrl": "https://kyivindependent.com/moscow-violates-new-year-ceasefire-over-5-000-times-as-russian-attacks-kill-at-least-6-injure-15-across-ukraine-over-past-day/",
+      "category": "World",
+      "publishedAt": "2027-01-01T02:48:00-07:00",
+      "image": {
+        "file": "2026-12-20-ukraine-overnight-strikes-12.webp",
+        "alt": "A decorated Christmas tree stands beside a shattered window and torn curtains in a damaged apartment overlooking city buildings",
+        "caption": "a Christmas tree in a damaged apartment after a Russian aerial attack in Kyiv on Dec. 30, 2026.",
+        "credit": "Serhii Dilin/AFP via Getty Images, via The Kyiv Independent."
+      }
+    },
+    {
+      "id": "2026-12-31-trump-iran-strikes",
+      "headline": "Trump says nothing is imminent on Iran as Tehran warns it is ready for war",
+      "summary": "President Trump said there was “nothing imminent” planned against Iran after meeting national security advisers, while accusing Tehran of “misbehaving,” the BBC reported. Iranian Foreign Minister Abbas Araghchi said Iran’s forces were “locked and loaded” and ready to confront any new attack. Reports of explosions in southern Iran were denied by U.S. officials and Iranian provincial authorities. Qatar’s emir spoke with Trump about easing tensions and keeping sea lanes open. Regional foreign ministers are expected in Tehran in the coming days as oil markets remain on edge over the Strait of Hormuz.",
+      "sourceName": "BBC",
+      "sourceUrl": "https://www.bbc.com/news/articles/ckeqqr4qwpv7o",
+      "category": "National",
+      "image": {
+        "file": "2026-12-31-trump-iran-strikes-2.webp",
+        "alt": "Several work boats and a larger vessel sit on gray water under an overcast sky, with another ship on the horizon",
+        "caption": "vessels in the Strait of Hormuz, where shipping has been severely restricted during the U.S.-Iran conflict.",
+        "credit": "BBC News."
+      }
+    },
+    {
+      "id": "2026-12-31-kashmir-avalanche",
+      "headline": "Kashmir avalanche rescue continues, with more than 40 dead and dozens still missing",
+      "summary": "Rescue teams are still searching a remote village in Indian-administered Kashmir after an avalanche buried homes in the Gurez Valley, the BBC reported. Local officials said more than 40 people were dead and dozens missing, while a federal minister had earlier put the toll at 65. The army said it had opened a route to the village and evacuated more than 100 people, but snow and poor weather slowed helicopters. Residents protested in Bandipora, alleging official delays. Neighboring villagers told the BBC the avalanche hit on Dec. 27, days before authorities learned the scale of the disaster.",
+      "sourceName": "BBC",
+      "sourceUrl": "https://www.bbc.com/news/articles/cw0778394981o",
+      "category": "World",
+      "image": {
+        "file": "2026-12-31-kashmir-avalanche-2.webp",
+        "alt": "Rescue workers stand in deep snow beside yellow excavators clearing a buried mountain road",
+        "caption": "rescue workers clearing snow during operations after a massive avalanche in Gurez, Jammu and Kashmir.",
+        "credit": "PTI, via India Today."
+      }
+    },
+    {
+      "id": "2027-01-01-canada-auto-tariffs",
+      "headline": "Trump raises tariffs on Canadian cars and auto parts to 35 percent",
+      "summary": "President Trump signed a proclamation Thursday raising U.S. tariffs on Canadian passenger cars and auto parts to 35 percent from 25 percent, ABC News reported. The increase is due to take effect within a week of a Commerce Department notice and stops short of the 50 percent duty Trump threatened in August. For vehicles that qualify under the U.S.-Mexico-Canada Agreement, the White House said the higher rate applies only to non-U.S. content. Canadian Prime Minister Mark Carney called the move completely unjustified and said Ottawa would not hesitate to respond if the tariffs take effect. The North American auto industry relies on parts and assembly that cross the border.",
+      "sourceName": "ABC News",
+      "sourceUrl": "https://abcnews.com/Politics/trump-raises-tariffs-canadian-cars-auto-parts-35/story?id=139289412",
+      "category": "Markets",
+      "publishedAt": "2026-12-31T17:09:00-07:00",
+      "image": {
+        "file": "2027-01-01-canada-auto-tariffs.webp",
+        "alt": "President Trump in a dark suit and red tie looks to the side in a close-up portrait",
+        "caption": "file photo of President Trump at the Shield of the Americas summit at Mar-a-Lago on Dec. 29, 2026.",
+        "credit": "Eric Lee/Reuters, via ABC News."
+      }
+    },
+    {
+      "id": "2027-01-01-taiwan-lai-new-year",
+      "headline": "Taiwan’s Lai says the island is not part of China after Trump’s chip remarks",
+      "summary": "Taiwan President Lai Ching-te used his New Year’s address and remarks afterward to reject President Trump’s recent description of Taiwan as part of China, Reuters reported. Lai said “Taiwan is Taiwan, and China is China” and that Taiwan-made and China-made chips must not be confused. He said relations with the United States remain strong, citing a recently signed law that streamlines arms sales to Taiwan. Chinese President Xi Jinping had called a day earlier for peaceful reunification. Lai said the international community would not allow the Taiwan Strait status quo to be changed by force.",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://japannews.yomiuri.co.jp/news-services/reuters/20270101-366774/",
+      "category": "World",
+      "image": {
+        "file": "2027-01-01-taiwan-lai-new-year.webp",
+        "alt": "Taiwan President Lai Ching-te in a dark jacket raises a Taiwan flag during an outdoor ceremony, with officials holding flags behind him",
+        "caption": "Taiwan President Lai Ching-te waving a Taiwan flag at a New Year’s Day ceremony in Taipei on Jan. 1, 2027.",
+        "credit": "Presidential Office of Taiwan, via AFP-Jiji, via The Japan Times."
+      }
+    },
+    {
+      "id": "2027-01-01-colorado-new-laws",
+      "headline": "Colorado’s new AI disclosure, rideshare and driver’s ed laws take effect",
+      "summary": "About two dozen Colorado laws take effect in 2027, including a requirement that companies tell people when artificial intelligence is used in consequential decisions such as hiring, loans or insurance, Colorado Newsline reported. A related law requires human review if an AI system recommends denying health coverage. Rideshare companies such as Uber and Lyft must run driver background checks every six months. Teens under 18 must complete a 30-hour driver education course before getting a learner’s permit. Other new rules cover plug-in solar panels, obesity treatment coverage and documents for people leaving prison.",
+      "sourceName": "Colorado Newsline",
+      "sourceUrl": "https://coloradonewsline.com/2027/01/01/new-colorado-laws-2027/",
+      "category": "Local",
+      "publishedAt": "2027-01-01T04:00:00-07:00",
+      "image": {
+        "file": "2027-01-01-colorado-new-laws.webp",
+        "alt": "A man in a dark jacket sits in a leather chair on the Colorado Senate floor, speaking with two colleagues at a wooden desk",
+        "caption": "file photo of Senate Majority Leader Robert Rodriguez speaking with Sens. Lisa Cutter and Jeff Bridges on the Colorado Senate floor in 2025.",
+        "credit": "Sara Wilson/Colorado Newsline."
+      }
+    },
+    {
+      "id": "2027-01-01-colorado-new-congress",
+      "headline": "Colorado’s U.S. House delegation will shift to a 7-1 Democratic majority on Sunday",
+      "summary": "Colorado’s evenly split U.S. House delegation will become 7-1 Democratic when the new Congress is sworn in Sunday, CPR News reported. The four new members are Jessica Killin in the 5th District, Melat Kiros in Denver’s 1st District, Eileen Laubacher in the 4th District and Manny Rutinel in the 8th District. Kiros, 29, will be the first Gen Z woman in Congress. Republican Rep. Jeff Hurd is the only GOP member returning from Colorado. Democratic Sens. John Hickenlooper and Michael Bennet remain in the Senate.",
+      "sourceName": "CPR News",
+      "sourceUrl": "https://www.cpr.org/2027/01/01/colorados-new-congress-killin-kiros-laubacher-rutinel/",
+      "category": "Local",
+      "publishedAt": "2027-01-01T04:00:00-07:00",
+      "image": {
+        "file": "2027-01-01-colorado-new-congress.webp",
+        "alt": "A four-photo collage of Colorado’s incoming U.S. House members Melat Kiros, Eileen Laubacher, Manny Rutinel and Jessica Killin",
+        "caption": "Colorado’s newest congressional representatives Melat Kiros, Eileen Laubacher, Jessica Killin and Manny Rutinel.",
+        "credit": "Kevin J. Beaty, McKenzie Lange and Caitlyn Kim/CPR News."
+      }
+    },
+    {
+      "id": "2026-12-30-colorado-medicaid-work",
+      "headline": "Colorado Medicaid work rules start today, with no coverage losses for noncompliance through June",
+      "summary": "Federal Medicaid work requirements take effect Jan. 1 for certain adults ages 19 to 64 on Health First Colorado. The state health department said members can comply by earning at least $580 in a month or completing 80 hours of work, school, volunteering or training, unless they qualify for an exclusion or exception. Colorado has a hold-harmless period from January through June 2027, so coverage will not be ended solely for failing the work rules during that window. Members are still told to respond to Medicaid letters and provide requested information by the deadline. People can still lose coverage for other reasons, such as income.",
+      "sourceName": "Health First Colorado",
+      "sourceUrl": "https://www.healthfirstcolorado.gov/are-work-requirements-still-starting-january-1-2027-i-heard-there-was-a-delay/",
+      "category": "Local"
+    }
+  ]
+}
