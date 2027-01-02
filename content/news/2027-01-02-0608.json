@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-02",
+  "title": "Morning Briefing — January 2, 2027",
+  "subtitle": "Ten leading U.S., world and Colorado stories for Saturday morning.",
+  "intro": "Five national and world stories on the renewed Iran strikes, the California storm, Ukraine, Cuba and Kashmir, one markets story on oil and Gulf shipping, and four from Colorado, as of about 6:08 a.m. Mountain Time on Saturday, Jan. 2. Carried stories keep their original ids. The Iran photo is from overnight strikes in Tehran. The California photo is from Friday’s storm damage in Laguna Beach. The Ukraine photo is from Saturday’s attack in Sumy. The Cuba photo is from Friday’s tour of the bombed Havana complex. The Kashmir photo is from earlier rescue work in Gurez. The oil photo shows vessels in the Strait of Hormuz on Dec. 31. The Colorado weather image is a CBS Colorado forecast map. The Arkansas Valley Conduit photo is a file photo. The Denver shootings and Broncos stories have no photos because the available images were a generic police car or a graphic.",
+  "publishedAt": "2027-01-02T06:08:00-07:00",
+  "stories": [
+    {
+      "id": "2026-12-31-trump-iran-strikes",
+      "headline": "U.S. and Israel launch new strikes on Iran as Tehran fires missiles across the region",
+      "summary": "The United States and Israel launched a new wave of strikes across Iran overnight, hitting military sites, nuclear facilities and senior officials, the BBC reported. Iranian state media said at least 97 people were killed and nearly 400 wounded. The U.S. military said it dropped a GBU-43 bomb, known as the “mother of all bombs,” on Farsi Island. President Trump said the attacks may have killed Supreme Leader Mojtaba Khamenei. Iran confirmed the deaths of Saeed Jalili and Ali Bagheri Kani but did not address Khamenei’s fate. Iran fired missiles and drones at Israel and U.S. bases in Gulf states, and Saudi officials said falling debris killed 12 people south of Riyadh. Trump scheduled a Saturday news conference at Mar-a-Lago.",
+      "sourceName": "BBC",
+      "sourceUrl": "https://www.bbc.com/news/articles/ck9ddqxx042do",
+      "category": "National",
+      "image": {
+        "file": "2026-12-31-trump-iran-strikes-3.webp",
+        "alt": "A bright orange fireball glows in a dark night sky above a city skyline dotted with lights",
+        "caption": "a fireball over Tehran after an explosion during overnight strikes on Jan. 2, 2027.",
+        "credit": "AFP via Getty Images, via BBC News."
+      }
+    },
+    {
+      "id": "2026-12-30-california-storm",
+      "headline": "California storm floods Los Angeles County as the Rose Parade and Rose Bowl move to Saturday",
+      "summary": "A powerful atmospheric river flooded Southern California on New Year’s Day, forcing dozens of rescues and postponing both the Rose Parade and the Rose Bowl until Saturday, the Los Angeles Times reported. Two mobile homes were swept into the Santa Clara River in Santa Clarita, and about 300 people were evacuated in Los Angeles County. Floodwater poured over the spillways at Pacoima Dam and Big Tujunga Dam for the first time since 2004. The National Weather Service confirmed tornadoes in Altadena and Oxnard. The Rose Parade is set for 8 a.m. Pacific time Saturday, and the Texas-Wake Forest playoff game is scheduled for 1 p.m.",
+      "sourceName": "Los Angeles Times",
+      "sourceUrl": "https://www.latimes.com/california/story/2027-01-01/la-me-storm-hits-socal",
+      "category": "National",
+      "publishedAt": "2027-01-01T17:56:00-07:00",
+      "image": {
+        "file": "2026-12-30-california-storm-4.webp",
+        "alt": "A large uprooted tree lies across a black car on a wet city street as a yellow loader and workers in rain gear clear debris",
+        "caption": "crews removing a fallen tree from a car in Laguna Beach, California, on Jan. 1, 2027.",
+        "credit": "Allen J. Schaben/Los Angeles Times."
+      }
+    },
+    {
+      "id": "2026-12-20-ukraine-overnight-strikes",
+      "headline": "Russia resumes strikes after the New Year ceasefire, hitting a Sumy apartment building",
+      "summary": "Russia resumed aerial attacks on Ukraine hours after a 48-hour New Year’s ceasefire expired Friday night, The Kyiv Independent reported. A drone hit a nine-story apartment building in Sumy overnight, injuring at least 13 people, including two children. Regional officials said Russian attacks killed three people and injured at least 25 over the past day. Ukraine’s General Staff said Russia violated the truce 9,775 times and that 16 civilians were killed during the pause. Moscow accused Kyiv of thousands of violations but said the ceasefire was overall observed. A third U.S.-brokered truce is planned around Orthodox Christmas.",
+      "sourceName": "The Kyiv Independent",
+      "sourceUrl": "https://kyivindependent.com/russia-kills-3-injures-over-20-in-ukraine-over-past-day-despite-new-years-ceasefire/",
+      "category": "World",
+      "image": {
+        "file": "2026-12-20-ukraine-overnight-strikes-13.webp",
+        "alt": "Rescue workers on a ladder truck work at a damaged nine-story apartment building with blown-out windows and a large hole in the facade",
+        "caption": "rescue workers at a damaged apartment building after a Russian overnight attack in Sumy, Ukraine, on Jan. 2, 2027.",
+        "credit": "Ukraine’s State Emergency Service, via The Kyiv Independent."
+      }
+    },
+    {
+      "id": "2026-12-25-trump-cuba-military",
+      "headline": "Cuba shows journalists drones at the bombed Havana site and says they were defensive",
+      "summary": "Cuba’s military acknowledged Friday that drones were being developed at the Havana complex bombed by U.S. warplanes, but said the devices were purely defensive, The Guardian reported. Capt. Lazaro Hernandez Gomez led journalists through damaged warehouses and said the drones had a range of no more than 10 kilometers. The Wall Street Journal reported that Washington was moving equipment for a possible second round of strikes, though officials said President Trump had not made a final decision. A declassified U.S. intelligence letter said Cuba was rapidly developing unmanned systems but did not describe an immediate threat to the United States.",
+      "sourceName": "The Guardian",
+      "sourceUrl": "https://www.theguardian.com/world/2027/jan/01/tour-cuba-military-base-drones",
+      "category": "World",
+      "publishedAt": "2027-01-01T12:55:00-07:00",
+      "image": {
+        "file": "2026-12-25-trump-cuba-military-7.webp",
+        "alt": "A man in a green uniform photographs a wrecked industrial hall filled with rubble, damaged machinery and collapsed roof panels",
+        "caption": "the damaged interior of the Granma military complex in Havana after U.S. strikes, seen on Jan. 1, 2027.",
+        "credit": "Norlys Perez/Reuters, via The Guardian."
+      }
+    },
+    {
+      "id": "2026-12-31-kashmir-avalanche",
+      "headline": "Kashmir avalanche death toll rises to 72, with 10 people still missing",
+      "summary": "The death toll from avalanches in Kashmir’s Gurez Valley rose to 72, with 10 people still missing, The Hindu reported. Officials said dozens died in Gund Gul Sheikh village after heavy snow cut off communities near the Line of Control. The Indian Air Force evacuated 120 civilians, and search teams continued looking for survivors in deep snow. Relatives protested in Bandipora, accusing officials of a delayed response. Chief Minister Omar Abdullah said authorities learned of the Gund Gul Sheikh avalanche only after a villager hiked to find a mobile signal. He called it the heaviest snowfall in Kashmir since 1990.",
+      "sourceName": "The Hindu",
+      "sourceUrl": "https://www.thehindu.com/news/national/jammu-and-kashmir/avalanche-in-gurez-rescue-operations-gund-gul-sheikh-village-january-1-2027/article71879022.ece",
+      "category": "World",
+      "image": {
+        "file": "2026-12-31-kashmir-avalanche-2.webp",
+        "alt": "Rescue workers stand in deep snow beside yellow excavators clearing a buried mountain road",
+        "caption": "rescue workers clearing snow during operations after a massive avalanche in Gurez, Jammu and Kashmir.",
+        "credit": "PTI, via India Today."
+      }
+    },
+    {
+      "id": "2027-01-02-oil-gulf-shipping",
+      "headline": "Oil prices seen rising toward $100 as Iran threatens Gulf shipping after new strikes",
+      "summary": "Oil prices are expected to jump toward $100 a barrel when markets reopen Monday after the new U.S. and Israeli strikes on Iran, Reuters reported. U.S. crude traded nearly 8 percent higher in weekend over-the-counter dealing. Qatar suspended oil and gas loadings, and Oman told vessels to leave. Iran’s Revolutionary Guards said they would bar tankers from docking at Gulf terminals starting Saturday afternoon Tehran time. Brent crude had already closed Thursday at $90.33 a barrel, up 7.1 percent, after reports that Washington was considering renewed strikes.",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://finance.yahoo.com/energy/articles/renewed-attacks-iran-put-fresh-042517201.html",
+      "category": "Markets",
+      "publishedAt": "2027-01-02T05:21:00-07:00",
+      "image": {
+        "file": "2027-01-02-oil-gulf-shipping.webp",
+        "alt": "Several cargo ships and tankers sit on calm gray water under a hazy sky, with more vessels on the horizon",
+        "caption": "file photo of vessels in the Strait of Hormuz near Bandar Abbas, Iran, on Dec. 31, 2026.",
+        "credit": "Majid Asgaripour/WANA, via Reuters."
+      }
+    },
+    {
+      "id": "2027-01-02-colorado-mountain-storm",
+      "headline": "Winter storm warnings and an avalanche watch hit Colorado’s mountains this weekend",
+      "summary": "A winter storm warning is in effect for Colorado’s southwest San Juan Mountains from Saturday morning through Sunday morning, with 8 to 16 inches of snow and gusts up to 50 mph possible, CBS Colorado reported. Winter weather advisories cover Telluride, Ouray, Crested Butte and other mountain areas. The Colorado Avalanche Information Center issued an avalanche watch for the Central and San Juan mountains from Saturday afternoon through Sunday afternoon, with danger expected to reach high. Denver is expected to stay dry and mild Saturday, while mountain travelers were urged to check road conditions before leaving.",
+      "sourceName": "CBS Colorado",
+      "sourceUrl": "https://www.cbsnews.com/colorado/news/winter-storm-warnings-winter-weather-advisories-and-avalanche-watch-issued-for-colorado-mountains-this-weekend/",
+      "category": "Local",
+      "publishedAt": "2027-01-01T18:30:00-07:00",
+      "image": {
+        "file": "2027-01-02-colorado-mountain-storm.webp",
+        "alt": "A weather map of the western United States shows a low-pressure storm over the Four Corners, snow colors over the mountains and the word mild over the plains",
+        "caption": "a First Alert forecast map showing weekend mountain snow and wind across Colorado.",
+        "credit": "CBS Colorado."
+      }
+    },
+    {
+      "id": "2026-12-31-arkansas-valley-conduit",
+      "headline": "Colorado lawmakers blast Trump’s second veto of Arkansas Valley Conduit financing",
+      "summary": "Colorado lawmakers condemned President Trump’s second veto of a bill to ease repayment of the Arkansas Valley Conduit, Denver7 reported. Former Rep. Lauren Boebert called the veto a direct betrayal of southeastern Colorado voters and said Trump had earlier given her a green light. Incoming Rep. Eileen Laubacher said she would work to reintroduce the bill after taking office. Sens. Michael Bennet and John Hickenlooper and Gov. Jared Polis also criticized the veto. The pipeline is meant to bring clean drinking water to about 50,000 people in the Lower Arkansas Valley.",
+      "sourceName": "Denver7",
+      "sourceUrl": "https://www.denver7.com/news/local-news/colorado-lawmakers-react-to-president-donald-trumps-second-veto-of-arkansas-valley-conduit-bill",
+      "category": "Local",
+      "publishedAt": "2027-01-01T23:07:00-07:00",
+      "image": {
+        "file": "2026-12-31-arkansas-valley-conduit.webp",
+        "alt": "A long welded metal pipe lies beside a dirt trench and power lines in a rural field",
+        "caption": "file photo of welded pipe beside the Arkansas Valley Conduit ditch in eastern Pueblo County.",
+        "credit": "Mike Sweeney, special to The Colorado Sun."
+      }
+    },
+    {
+      "id": "2027-01-02-denver-nyd-shootings",
+      "headline": "Denver police investigate five separate New Year’s Day shootings that left one dead",
+      "summary": "Denver police investigated five separate shootings in the early hours of New Year’s Day that left one person dead and four injured, 9NEWS reported. The fatal shooting followed a domestic disturbance in the 18200 block of East 49th Place, where police said the aggressor shot himself after being shot by another man. A suspect was arrested after a shooting and attempted vehicle theft on North Williams Street. A girl was wounded on West Hampden Avenue. Police said the shootings did not appear to be connected.",
+      "sourceName": "9NEWS",
+      "sourceUrl": "https://www.9news.com/article/news/crime/denver-new-years-day-2027-shootings/73-3658a746-8deb-44a8-b8ef-7a88cdaf1921",
+      "category": "Local",
+      "publishedAt": "2027-01-01T18:30:00-07:00"
+    },
+    {
+      "id": "2027-01-02-broncos-patriots",
+      "headline": "Broncos rule out Singleton, Crum and Gargiulo for Sunday night at New England",
+      "summary": "The Broncos ruled out linebacker Alex Singleton, tackle Frank Crum and guard Nick Gargiulo for Sunday night’s game at New England, the team said. Outside linebacker Jonathon Cooper is questionable after missing two games with an ankle injury. Defensive end Sai’vion Jones is also questionable after returning to practice from injured reserve. The Patriots listed quarterback Drake Maye as out with a fibula injury. Kickoff is 6:20 p.m. Mountain Time Sunday on NBC.",
+      "sourceName": "Denver Broncos",
+      "sourceUrl": "https://www.denverbroncos.com/news/injury-report-olb-jonathon-cooper-among-players-questionable-for-week-17-vs-patriots-3-broncos-ruled-out",
+      "category": "Sports",
+      "publishedAt": "2027-01-01T14:43:00-07:00"
+    }
+  ]
+}
